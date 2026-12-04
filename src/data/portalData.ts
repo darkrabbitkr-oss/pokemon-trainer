@@ -66,14 +66,14 @@ export const PORTAL_META = {
   heroHeadline: '관동에서 은빛산까지, 원하는 트레이너로 시작해 감독처럼 지휘하다.',
   heroDescription:
     '레드·그린·리프·심향·금선·크리스·실버·공명·명희·투지·투희 11명의 주인공과 벌레잡이 소년·엘리트 트레이너·로켓단원 등 15종 트레이너 클래스(총 26명)로 관동·성도 20개 도시 어디서나 251종 중 원하는 파트너 1마리와 자유 커리어를 출발하세요. 전 86개 HD-2.5D 3D 월드·FM 전술 플래너·개별 육성실·정품 HGSS OST 59곡 완비.',
-  latestVersion: 'v1.0.0',
+  latestVersion: 'v1.1.0',
   webPlayUrl: './play/',
   winExeUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.0.0/Pokemon-Trainer-Simulator-v1.0.0-Setup-x64.exe',
-  winExeFilename: 'Pokemon-Trainer-Simulator-v1.0.0-Setup-x64.exe',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.1.0/Pokemon-Trainer-Simulator-v1.1.0-Setup-x64.exe',
+  winExeFilename: 'Pokemon-Trainer-Simulator-v1.1.0-Setup-x64.exe',
   dmgDirectUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.0.0/Pokemon-Trainer-Simulator-v1.0.0-macOS-arm64.dmg',
-  dmgFilename: 'Pokemon-Trainer-Simulator-v1.0.0-macOS-arm64.dmg',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.1.0/Pokemon-Trainer-Simulator-v1.1.0-macOS-arm64.dmg',
+  dmgFilename: 'Pokemon-Trainer-Simulator-v1.1.0-macOS-arm64.dmg',
   gatekeeperCmd: 'xattr -cr "/Applications/PokemonTrainerSimulator.app"',
   legalNotice:
     '© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.',
@@ -82,11 +82,11 @@ export const PORTAL_META = {
 export const PORTAL_SYSTEMS: PortalSystemCard[] = [
   {
     id: 'free-career-26-origins',
-    pillLabel: 'NEW · 자유 커리어 26종',
+    pillLabel: 'NEW · 하드코어 커리어 & 이름 설정',
     pillTone: 'crimson',
-    title: '주인공 11명 + 트레이너 클래스 15종 · 20개 도시 · 251종 자유 출발',
+    title: '26트레이너 · 클래스별 하드코어 제한(벌레 단일 등) · 너즐록 · 직접 이름 지정',
     description:
-      '레드·그린·리프·심향·금선·크리스·실버·공명·명희·투지·투희는 물론 벌레잡이 소년·엘리트 트레이너·반바지 꼬마·미니치마·레인저·태권왕·낚시꾼·등산가·연구원·베테랑·브리더·로켓단원으로 실제 4방향 BW2 외형을 쓰고 관동·성도 20도시 아무 곳에서나 251종 중 원하는 파트너 1마리와 클래스 전용 특전으로 여정을 시작합니다.',
+      '트레이너 이름을 직접 짓고(웹 한글 IME 입력 지원), 벌레잡이 소년(벌레 단일)·낚시꾼(물 단일)·태권왕(격투 단일)·등산가(바위·땅)·엘리트(배틀 회복템/주타입 중복 금지)·베테랑(파티 4인 제한)·로켓단원(악·독·고스트) 등 클래스 전용 하드코어 룰과 너즐록(기절 영구 은퇴)에 도전하세요.',
   },
   {
     id: 'world-86-scenes',
@@ -145,10 +145,10 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Web Play',
     badge: 'INSTANT BROWSER',
     title: '웹에서 바로 플레이 (설치 불필요)',
-    version: 'v1.0.0',
+    version: 'v1.1.0',
     sizeText: '브라우저 즉시 실행',
     summary:
-      '별도 설치 없이 브라우저에서 바로 즐기는 Unity WebGL 버전입니다. 자유 커리어 26트레이너·20도시·251파트너, 전 86개 3D 씬, 정품 HGSS OST 59곡, 3중 영구 저장을 모두 지원합니다.',
+      '별도 설치 없이 브라우저에서 바로 즐기는 Unity WebGL 버전입니다. 커스텀 한글 트레이너명 입력, 클래스별 하드코어 단일타입·너즐록 룰, 전 86개 3D 씬, 정품 HGSS OST 59곡, 3중 영구 저장을 모두 지원합니다.',
     image: './media/shot_00b_free_career.jpg',
     actionLabel: '▶ 웹에서 바로 플레이',
     actionHref: './play/',
@@ -161,7 +161,7 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Windows EXE',
     badge: 'WINDOWS 64-BIT',
     title: 'Windows 원클릭 설치파일 (.exe)',
-    version: 'v1.0.0',
+    version: 'v1.1.0',
     sizeText: '111 MB',
     summary:
       '압축을 풀 필요 없이 실행해 바로 설치·플레이하는 Windows x64 공식 설치파일(Setup.exe)입니다. 한글 폰트(Pretendard)와 정품 HGSS OST 59곡이 완전 내장되어 있으며 바탕화면 바로가기를 자동 생성합니다.',
@@ -178,8 +178,8 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'macOS DMG',
     badge: 'MACOS APPLE SILICON',
     title: 'macOS 설치용 패키지 (.dmg)',
-    version: 'v1.0.0',
-    sizeText: '166 MB',
+    version: 'v1.1.0',
+    sizeText: '168 MB',
     summary:
       'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS용 디스크 이미지입니다. 정품 HGSS OST와 86개 전 3D 씬을 가장 쾌적한 프레임으로 즐깁니다.',
     image: './media/shot_08_profile_training.jpg',
@@ -280,11 +280,11 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
 
 export const PORTAL_RELEASES: PortalRelease[] = [
   {
-    version: 'v1.0.0',
+    version: 'v1.1.0',
     date: '2026. 12. 04.',
     isLatest: true,
     platform: '웹(WebGL) · Windows .exe · macOS .dmg',
-    sizeText: 'EXE 111 MB / DMG 166 MB',
+    sizeText: 'EXE 111 MB / DMG 168 MB',
     downloads: [
       {
         label: 'Windows EXE',
@@ -296,6 +296,32 @@ export const PORTAL_RELEASES: PortalRelease[] = [
         label: 'macOS DMG',
         href: PORTAL_META.dmgDirectUrl,
         filename: PORTAL_META.dmgFilename,
+      },
+    ],
+    highlights: [
+      '클래스별 하드코어 제한 룰 정식 구현(ON/OFF 가능, 클래스 선택 시 기본 ON): 벌레잡이 소년(벌레 단일 22종), 낚시꾼(물 단일), 태권왕(격투 단일), 등산가(바위·땅), 반바지 꼬마(노말·비행), 미니치마(노말·전기·물·불꽃), 포켓몬 레인저(자연 5속성), 연구원(전기·에스퍼·강철·독+폴리곤), 로켓단원(악·독·고스트+나옹), 엘리트 트레이너·브리더(배틀 회복템 금지 + 주타입 중복 금지), 베테랑 트레이너(파티 4인 제한 + 배틀 회복템 금지)',
+      '실전 게임플레이 4중 강제 적용: 파트너 선택 모달 자동 필터링, 야생 배틀 볼 투척 차단(볼 소모 없음), 배틀 중 회복템 차단, PC박스([B]/[P]) 파티 편입 차단',
+      '선택형 너즐록(기절 시 영구 은퇴) 챌린지 토글 신설: 전투에서 쓰러진 동료는 PC 추모 박스로 이동하며 포켓몬센터·기력의조각 부활 불가',
+      '트레이너 이름 직접 입력(스토리 & 자유 커리어 모두 지원): 데스크톱 직접 입력 + 웹(WebGL) 전용 네이티브 한글 IME 입력 모달 + 랜덤 이름 추천 버튼(클래스 선택 시 "벌레잡이 소년 철수" 정통 포켓몬 표기 자동 조합)',
+      '상단 파트너 독 하드코어 뱃지·커스텀 이름 표시 및 F5/F9·웹 3중 세이브 완벽 영구 보존',
+    ],
+  },
+  {
+    version: 'v1.0.0',
+    date: '2026. 12. 04.',
+    isLatest: false,
+    platform: '웹(WebGL) · Windows .exe · macOS .dmg',
+    sizeText: 'EXE 111 MB / DMG 166 MB',
+    downloads: [
+      {
+        label: 'Windows EXE',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.0.0/Pokemon-Trainer-Simulator-v1.0.0-Setup-x64.exe',
+        filename: 'Pokemon-Trainer-Simulator-v1.0.0-Setup-x64.exe',
+      },
+      {
+        label: 'macOS DMG',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.0.0/Pokemon-Trainer-Simulator-v1.0.0-macOS-arm64.dmg',
+        filename: 'Pokemon-Trainer-Simulator-v1.0.0-macOS-arm64.dmg',
       },
     ],
     highlights: [
