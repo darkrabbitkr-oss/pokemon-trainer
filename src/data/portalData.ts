@@ -66,14 +66,14 @@ export const PORTAL_META = {
   heroHeadline: '목표·전술·4기술만 지휘하라 — 16개 전용 경기장에서 펼쳐지는 순수 포켓몬 감독 시뮬레이션.',
   heroDescription:
     '직접 걷거나 기술을 클릭할 필요 없이, 감독으로서 목표·선발·4기술 배치·터치라인 전술만 지시하면 AI가 4프레임 보행으로 관동·성도 102개 3D 월드(16개 체육관 전용 광폭 경기장 포함)를 누비며 낚시·풀숲 포획·배지 동적 스케일링 체육관전·전설 11종 이벤트까지 스스로 수행합니다.',
-  latestVersion: 'v2.1.0',
+  latestVersion: 'v2.2.0',
   webPlayUrl: './play/',
   winExeUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.1.0/Pokemon-Trainer-Simulator-v2.1.0-Setup-x64.exe',
-  winExeFilename: 'Pokemon-Trainer-Simulator-v2.1.0-Setup-x64.exe',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.0/Pokemon-Trainer-Simulator-v2.2.0-Setup-x64.exe',
+  winExeFilename: 'Pokemon-Trainer-Simulator-v2.2.0-Setup-x64.exe',
   dmgDirectUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.1.0/Pokemon-Trainer-Simulator-v2.1.0-macOS-arm64.dmg',
-  dmgFilename: 'Pokemon-Trainer-Simulator-v2.1.0-macOS-arm64.dmg',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.0/Pokemon-Trainer-Simulator-v2.2.0-macOS-arm64.dmg',
+  dmgFilename: 'Pokemon-Trainer-Simulator-v2.2.0-macOS-arm64.dmg',
   gatekeeperCmd: 'xattr -cr "/Applications/PokemonTrainerSimulator.app"',
   legalNotice:
     '© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.',
@@ -81,8 +81,16 @@ export const PORTAL_META = {
 
 export const PORTAL_SYSTEMS: PortalSystemCard[] = [
   {
+    id: 'hybrid-battle-spectacle',
+    pillLabel: 'NEW · 하이브리드 실전 배틀 연출',
+    pillTone: 'crimson',
+    title: '필드 몬스터볼 투척 배틀 + 16개 체육관 경기장 18타입 픽셀아트 VFX',
+    description:
+      '야생 조우와 길거리·도로 트레이너전은 그 자리에서 트레이너가 몬스터볼을 던져 포켓몬을 꺼내 싸우고, 16개 체육관전은 전용 광폭 3D 경기장에서 시네마틱하게 펼쳐집니다. 18타입 전용 픽셀아트 기술 이펙트, 양측 포켓몬 돌진·피격 반동·기절 연출, 기술명 중계 컷인, 3D 플로팅 데미지/상성/급소 팝업, 트라우마 카메라 쉐이크 & 히트스톱까지 완비했습니다.',
+  },
+  {
     id: 'dedicated-16-gym-arenas',
-    pillLabel: 'NEW · 16개 전용 광폭 경기장',
+    pillLabel: '16개 전용 광폭 경기장',
     pillTone: 'gold',
     title: '관동 8 · 성도 8 체육관 원작 고증 전용 3D 경기장 & 와이드 중계',
     description:
@@ -153,10 +161,10 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Web Play',
     badge: 'INSTANT BROWSER',
     title: '웹에서 바로 플레이 (PC · 모바일 반응형)',
-    version: 'v2.1.0',
+    version: 'v2.2.0',
     sizeText: '브라우저 즉시 실행',
     summary:
-      '별도 설치 없이 PC와 스마트폰 브라우저에서 바로 감독 커리어를 즐길 수 있는 웹 버전입니다. 100% 자율 감독 시뮬레이션, 16개 전용 체육관 경기장, 4프레임 보행, 4기술 배치, 경기 MVP 리포트, 자동 업데이트 확인, 3중 영구 저장을 모두 지원합니다.',
+      '별도 설치 없이 PC와 스마트폰 브라우저에서 바로 감독 커리어를 즐길 수 있는 웹 버전입니다. 하이브리드 필드 몬스터볼 배틀·18타입 픽셀아트 VFX·16개 전용 체육관 경기장·4프레임 보행·4기술 배치·경기 MVP 리포트·자동 업데이트 확인·3중 영구 저장을 모두 지원합니다.',
     image: './media/shot_16_gym_stadium_battle.jpg',
     actionLabel: '▶ 웹에서 바로 플레이',
     actionHref: './play/',
@@ -169,11 +177,11 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Windows EXE',
     badge: 'WINDOWS 64-BIT',
     title: 'Windows 원클릭 설치파일 (.exe)',
-    version: 'v2.1.0',
+    version: 'v2.2.0',
     sizeText: '119 MB',
     summary:
-      '압축 해제 없이 실행해 바로 설치·플레이하는 Windows x64 설치파일(Setup.exe)입니다. 몬스터볼 리그 전용 아이콘, Pretendard 한글 폰트, 사운드트랙 65곡, 102개 3D 씬 및 자동 업데이트 확인 기능이 완전 내장되어 있습니다.',
-    image: './media/shot_17_post_gym_mvp.jpg',
+      '압축 해제 없이 실행해 바로 설치·플레이하는 Windows x64 설치파일(Setup.exe)입니다. 몬스터볼 리그 전용 아이콘, Pretendard 한글 폰트, 사운드트랙 65곡, 102개 3D 씬, 18타입 실전 배틀 VFX 및 자동 업데이트 확인 기능이 완전 내장되어 있습니다.',
+    image: './media/shot_14_field_battle.jpg',
     actionLabel: '설치파일 (.exe) 받기',
     actionHref: PORTAL_META.winExeUrl,
     downloadFilename: PORTAL_META.winExeFilename,
@@ -186,10 +194,10 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'macOS DMG',
     badge: 'MACOS APPLE SILICON',
     title: 'macOS 설치용 패키지 (.dmg)',
-    version: 'v2.1.0',
-    sizeText: '179 MB',
+    version: 'v2.2.0',
+    sizeText: '188 MB',
     summary:
-      'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS 디스크 이미지입니다. 몬스터볼 리그 아이콘과 자동 업데이트 확인기, 16개 전용 체육관 경기장 포함 102개 전 3D 씬을 가장 쾌적하게 즐깁니다.',
+      'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS 디스크 이미지입니다. 몬스터볼 리그 아이콘과 자동 업데이트 확인기, 하이브리드 배틀 연출 및 16개 전용 체육관 경기장 포함 102개 전 3D 씬을 가장 쾌적하게 즐깁니다.',
     image: './media/shot_18_next_gym_lineup.jpg',
     actionLabel: 'DMG 받기',
     actionHref: PORTAL_META.dmgDirectUrl,
@@ -201,11 +209,18 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
 
 export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
   {
-    id: 'v21-gym-stadium-battle',
-    title: 'NEW · 16개 체육관 전용 광폭 3D 경기장 실전 배틀 & 상단 중계 배너',
+    id: 'v22-gym-stadium-battle',
+    title: 'NEW · 16개 체육관 전용 광폭 3D 경기장 · 18타입 VFX & 기술 컷인 · 3D 데미지 팝업',
     caption:
-      '회색시티 채석장 코트에서 레드·꼬부기와 웅이·꼬마돌이 맞붙는 전용 광폭 경기장 화면입니다. 상단 중계 배너(예상 승률·배지 결정전)와 하단 AI 자동 배틀 터치라인 지시 패널로 진짜 경기장을 관전하듯 지휘합니다.',
+      '회색시티 채석장 코트에서 레드·꼬부기와 웅이·꼬마돌이 몬스터볼 동시 투척으로 개전하고, [물] 꼬부기의 물대포! 컷인과 픽셀아트 물대포 링 VFX, -31 ★ 굉장했다! 3D 데미지 팝업이 생동감 있게 펼쳐집니다.',
     image: './media/shot_16_gym_stadium_battle.jpg',
+  },
+  {
+    id: 'v22-field-pokeball-battle',
+    title: 'NEW · 야생·길거리 트레이너 실시간 필드 몬스터볼 투척 배틀',
+    caption:
+      '맵 전환 없이 현재 필드 위에서 트레이너가 몬스터볼을 던져 포켓몬을 꺼내고, [전기] 피카츄의 스파크! 컷인과 전기 스파크 VFX, -44 ★ 굉장했다! 3D 팝업이 실시간으로 터집니다.',
+    image: './media/shot_14_field_battle.jpg',
   },
   {
     id: 'v21-post-gym-mvp',
@@ -279,7 +294,7 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
   },
   {
     id: 'options-ui',
-    title: '[O] 환경 설정 · 버전 v2.1.0 자동 업데이트 확인 · 파도타기 6종',
+    title: '[O] 환경 설정 · 버전 v2.2.0 자동 업데이트 확인 · 파도타기 6종',
     caption:
       '사운드·화면 크기·파도타기 탑승 6종·카메라·배틀 속도와 함께 macOS·Windows·WebGL 자동 업데이트 확인 기능을 제공합니다.',
     image: './media/shot_07_options.jpg',
@@ -288,11 +303,11 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
 
 export const PORTAL_RELEASES: PortalRelease[] = [
   {
-    version: 'v2.1.0',
+    version: 'v2.2.0',
     date: '2026. 12. 04.',
     isLatest: true,
     platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
-    sizeText: 'EXE 119 MB / DMG 179 MB',
+    sizeText: 'EXE 119 MB / DMG 188 MB',
     downloads: [
       {
         label: 'Windows EXE',
@@ -304,6 +319,31 @@ export const PORTAL_RELEASES: PortalRelease[] = [
         label: 'macOS DMG',
         href: PORTAL_META.dmgDirectUrl,
         filename: PORTAL_META.dmgFilename,
+      },
+    ],
+    highlights: [
+      '하이브리드 실전 포켓몬 배틀 연출 대개편: 야생 조우 및 길거리·도로 트레이너전은 해당 맵 위에서 트레이너가 몬스터볼을 포물선으로 투척해 포켓몬을 꺼내 배틀하고, 16개 체육관전은 전용 광폭 3D 경기장에서 시네마틱 연출로 진행',
+      '18타입 픽셀아트 전용 기술 VFX & 파티클 엔진 전면 교체: 구형(Sphere) 이펙트를 완전 제거하고 18타입별 멀티 파티클 연출(번개·물대포·화염·잎날·얼음결정·암석낙하·염동력 파동·할퀴기 등)과 상태이상(화상·마비·독·얼음·잠듦)·능력변화(▲/▼)·회복·포획 반짝임·교체 회수 빔 실장',
+      '양측 포켓몬 풀 애니메이션 & 타격감 강화: 필드 배틀에서도 아군 포켓몬 돌진·도약·스쿼시/스트레치·피격 점멸·넉백 반동·기절 연출을 완벽 지원하고, 트라우마 기반 카메라 쉐이크(오버월드 0% 줌 불변 유지)와 체육관 급소/약점 임팩트 줌 펄스·안전 히트스톱 적용',
+      '중계 컷인 & 3D 플로팅 데미지 팝업 신설: 기술 사용 시 타입 컬러 강조 중계 컷인 배너와 피격 지점 위 3D 투영 플로팅 데미지(-44)·약점(★ 굉장했다!)·급소(★ 급소!)·회복(+32)·능력변화 팝업을 상단 UI와 겹침 없이 선명하게 표시',
+    ],
+  },
+  {
+    version: 'v2.1.0',
+    date: '2026. 12. 04.',
+    isLatest: false,
+    platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
+    sizeText: 'EXE 119 MB / DMG 179 MB',
+    downloads: [
+      {
+        label: 'Windows EXE',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.1.0/Pokemon-Trainer-Simulator-v2.1.0-Setup-x64.exe',
+        filename: 'Pokemon-Trainer-Simulator-v2.1.0-Setup-x64.exe',
+      },
+      {
+        label: 'macOS DMG',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.1.0/Pokemon-Trainer-Simulator-v2.1.0-macOS-arm64.dmg',
+        filename: 'Pokemon-Trainer-Simulator-v2.1.0-macOS-arm64.dmg',
       },
     ],
     highlights: [
