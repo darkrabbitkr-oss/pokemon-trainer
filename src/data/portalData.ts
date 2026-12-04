@@ -66,14 +66,14 @@ export const PORTAL_META = {
   heroHeadline: '목표·전술·4기술만 지휘하라 — 16개 전용 경기장에서 펼쳐지는 순수 포켓몬 감독 시뮬레이션.',
   heroDescription:
     '직접 걷거나 기술을 클릭할 필요 없이, 감독으로서 목표·선발·4기술 배치·터치라인 전술만 지시하면 AI가 4프레임 보행으로 관동·성도 102개 3D 월드(16개 체육관 전용 광폭 경기장 포함)를 누비며 낚시·풀숲 포획·배지 동적 스케일링 체육관전·전설 11종 이벤트까지 스스로 수행합니다.',
-  latestVersion: 'v2.2.1',
+  latestVersion: 'v2.3.0',
   webPlayUrl: './play/',
   winExeUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.1/Pokemon-Trainer-Simulator-v2.2.1-Setup-x64.exe',
-  winExeFilename: 'Pokemon-Trainer-Simulator-v2.2.1-Setup-x64.exe',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.3.0/Pokemon-Trainer-Simulator-v2.3.0-Setup-x64.exe',
+  winExeFilename: 'Pokemon-Trainer-Simulator-v2.3.0-Setup-x64.exe',
   dmgDirectUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.1/Pokemon-Trainer-Simulator-v2.2.1-macOS-arm64.dmg',
-  dmgFilename: 'Pokemon-Trainer-Simulator-v2.2.1-macOS-arm64.dmg',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.3.0/Pokemon-Trainer-Simulator-v2.3.0-macOS-arm64.dmg',
+  dmgFilename: 'Pokemon-Trainer-Simulator-v2.3.0-macOS-arm64.dmg',
   gatekeeperCmd: 'xattr -cr "/Applications/PokemonTrainerSimulator.app"',
   legalNotice:
     '© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.',
@@ -81,9 +81,17 @@ export const PORTAL_META = {
 
 export const PORTAL_SYSTEMS: PortalSystemCard[] = [
   {
-    id: 'hybrid-battle-spectacle',
-    pillLabel: 'NEW · 하이브리드 실전 배틀 연출',
+    id: 'probability-wild-symbol-spawns',
+    pillLabel: 'NEW · 확률 기반 야생 심볼 젠',
     pillTone: 'crimson',
+    title: '돌발 인카운터 ZERO · 맵별 출현 확률에 맞춰 야생 포켓몬이 직접 서식·배회',
+    description:
+      '빈 풀숲에서 갑자기 포켓몬이 튀어나오는 기존 랜덤 인카운터를 완전 비활성화했습니다. 관동·성도 각 도로·숲·동굴·연안 수역의 실제 출현 확률표에 맞춰 야생 포켓몬이 풀숲 위로 또렷하게 출현해 서식지를 배회하며, AI 감독이 눈에 보이는 야생 포켓몬을 직접 추적·접근해 몬스터볼 배틀을 펼치고 포획·승리 시 10초 뒤 확률에 맞춰 새 야생 포켓몬이 리젠됩니다.',
+  },
+  {
+    id: 'hybrid-battle-spectacle',
+    pillLabel: '하이브리드 실전 배틀 연출',
+    pillTone: 'gold',
     title: '필드 몬스터볼 투척 배틀 + 16개 체육관 경기장 18타입 픽셀아트 VFX',
     description:
       '야생 조우와 길거리·도로 트레이너전은 그 자리에서 트레이너가 몬스터볼을 던져 포켓몬을 꺼내 싸우고, 16개 체육관전은 전용 광폭 3D 경기장에서 시네마틱하게 펼쳐집니다. 18타입 전용 픽셀아트 기술 이펙트, 양측 포켓몬 돌진·피격 반동·기절 연출, 기술명 중계 컷인, 3D 플로팅 데미지/상성/급소 팝업, 트라우마 카메라 쉐이크 & 히트스톱까지 완비했습니다.',
@@ -161,10 +169,10 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Web Play',
     badge: 'INSTANT BROWSER',
     title: '웹에서 바로 플레이 (PC · 모바일 반응형)',
-    version: 'v2.2.1',
+    version: 'v2.3.0',
     sizeText: '브라우저 즉시 실행',
     summary:
-      '별도 설치 없이 PC와 스마트폰 브라우저에서 바로 감독 커리어를 즐길 수 있는 웹 버전입니다. 하이브리드 필드 몬스터볼 배틀·18타입 픽셀아트 VFX·16개 전용 체육관 경기장·4프레임 보행·4기술 배치·경기 MVP 리포트·자동 업데이트 확인·3중 영구 저장을 모두 지원합니다.',
+      '별도 설치 없이 PC와 스마트폰 브라우저에서 바로 감독 커리어를 즐길 수 있는 웹 버전입니다. 확률 기반 야생 포켓몬 심볼 스폰·배회, 필드 몬스터볼 배틀·18타입 픽셀아트 VFX·16개 전용 체육관 경기장·4프레임 보행·4기술 배치·경기 MVP 리포트·자동 업데이트 확인·3중 영구 저장을 모두 지원합니다.',
     image: './media/shot_16_gym_stadium_battle.jpg',
     actionLabel: '▶ 웹에서 바로 플레이',
     actionHref: './play/',
@@ -177,7 +185,7 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Windows EXE',
     badge: 'WINDOWS 64-BIT',
     title: 'Windows 원클릭 설치파일 (.exe)',
-    version: 'v2.2.1',
+    version: 'v2.3.0',
     sizeText: '119 MB',
     summary:
       '압축 해제 없이 실행해 바로 설치·플레이하는 Windows x64 설치파일(Setup.exe)입니다. 몬스터볼 리그 전용 아이콘, Pretendard 한글 폰트, 사운드트랙 65곡, 102개 3D 씬, 18타입 실전 배틀 VFX 및 자동 업데이트 확인 기능이 완전 내장되어 있습니다.',
@@ -194,8 +202,8 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'macOS DMG',
     badge: 'MACOS APPLE SILICON',
     title: 'macOS 설치용 패키지 (.dmg)',
-    version: 'v2.2.1',
-    sizeText: '186 MB',
+    version: 'v2.3.0',
+    sizeText: '180 MB',
     summary:
       'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS 디스크 이미지입니다. 몬스터볼 리그 아이콘과 자동 업데이트 확인기, 하이브리드 배틀 연출 및 16개 전용 체육관 경기장 포함 102개 전 3D 씬을 가장 쾌적하게 즐깁니다.',
     image: './media/shot_18_next_gym_lineup.jpg',
@@ -208,6 +216,13 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
 ];
 
 export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
+  {
+    id: 'v23-wild-symbol-spawns',
+    title: 'NEW · 맵별 출현 확률 기반 야생 포켓몬 심볼 스폰 & AI 자율 추적',
+    caption:
+      '관동 1번도로 풀숲 위로 구구(50%)·꼬렛(40%)·캐터피(10%)가 실제 확률표에 맞춰 직접 출현해 배회합니다. 돌발 랜덤 조우 없이 AI 감독이 눈에 보이는 야생 포켓몬을 발견하고 직접 걸어가 필드 몬스터볼 배틀을 개시합니다.',
+    image: './media/shot_19_wild_spawns.jpg',
+  },
   {
     id: 'v22-gym-stadium-battle',
     title: 'NEW · 16개 체육관 전용 광폭 3D 경기장 · 18타입 VFX & 기술 컷인 · 3D 데미지 팝업',
@@ -294,7 +309,7 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
   },
   {
     id: 'options-ui',
-    title: '[O] 환경 설정 · 버전 v2.2.1 자동 업데이트 확인 · 파도타기 6종',
+    title: '[O] 환경 설정 · 버전 v2.3.0 자동 업데이트 확인 · 파도타기 6종',
     caption:
       '사운드·화면 크기·파도타기 탑승 6종·카메라·배틀 속도와 함께 macOS·Windows·WebGL 자동 업데이트 확인 기능을 제공합니다.',
     image: './media/shot_07_options.jpg',
@@ -303,11 +318,11 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
 
 export const PORTAL_RELEASES: PortalRelease[] = [
   {
-    version: 'v2.2.1',
+    version: 'v2.3.0',
     date: '2026. 12. 04.',
     isLatest: true,
     platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
-    sizeText: 'EXE 119 MB / DMG 186 MB',
+    sizeText: 'EXE 119 MB / DMG 180 MB',
     downloads: [
       {
         label: 'Windows EXE',
@@ -319,6 +334,30 @@ export const PORTAL_RELEASES: PortalRelease[] = [
         label: 'macOS DMG',
         href: PORTAL_META.dmgDirectUrl,
         filename: PORTAL_META.dmgFilename,
+      },
+    ],
+    highlights: [
+      '확률 기반 야생 포켓몬 심볼 스폰(젠) 전면 도입: 각 도로·숲·동굴·해상·연안 수역의 실제 출현 확률표(Encounters JSON)에 따라 야생 포켓몬이 풀숲·물 위에 직접 출현(육상 최대 16마리 + 연안 수역 4마리)하며 서식지 반경 3타일 내를 생동감 있게 배회',
+      '돌발 랜덤 인카운터 완전 비활성화: 빈 풀숲·동굴·물 위를 걸을 때 갑자기 보이지 않던 야생 포켓몬이 튀어나오지 않도록 기본 설정 변경(심볼 인카운터 100%) 및 풀숲 위 시인성 오프셋 적용으로 구구·꼬렛 등 야생 개체가 또렷하게 보이도록 개선',
+      'AI 감독 자율 심볼 추적 & 중복 스프라이트 제거: AI 감독이 눈에 보이는 야생 포켓몬(비전머신 요원·미포획 도감 우선)을 직접 발견해 걸어가 필드 몬스터볼 배틀을 개시하며, 전투 중 원 심볼은 숨김 처리 후 승리/포획 시 10초 뒤 확률 재젠',
+    ],
+  },
+  {
+    version: 'v2.2.1',
+    date: '2026. 12. 04.',
+    isLatest: false,
+    platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
+    sizeText: 'EXE 119 MB / DMG 186 MB',
+    downloads: [
+      {
+        label: 'Windows EXE',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.1/Pokemon-Trainer-Simulator-v2.2.1-Setup-x64.exe',
+        filename: 'Pokemon-Trainer-Simulator-v2.2.1-Setup-x64.exe',
+      },
+      {
+        label: 'macOS DMG',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.1/Pokemon-Trainer-Simulator-v2.2.1-macOS-arm64.dmg',
+        filename: 'Pokemon-Trainer-Simulator-v2.2.1-macOS-arm64.dmg',
       },
     ],
     highlights: [

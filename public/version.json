@@ -1,12 +1,12 @@
 {
-  "version": "2.2.1",
-  "tag": "v2.2.1",
+  "version": "2.3.0",
+  "tag": "v2.3.0",
   "releasedAt": "2026-12-04",
-  "releaseNotesKo": "오버월드 카메라 시야 대폭 확대(29.5m 기본 + 환경설정 가까이/표준/넓게 3단계) · 상단 관동/성도 임의 전환 버튼 및 구버전 캠페인 중복 UI 완전 제거 · 실제 플레이 데이터 100% 실시간 연동 단일 HUD 통합 · 전 맵 파트너 포켓몬 자동 동행 보강",
-  "macUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.1/Pokemon-Trainer-Simulator-v2.2.1-macOS-arm64.dmg",
-  "winUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.1/Pokemon-Trainer-Simulator-v2.2.1-Setup-x64.exe",
+  "releaseNotesKo": "확률 기반 야생 포켓몬 심볼 스폰(젠) 시스템 구현 · 맵별 실제 출현 확률표(StreamingAssets/Encounters)에 따라 풀숲·동굴·수역에 야생 포켓몬 최대 16마리+가 직접 출현 및 서식지 배회 · 빈 풀숲 돌발 랜덤 인카운터 완전 비활성화 · AI 감독 자율 심볼 추적 및 포획/승리 후 10초 확률 재젠 완비",
+  "macUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.3.0/Pokemon-Trainer-Simulator-v2.3.0-macOS-arm64.dmg",
+  "winUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.3.0/Pokemon-Trainer-Simulator-v2.3.0-Setup-x64.exe",
   "webUrl": "https://darkrabbitkr-oss.github.io/pokemon-trainer/play/",
-  "releaseUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/tag/v2.2.1",
+  "releaseUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/tag/v2.3.0",
   "portalUrl": "https://darkrabbitkr-oss.github.io/pokemon-trainer/",
   "webPlayUrl": "https://darkrabbitkr-oss.github.io/pokemon-trainer/play/"
 }
