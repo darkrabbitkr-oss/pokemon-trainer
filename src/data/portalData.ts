@@ -63,17 +63,17 @@ export interface PortalSystemCard {
 export const PORTAL_META = {
   gameTitle: '포켓몬 트레이너 시뮬레이터',
   shortTitle: '포켓몬 트레이너 시뮬레이터',
-  heroHeadline: '관동에서 은빛산까지, 원하는 트레이너로 시작해 감독처럼 지휘하다.',
+  heroHeadline: '관동에서 은빛산까지, 원하는 트레이너로 시작해 리그를 제패하다.',
   heroDescription:
-    '레드·그린·리프·심향·금선·크리스·실버·공명·명희·투지·투희 11명의 주인공과 벌레잡이 소년·엘리트 트레이너·로켓단원 등 15종 트레이너 클래스(총 26명)로 관동·성도 20개 도시 어디서나 251종 파트너와 출발하고, 프리져·썬더·파이어·뮤츠·뮤·라이코·앤테이·스이쿤·루기아·칠색조·세레비 전설·환상 11종 이벤트와 정품 HGSS OST 65곡을 정복하세요.',
-  latestVersion: 'v1.2.0',
+    '레드·그린·리프·심향·금선·크리스·실버·공명·명희·투지·투희 11명의 주인공과 벌레잡이 소년·엘리트 트레이너·로켓단원 등 15종 트레이너 클래스(총 26명)로 관동·성도 20개 도시 어디서나 251종 파트너와 출발하세요. 전 22개 도시 NPC 완전 구현(110명+동행 포켓몬·무료 회복·야외 상점·선물·친밀도 미용), 전설·환상 11종 이벤트, 사운드트랙 65곡을 모두 담았습니다.',
+  latestVersion: 'v1.2.1',
   webPlayUrl: './play/',
   winExeUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.0/Pokemon-Trainer-Simulator-v1.2.0-Setup-x64.exe',
-  winExeFilename: 'Pokemon-Trainer-Simulator-v1.2.0-Setup-x64.exe',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.1/Pokemon-Trainer-Simulator-v1.2.1-Setup-x64.exe',
+  winExeFilename: 'Pokemon-Trainer-Simulator-v1.2.1-Setup-x64.exe',
   dmgDirectUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.0/Pokemon-Trainer-Simulator-v1.2.0-macOS-arm64.dmg',
-  dmgFilename: 'Pokemon-Trainer-Simulator-v1.2.0-macOS-arm64.dmg',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.1/Pokemon-Trainer-Simulator-v1.2.1-macOS-arm64.dmg',
+  dmgFilename: 'Pokemon-Trainer-Simulator-v1.2.1-macOS-arm64.dmg',
   gatekeeperCmd: 'xattr -cr "/Applications/PokemonTrainerSimulator.app"',
   legalNotice:
     '© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.',
@@ -81,16 +81,24 @@ export const PORTAL_META = {
 
 export const PORTAL_SYSTEMS: PortalSystemCard[] = [
   {
-    id: 'legendary-events-11',
-    pillLabel: 'NEW · 전설 · 환상 11종 이벤트',
+    id: 'all-22-city-npcs',
+    pillLabel: 'NEW · 전 22도시 NPC 풀구현',
     pillTone: 'gold',
-    title: '관동 5종 · 성도 6종 전설 이벤트 & 정품 HGSS 전용 BGM 6곡',
+    title: '관동 11도시 · 성도 11도시 주민 NPC 110명+ & 도시별 특화 서비스',
     description:
-      '불탄 탑 삼전설 각성(라이코·앤테이·스이쿤), 방울탑 장로의 무지개빛날개(칠색조), 은빛날개(루기아), 강집의 GS볼(세레비), 무인발전소 썬더·쌍둥이섬 프리져·챔피언로드 파이어·하늘동굴 뮤츠·태초마을 뮤까지 전 11종 이벤트를 전용 HGSS 전설 배틀곡 6종과 [H] 전설 트래커·타운맵 ★ 마커로 완비했습니다.',
+      '태초마을 엄마·오박사·데이지부터 무지개·금빛 백화점 야외 점원, 갈색시티 낚시 명인·포켓몬 애호가 회장, 노랑시티 에스퍼 아저씨·흉내쟁이, 석영고원·은빛산 간호순·보급 점원까지 전 22개 도시마다 5명씩(총 110명 + 동행 포켓몬)과 기존 도시 NPC 27종의 고유 대사·무료 회복·상점·1회성 선물·친밀도 미용을 완비했습니다.',
+  },
+  {
+    id: 'legendary-events-11',
+    pillLabel: '전설 · 환상 11종 이벤트',
+    pillTone: 'gold',
+    title: '관동 5종 · 성도 6종 전설 이벤트 & 전설 전용 배틀 BGM 6곡',
+    description:
+      '불탄 탑 삼전설 각성(라이코·앤테이·스이쿤), 방울탑 장로의 무지개빛날개(칠색조), 은빛날개(루기아), 강집의 GS볼(세레비), 무인발전소 썬더·쌍둥이섬 프리져·챔피언로드 파이어·하늘동굴 뮤츠·태초마을 뮤까지 전 11종 이벤트를 전용 전설 배틀곡 6종과 [H] 전설 트래커·타운맵 ★ 마커로 완비했습니다.',
   },
   {
     id: 'free-career-26-origins',
-    pillLabel: 'NEW · 하드코어 커리어 & 이름 설정',
+    pillLabel: '하드코어 커리어 & 이름 설정',
     pillTone: 'crimson',
     title: '26트레이너 · 클래스별 하드코어 제한(벌레 단일 등) · 너즐록 · 직접 이름 지정',
     description:
@@ -100,13 +108,13 @@ export const PORTAL_SYSTEMS: PortalSystemCard[] = [
     id: 'world-86-scenes',
     pillLabel: '86개 3D HD-2.5D 월드',
     pillTone: 'gold',
-    title: '관동 40 · 성도 38 · 공식 특수 실내 8종 완결',
+    title: '관동 40 · 성도 38 · 특수 실내 8종 완결',
     description:
       '태초마을·상록숲·달맞이산·석영고원부터 연두마을·인주시티·불탄 탑·소용돌이섬·은빛산 정상, 그리고 실프컴퍼니·금빛 라디오타워·용의 굴·용의 사당까지 전 86개 3D 필드를 45° HD-2.5D 시점과 파도타기 탑승체(라프라스 등 6종)로 자유롭게 탐험합니다.',
   },
   {
-    id: 'fm-tactics-roster',
-    pillLabel: 'FM 스타일 전술 · 스카우트',
+    id: 'league-tactics-roster',
+    pillLabel: '전술 · 스카우트 · 자율 원정',
     pillTone: 'gold',
     title: '포켓몬 리그 선발 라인업 & 다음 상대 스카우팅',
     description:
@@ -126,23 +134,15 @@ export const PORTAL_SYSTEMS: PortalSystemCard[] = [
     pillTone: 'gold',
     title: '관동·성도 251종 도감 & 실시간 야생 서식지 1클릭 이동',
     description:
-      '관동 151종과 성도 100종 전원의 종족값·포획률·진화 계통·실제 울음소리를 열람하고, 78개 정본 인카운터 테이블을 실시간 파싱해 풀숲·동굴·수상 서식지와 출현 확률을 즉시 조회한 뒤 1클릭 공중날기로 바로 이동합니다.',
+      '관동 151종과 성도 100종 전원의 종족값·포획률·진화 계통·실제 울음소리를 열람하고, 78개 지역 인카운터 테이블을 실시간 파싱해 풀숲·동굴·수상 서식지와 출현 확률을 즉시 조회한 뒤 1클릭 공중날기로 바로 이동합니다.',
   },
   {
     id: 'live-3d-battle',
-    pillLabel: '무줌인 3D 노상 배틀',
+    pillLabel: '무줌인 3D 노상 배틀 · 사운드',
     pillTone: 'default',
-    title: '실전 턴제 3D 필드 배틀 & 기술 상성 실시간 배지',
+    title: '실전 턴제 3D 필드 배틀 · 사운드트랙 65곡 · 16종 뱃지',
     description:
-      '풀숲·동굴 바닥·수면 파도타기 조우와 필드 야생 포켓몬(25초 자동 리젠), 관동·성도 16관장·사천왕·챔피언·레드·고정 전설 배틀을 카메라 줌인 없는 3D 현장 배틀로 치릅니다. 4개 기술 버튼에 4× 초특효 / 2× 굉장 / 0.5× 반감 / 0× 무효 및 자속(STAB) 배지를 실시간 표시합니다.',
-  },
-  {
-    id: 'authentic-audio-badges',
-    pillLabel: '정품 HGSS OST · 공식 16뱃지',
-    pillTone: 'default',
-    title: '정품 하트골드 OST 59곡 · 251 울음소리 · 공식 16종 뱃지',
-    description:
-      '관동·성도 각 도시·도로·체육관·라이벌·챔피언·은빛산 결전 상황에 맞춰 정품 HGSS BGM 59곡과 BW2 효과음 14종, 1~2세대 실 울음소리 251종이 자동 전환됩니다. 공식 16종 체육관 뱃지 PNG와 3슬롯 3중 영구 저장(웹/PC)을 완벽 지원합니다.',
+      '풀숲·동굴 바닥·수면 파도타기 조우와 필드 야생 포켓몬(25초 자동 리젠), 16관장·사천왕·챔피언·레드·고정 전설 배틀을 카메라 줌인 없는 3D 현장 배틀로 치릅니다. 4×/2×/0.5×/0× 기술 상성 배지, 사운드트랙 65곡·251종 울음소리·16종 체육관 뱃지와 3중 영구 저장을 완비했습니다.',
   },
 ];
 
@@ -153,10 +153,10 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Web Play',
     badge: 'INSTANT BROWSER',
     title: '웹에서 바로 플레이 (설치 불필요)',
-    version: 'v1.2.0',
+    version: 'v1.2.1',
     sizeText: '브라우저 즉시 실행',
     summary:
-      '별도 설치 없이 브라우저에서 바로 즐기는 Unity WebGL 버전입니다. 전설·환상 11종 이벤트(키 아이템·불탄 탑 각성·마스터볼·전용 BGM 6곡), 통합 26트레이너 캐릭터 선택·클래스 설명칸, 하드코어·너즐록 룰, 정품 HGSS OST 65곡, 3중 영구 저장을 모두 지원합니다.',
+      '별도 설치 없이 브라우저에서 바로 즐기는 Unity WebGL 버전입니다. 전 22도시 NPC 풀구현(110명+·회복/상점/선물/미용), 전설·환상 11종 이벤트, 통합 26트레이너 캐릭터 선택·설명칸, 하드코어·너즐록 룰, 사운드트랙 65곡, 3중 영구 저장을 모두 지원합니다.',
     image: './media/shot_11_legendary_events.jpg',
     actionLabel: '▶ 웹에서 바로 플레이',
     actionHref: './play/',
@@ -169,10 +169,10 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Windows EXE',
     badge: 'WINDOWS 64-BIT',
     title: 'Windows 원클릭 설치파일 (.exe)',
-    version: 'v1.2.0',
+    version: 'v1.2.1',
     sizeText: '118 MB',
     summary:
-      '압축을 풀 필요 없이 실행해 바로 설치·플레이하는 Windows x64 공식 설치파일(Setup.exe)입니다. 한글 폰트(Pretendard)와 정품 HGSS OST 65곡(전설 배틀 6곡 포함)이 완전 내장되어 있으며 바탕화면 바로가기를 자동 생성합니다.',
+      '압축을 풀 필요 없이 실행해 바로 설치·플레이하는 Windows x64 설치파일(Setup.exe)입니다. 한글 폰트(Pretendard)와 사운드트랙 65곡(전설 배틀 6곡 포함)이 완전 내장되어 있으며 바탕화면 바로가기를 자동 생성합니다.',
     image: './media/shot_12_legendary_hooh.jpg',
     actionLabel: '설치파일 (.exe) 받기',
     actionHref: PORTAL_META.winExeUrl,
@@ -186,10 +186,10 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'macOS DMG',
     badge: 'MACOS APPLE SILICON',
     title: 'macOS 설치용 패키지 (.dmg)',
-    version: 'v1.2.0',
-    sizeText: '176 MB',
+    version: 'v1.2.1',
+    sizeText: '179 MB',
     summary:
-      'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS용 디스크 이미지입니다. 정품 HGSS OST 65곡과 86개 전 3D 씬을 가장 쾌적한 프레임으로 즐깁니다.',
+      'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS용 디스크 이미지입니다. 사운드트랙 65곡과 86개 전 3D 씬, 전 22도시 NPC 월드를 가장 쾌적한 프레임으로 즐깁니다.',
     image: './media/shot_08_profile_training.jpg',
     actionLabel: 'DMG 받기',
     actionHref: PORTAL_META.dmgDirectUrl,
@@ -209,14 +209,14 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
   },
   {
     id: 'legendary-hooh-ecruteak',
-    title: '인주시티 방울탑 성역 칠색조(#250) 강림 · 정품 HGSS 전설 BGM',
+    title: '인주시티 방울탑 성역 칠색조(#250) 강림 · 전용 전설 BGM',
     caption:
-      '방울탑 장로에게 무지개빛날개를 받는 즉시 칠색조가 강림하며, 6곡의 정품 HGSS 전설 전용 배틀 OST·황금 플래시·★ LEGENDARY 보스 HUD와 함께 포획 시 영구 소멸 및 세이브 영구 기록이 적용됩니다.',
+      '방울탑 장로에게 무지개빛날개를 받는 즉시 칠색조가 강림하며, 6곡의 전용 전설 배틀 OST·황금 플래시·★ LEGENDARY 보스 HUD와 함께 포획 시 영구 소멸 및 세이브 영구 기록이 적용됩니다.',
     image: './media/shot_12_legendary_hooh.jpg',
   },
   {
     id: 'title-launcher',
-    title: '통합 캐릭터 선택 · 공식 주인공 11명 & 실시간 캐릭터 설명칸',
+    title: '통합 캐릭터 선택 · 주인공·라이벌 11명 & 실시간 캐릭터 설명칸',
     caption:
       '모드 구분 없이 하나의 새 커리어 화면에서 레드·그린·리프·심향·금선·크리스·실버·공명·명희·투지·투희의 소개·초기 특전을 설명칸으로 바로 확인하고 관동·성도 20도시 어디서나 출발합니다.',
     image: './media/shot_00_title.jpg',
@@ -230,28 +230,28 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
   },
   {
     id: 'bugcatcher-viridian',
-    title: '실제 4방향 BW2 외형 교체 · 벌레잡이 소년 × 스라크 상록시티 출발',
+    title: '실제 4방향 도트 외형 교체 · 벌레잡이 소년 × 스라크 상록시티 출발',
     caption:
-      '선택한 트레이너 클래스의 실제 4방향 픽셀 스프라이트와 클래스 전용 특전(네트볼·다크볼·하이퍼볼 등)이 3D 월드·상단 HUD·세이브에 그대로 반영됩니다.',
+      '선택한 트레이너 클래스의 실제 4방향 픽셀 스프라이트와 클래스 전용 특전(네트볼·다크볼·하이퍼볼 등)이 3D 월드·상단 HUD·세이브에 그대로 반영되며, 상록시티 주민 NPC들과 바로 대화할 수 있습니다.',
     image: './media/shot_10_bugcatcher_viridian.jpg',
   },
   {
     id: 'overworld-hud',
-    title: 'HD-2.5D 3D 오버월드 · 공식 16종 뱃지 랙 · 파트너 동행',
+    title: 'HD-2.5D 3D 오버월드 · 전 22도시 NPC · 16종 뱃지 랙 · 파트너 동행',
     caption:
-      '단일 통합 FM26 상단 바와 공식 체육관 뱃지 랙, 1~2세대 파트너 포켓몬 팔로워 동행, 야생 풀숲/동굴/수면 파도타기 실시간 탐험 화면입니다.',
+      '통합 상단 바와 16종 체육관 뱃지 랙, 관동·성도 전 22개 도시 주민 NPC와 동행 포켓몬, 1~2세대 파트너 팔로워 동행, 야생 풀숲/동굴/수면 파도타기 실시간 탐험 화면입니다.',
     image: './media/shot_01_overworld_hud.jpg',
   },
   {
     id: 'kanto-map',
-    title: '[M] 관동 40거점 공식 한국어 정본 BW2 타운맵',
+    title: '[M] 관동 40거점 한국어 타운맵 & 1클릭 공중날기',
     caption:
-      '태초마을부터 블루시티·노랑시티·홍련섬·석영고원까지 관동 전 40거점을 정본 지명과 관장·야생 스카우팅 정보, 1클릭 공중날기 이동과 함께 확인합니다.',
+      '태초마을부터 블루시티·노랑시티·홍련섬·석영고원까지 관동 전 40거점을 한국어 지명과 관장·야생 스카우팅·전설 ★ 마커, 1클릭 공중날기 이동과 함께 확인합니다.',
     image: './media/shot_02_kanto_map.jpg',
   },
   {
     id: 'johto-map',
-    title: '[M] 성도 38거점 공식 한국어 정본 BW2 타운맵 & 은빛산',
+    title: '[M] 성도 38거점 한국어 타운맵 & 은빛산',
     caption:
       '연두마을·금빛시티·인주시티·분노의 호수·검은먹시티·은빛산 정상까지 성도 전 38거점과 리니어모터카 관동↔성도 직통 이동을 지원합니다.',
     image: './media/shot_03_johto_map.jpg',
@@ -279,16 +279,16 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
   },
   {
     id: 'kanto-hof',
-    title: '[H] 관동 공식 8배지 타임라인 & 석영리그 전당등록 우승 스쿼드',
+    title: '[H] 관동 8배지 타임라인 & 석영리그 전당등록 우승 스쿼드',
     caption:
-      '웅이부터 상록 그린까지 8개 공식 관동 뱃지 획득 일지와 사천왕·챔피언 격파 전당등록 우승 파티를 기록합니다.',
+      '웅이부터 상록 그린까지 8개 관동 뱃지 획득 일지와 사천왕·챔피언 격파 전당등록 우승 파티를 기록합니다.',
     image: './media/shot_05_kanto_hof.jpg',
   },
   {
     id: 'johto-mtsilver',
-    title: '[H] 성도 공식 8배지 타임라인 & 은빛산 정상 레드 격파 전설 기록',
+    title: '[H] 성도 8배지 타임라인 & 은빛산 정상 레드 격파 전설 기록',
     caption:
-      '비상부터 검은먹 이향까지 성도 8뱃지와 최종 결전 은빛산 정상 레드 격파 스쿼드를 공식 기록으로 남깁니다.',
+      '비상부터 검은먹 이향까지 성도 8뱃지와 최종 결전 은빛산 정상 레드 격파 스쿼드를 기록으로 남깁니다.',
     image: './media/shot_06_johto_mtsilver.jpg',
   },
   {
@@ -302,11 +302,11 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
 
 export const PORTAL_RELEASES: PortalRelease[] = [
   {
-    version: 'v1.2.0',
+    version: 'v1.2.1',
     date: '2026. 12. 04.',
     isLatest: true,
     platform: '웹(WebGL) · Windows .exe · macOS .dmg',
-    sizeText: 'EXE 118 MB / DMG 176 MB',
+    sizeText: 'EXE 118 MB / DMG 179 MB',
     downloads: [
       {
         label: 'Windows EXE',
@@ -321,9 +321,34 @@ export const PORTAL_RELEASES: PortalRelease[] = [
       },
     ],
     highlights: [
-      '관동 · 성도 전설 · 환상 포켓몬 11종 완전 이벤트 시스템 신설: 누락됐던 썬더(10번 도로 무인발전소)·칠색조(인주시티 방울탑 성역)·뮤츠(블루시티 하늘동굴 앞)·뮤(태초마을 남서 숲가) 및 라이코(37번 도로)·앤테이(38번 도로) 포함 전 11종 완전체 배치',
+      '관동 11개 도시 · 성도 11개 도시(전 22개 도시) NPC 완전 구현: 각 도시당 5명씩 총 110명의 신규 주민 NPC와 동행 포켓몬을 길막·시야 가림 없는 지점에 배치(태초마을 엄마·오박사·데이지, 상록 할아버지, 회색 박물관 화석연구원, 블루 자전거점 주인, 갈색 낚시 명인·애호가 회장, 무지개·금빛 백화점 점원·할머니 찻집, 노랑 에스퍼 아저씨·흉내쟁이, 석영고원·은빛산 간호순·보급 점원 등)',
+      '도시별 특화 인터랙션 4종 정식 지원: 무료 파티 완치(엄마·찻집 할머니·담청 카페·석영고원/은빛산 간호순), 야외 상점 즉시 오픈(백화점·보급 점원), 친밀도 미용 케어(데이지·금빛 지하 미용사), 중복 없는 1회성 아이템 선물(하이퍼볼·만병통치약·자전거·이상한사탕 등, 세이브 영구 기록)',
+      '기존 도시 NPC 27종 고유 한국어 대사 전원 보강: 단풍/유빈/수호/목탄 장인/사파리 가이드/자전거 사이클리스트/게임코너 단원 등 기존에 공용 대사를 쓰던 모든 도시 NPC에게 지역 맞춤 대사와 이모트 적용',
+      '포털 홈페이지 및 인게임 표기 전면 정비: 불필요한 외부 명칭·문구를 정리하고 포켓몬 트레이너 시뮬레이터 고유의 깔끔한 안내 문구로 통일',
+    ],
+  },
+  {
+    version: 'v1.2.0',
+    date: '2026. 12. 04.',
+    isLatest: false,
+    platform: '웹(WebGL) · Windows .exe · macOS .dmg',
+    sizeText: 'EXE 118 MB / DMG 176 MB',
+    downloads: [
+      {
+        label: 'Windows EXE',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.0/Pokemon-Trainer-Simulator-v1.2.0-Setup-x64.exe',
+        filename: 'Pokemon-Trainer-Simulator-v1.2.0-Setup-x64.exe',
+      },
+      {
+        label: 'macOS DMG',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.0/Pokemon-Trainer-Simulator-v1.2.0-macOS-arm64.dmg',
+        filename: 'Pokemon-Trainer-Simulator-v1.2.0-macOS-arm64.dmg',
+      },
+    ],
+    highlights: [
+      '관동 · 성도 전설 · 환상 포켓몬 11종 완전 이벤트 시스템 신설: 썬더(10번 도로 무인발전소)·칠색조(인주시티 방울탑 성역)·뮤츠(블루시티 하늘동굴 앞)·뮤(태초마을 남서 숲가)·라이코(37번 도로)·앤테이(38번 도로) 포함 전 11종 완전체 배치',
       '단계별 해금 & 키 아이템 스토리 이벤트 구현: 불탄 탑 유빈·수호 삼전설 각성, 고동마을 강집 [GS볼](세레비), 인주시티 방울탑 장로 [무지개빛날개](칠색조), 금빛 라디오타워 국장/담청 선원 [은빛날개](루기아), 실프컴퍼니 사장/8배지 [마스터볼 ×1] + 배지 자동 해금 이중 루트 지원',
-      '정품 HGSS 전설 전용 배틀 OST 6곡 추가(총 65곡): 칠색조·루기아·라이코·앤테이·스이쿤·고대전설(삼새/뮤츠/뮤/세레비) 각각 정품 전용 배틀곡 자동 재생',
+      '전설 전용 배틀 OST 6곡 추가(총 65곡): 칠색조·루기아·라이코·앤테이·스이쿤·고대전설(삼새/뮤츠/뮤/세레비) 각각 전용 배틀곡 자동 재생',
       '전설 연출 · 보스 HUD · 영구 저장 완비: 조우 화면 플래시 + ★ LEGENDARY 배틀 보스 HUD + 포획 시 영구 소멸(격파/도망 시 재방문 재도전) + F5/F9 및 웹 3중 세이브 영구 보존',
       '[H] ★ 전설 이벤트 트래커 탭(키 아이템 칩 + 11종 현황 + 1클릭 공중날기) 및 [M] 관동·성도 타운맵 황금 ★ 전설 마커·지역 정보 카드 신설',
     ],
@@ -347,7 +372,7 @@ export const PORTAL_RELEASES: PortalRelease[] = [
       },
     ],
     highlights: [
-      '타이틀 모드 분리 제거 — [새 커리어 | 이어하기] 단일 통합 UI로 개편: 스토리 출발과 자유 커리어의 경계를 없애고 한 화면에서 공식 주인공·라이벌 11명 + 트레이너 클래스 15종(총 26종)과 관동·성도 20도시·전국 251종 파트너를 자유롭게 조합해 출발',
+      '타이틀 모드 분리 제거 — [새 커리어 | 이어하기] 단일 통합 UI로 개편: 스토리 출발과 자유 커리어의 경계를 없애고 한 화면에서 주인공·라이벌 11명 + 트레이너 클래스 15종(총 26종)과 관동·성도 20도시·전국 251종 파트너를 자유롭게 조합해 출발',
       '실시간 캐릭터·클래스 설명칸(Dossier Card) 신설: 캐릭터 선택 그리드 바로 아래에 선택된 트레이너의 픽셀 초상화, 조합된 트레이너명(예: 벌레잡이 소년 철수), 역할·하드코어 배지, 간단한 클래스 소개 문구, 초기 특전 및 하드코어 제한 룰을 한눈에 표시',
       '전용 [이어하기] 탭 신설: 저장된 슬롯 개수 배지 표시와 함께 각 슬롯의 저장된 트레이너 픽셀 초상화·이름·하드코어 태그·지역·배지·자금을 깔끔하게 열람',
     ],
@@ -371,10 +396,10 @@ export const PORTAL_RELEASES: PortalRelease[] = [
       },
     ],
     highlights: [
-      '클래스별 하드코어 제한 룰 정식 구현(ON/OFF 가능, 클래스 선택 시 기본 ON): 벌레잡이 소년(벌레 단일 22종), 낚시꾼(물 단일), 태권왕(격투 단일), 등산가(바위·땅), 반바지 꼬마(노말·비행), 미니치마(노말·전기·물·불꽃), 포켓몬 레인저(자연 5속성), 연구원(전기·에스퍼·강철·독+폴리곤), 로켓단원(악·독·고스트+나옹), 엘리트 트레이너·브리더(배틀 회복템 금지 + 주타입 중복 금지), 베테랑 트레이너(파티 4인 제한 + 배틀 회복템 금지)',
+      '클래스별 하드코어 제한 룰 구현(ON/OFF 가능, 클래스 선택 시 기본 ON): 벌레잡이 소년(벌레 단일 22종), 낚시꾼(물 단일), 태권왕(격투 단일), 등산가(바위·땅), 반바지 꼬마(노말·비행), 미니치마(노말·전기·물·불꽃), 포켓몬 레인저(자연 5속성), 연구원(전기·에스퍼·강철·독+폴리곤), 로켓단원(악·독·고스트+나옹), 엘리트 트레이너·브리더(배틀 회복템 금지 + 주타입 중복 금지), 베테랑 트레이너(파티 4인 제한 + 배틀 회복템 금지)',
       '실전 게임플레이 4중 강제 적용: 파트너 선택 모달 자동 필터링, 야생 배틀 볼 투척 차단(볼 소모 없음), 배틀 중 회복템 차단, PC박스([B]/[P]) 파티 편입 차단',
       '선택형 너즐록(기절 시 영구 은퇴) 챌린지 토글 신설: 전투에서 쓰러진 동료는 PC 추모 박스로 이동하며 포켓몬센터·기력의조각 부활 불가',
-      '트레이너 이름 직접 입력(스토리 & 자유 커리어 모두 지원): 데스크톱 직접 입력 + 웹(WebGL) 전용 네이티브 한글 IME 입력 모달 + 랜덤 이름 추천 버튼(클래스 선택 시 "벌레잡이 소년 철수" 정통 포켓몬 표기 자동 조합)',
+      '트레이너 이름 직접 입력(전체 캐릭터 지원): 데스크톱 직접 입력 + 웹(WebGL) 전용 네이티브 한글 IME 입력 모달 + 랜덤 이름 추천 버튼(클래스 선택 시 "벌레잡이 소년 철수" 표기 자동 조합)',
       '상단 파트너 독 하드코어 뱃지·커스텀 이름 표시 및 F5/F9·웹 3중 세이브 완벽 영구 보존',
     ],
   },
@@ -397,10 +422,10 @@ export const PORTAL_RELEASES: PortalRelease[] = [
       },
     ],
     highlights: [
-      '자유 커리어(트레이너 오리진) 모드 신설: 벌레잡이 소년·엘리트 트레이너(남/여)·반바지 꼬마·미니치마·포켓몬 레인저(남/여)·태권왕·낚시꾼·등산가·연구원·베테랑 트레이너·포켓몬 브리더·로켓단원(남/여) 15종 클래스로 관동·성도 20개 도시 아무 곳에서나 출발',
-      '관동·성도·하나 공식 주인공 & 라이벌 11명 완비: 레드·그린·리프(관동) · 심향·금선·크리스·실버(성도) · 공명·명희·투지·투희(하나) — BW2 주인공 정식 한국어 명칭 공명 반영',
+      '자유 커리어(트레이너 오리진) 신설: 벌레잡이 소년·엘리트 트레이너(남/여)·반바지 꼬마·미니치마·포켓몬 레인저(남/여)·태권왕·낚시꾼·등산가·연구원·베테랑 트레이너·포켓몬 브리더·로켓단원(남/여) 15종 클래스로 관동·성도 20개 도시 아무 곳에서나 출발',
+      '관동·성도·하나 주인공 & 라이벌 11명 완비: 레드·그린·리프(관동) · 심향·금선·크리스·실버(성도) · 공명·명희·투지·투희(하나) 한국어 명칭 반영',
       '전국도감 251종 자유 파트너 선택 모달: 클래스별 추천 6종 외 관동 #001~#151 · 성도 #152~#251 전 251종(지역·18타입 필터) 중 원하는 포켓몬 1마리와 클래식 Lv.8 / 도시 적정 레벨로 즉시 출발',
-      '실제 4방향 BW2 오버월드 외형 교체 + 클래스별 초기 특전(네트볼/하이퍼볼/다크볼/다이브볼/헤비볼 등) + 파트너 독 트레이너 아이덴티티 표시 및 F5/F9·웹 3중 세이브 완벽 영구 보존',
+      '실제 4방향 도트 오버월드 외형 교체 + 클래스별 초기 특전(네트볼/하이퍼볼/다크볼/다이브볼/헤비볼 등) + 파트너 독 트레이너 아이덴티티 표시 및 F5/F9·웹 3중 세이브 완벽 영구 보존',
       '크로스 타깃 빌드 안정화(macOS/Windows/WebGL 명시적 타깃 전환) 및 다중 파트너 씬(상록시티 등) 인접 파트너 매칭 보정',
     ],
   },
@@ -423,10 +448,10 @@ export const PORTAL_RELEASES: PortalRelease[] = [
       },
     ],
     highlights: [
-      'Darkrabbit 공식 웹 즉시 플레이(Unity WebGL) 정식 지원: <38MB 청크 스트리밍 로더, Pretendard 한글 폰트 완전 내장, 정품 HGSS ROM OST 59곡 + 251종 울음소리 + BW2 SE Web Audio 스트리밍, LocalStorage + IndexedDB + .json 3중 세이브 보호',
-      '공식 관동·성도 16종 체육관 뱃지 PNG 전 화면 적용 (상단 HUD · [H] 8배지 타임라인 · [B] 배지함 · [P] 다음 상대 스카우트, 미획득 슬롯 다크 슬레이트 실루엣 자동 표시)',
+      'Darkrabbit 웹 즉시 플레이(Unity WebGL) 정식 지원: <38MB 청크 스트리밍 로더, Pretendard 한글 폰트 완전 내장, 사운드트랙·251종 울음소리·효과음 Web Audio 스트리밍, LocalStorage + IndexedDB + .json 3중 세이브 보호',
+      '관동·성도 16종 체육관 뱃지 아이콘 전 화면 적용 (상단 HUD · [H] 8배지 타임라인 · [B] 배지함 · [P] 다음 상대 스카우트, 미획득 슬롯 다크 슬레이트 실루엣 자동 표시)',
       '포켓몬 상세 프로필 & 개별 육성실 신설: 6능력치 실능/IV/EV 분포 바, 개별 노력치 특훈(+24 EV), Lv.50+ 은왕관/금왕관 대단한 특훈, 510 EV 리본, 돌/통신/보류 즉시 진화, 지닌 물건 8종, 기술 순서(위/아래)·떠올리기·기술머신(TM) 습득',
-      '251종 전국 포켓몬 도감 & 실시간 야생 서식지 레이더([X]) 신설: 지역/포획/타입 필터, 종족값 정렬, 실 울음소리, 클릭형 진화 계통, 78개 정본 인카운터 JSON 기반 실시간 서식지 1클릭 공중날기 이동',
+      '251종 전국 포켓몬 도감 & 실시간 야생 서식지 레이더([X]) 신설: 지역/포획/타입 필터, 종족값 정렬, 실 울음소리, 클릭형 진화 계통, 78개 지역 인카운터 테이블 기반 실시간 서식지 1클릭 공중날기 이동',
       '실전 3D 필드 배틀 기술 상성 프리뷰(4× 초특효 / 2× 굉장 / 0.5× 반감 / 0× 무효 + 자속) 및 [P] 포켓몬 리그 선발 라인업 보드 · 다음 주요 상대 스카우팅 스트립 완비',
       '전 86개 3D HD-2.5D 씬(관동 40 · 성도 38 · 실프컴퍼니/라디오타워/용의 굴/용의 사당 등 특수 실내 8) + 동굴/숲/수로 바닥 조우 & 필드 야생 포켓몬 25초 자동 리젠 완결',
     ],
@@ -450,9 +475,9 @@ export const PORTAL_FAQS: PortalFaq[] = [
       '비상업 개인 팬게임 빌드이므로 Apple 공증(Notarization) 대신 애드혹 서명이 적용되어 있습니다. 응용 프로그램 폴더로 옮긴 뒤 아래 터미널 명령을 한 번 실행해 주세요: <code>xattr -cr "/Applications/PokemonTrainerSimulator.app"</code>',
   },
   {
-    question: '직접 걸어 다니는 RPG 모드와 FM 스타일 자율 관전 모드의 차이는 무엇인가요?',
+    question: '직접 걸어 다니는 RPG 모드와 자율 관전 모드의 차이는 무엇인가요?',
     answer:
-      '둘 다 한 게임 안에서 실시간으로 오갈 수 있습니다! <code>WASD</code>로 직접 86개 3D 마을·도로·동굴·수로를 걸으며 야생 배틀·포획·체육관 도전을 즐길 수 있고, 상단 바의 <strong>관동 리그 진행 / 성도 여정 진행</strong>을 누르면 감독(FM)처럼 1x/2x/4x 배속으로 스쿼드의 자율 모험과 전당등록·은빛산 결전을 지휘·관전할 수 있습니다.',
+      '둘 다 한 게임 안에서 실시간으로 오갈 수 있습니다! <code>WASD</code>로 직접 86개 3D 마을·도로·동굴·수로를 걸으며 22개 도시 주민 NPC 대화·야생 배틀·포획·체육관 도전·전설 이벤트를 즐길 수 있고, 상단 바의 <strong>관동 리그 진행 / 성도 여정 진행</strong>을 누르면 1x/2x/4x 배속으로 스쿼드의 자율 모험과 전당등록·은빛산 결전을 지휘·관전할 수 있습니다.',
   },
   {
     question: '개체 상세 프로필과 251종 전국 도감은 어떻게 열 수 있나요?',
@@ -462,6 +487,6 @@ export const PORTAL_FAQS: PortalFaq[] = [
   {
     question: '상업적 목적이나 수익 창출이 있는 프로젝트인가요?',
     answer:
-      '아닙니다. 본 프로젝트는 포켓몬스터 1~2세대(관동·성도)와 HD-2.5D·Football Manager 스타일 시뮬레이션을 좋아하는 개인이 제작한 100% 비영리·비상업 팬메이드 게임입니다.',
+      '아닙니다. 본 프로젝트는 포켓몬스터 1~2세대(관동·성도)와 HD-2.5D 전략 트레이너 시뮬레이션을 좋아하는 개인이 제작한 100% 비영리·비상업 팬메이드 게임입니다.',
   },
 ];

@@ -110,7 +110,7 @@ function mount(): void {
           <img class="brand-icon" src="./media/icon.png" alt="포켓몬 트레이너 시뮬레이터 앱 아이콘" />
           <div class="brand-copy">
             <span class="brand-name">${PORTAL_META.shortTitle}</span>
-            <span class="brand-tag">관동·성도 HD-2.5D · FM 육성</span>
+            <span class="brand-tag">관동·성도 HD-2.5D · 트레이너 육성</span>
           </div>
         </a>
 
@@ -195,7 +195,7 @@ function mount(): void {
                   <div class="app-meta-line">
                     <span class="pill pill-crimson tabular">${PORTAL_META.latestVersion}</span>
                     <span class="pill pill-gold tabular" id="owner-total-pill" hidden></span>
-                    <span>HD-2.5D 관동·성도 86씬 탐험 · FM 전술/개별 육성실 · 251종 전국 도감 · 정품 HGSS OST</span>
+                    <span>HD-2.5D 관동·성도 86씬 탐험 · 22도시 NPC · 전술/개별 육성실 · 251종 도감 · 전설 11종 이벤트</span>
                   </div>
                 </div>
               </div>
@@ -212,11 +212,11 @@ function mount(): void {
               </div>
               <div class="spec-cell">
                 <span class="spec-label">포켓몬 · 뱃지 · 도감</span>
-                <span class="spec-value tabular">251종 전국 도감 · 공식 16뱃지</span>
+                <span class="spec-value tabular">251종 전국 도감 · 16종 체육관 뱃지</span>
               </div>
               <div class="spec-cell">
                 <span class="spec-label">사운드 완전 내장</span>
-                <span class="spec-value tabular">정품 HGSS 59곡 · 251 울음소리</span>
+                <span class="spec-value tabular">사운드트랙 65곡 · 251 울음소리</span>
               </div>
               <div class="spec-cell">
                 <span class="spec-label">지원 환경 · 세이브</span>
@@ -230,7 +230,7 @@ function mount(): void {
           <div class="section-header">
             <div>
               <h2 class="section-title">핵심 시스템 · ${PORTAL_META.latestVersion} 주요 특징</h2>
-              <p class="section-desc">관동·성도 86개 3D 월드 직접 탐험과 FM 스타일 전술·개별 육성실·251종 도감·정품 하트골드 사운드를 하나로 결합했습니다.</p>
+              <p class="section-desc">관동·성도 86개 3D 월드와 22도시 NPC 탐험, 전략 전술·개별 육성실·251종 도감·전설 11종 이벤트를 하나로 결합했습니다.</p>
             </div>
             <a class="btn-chip" href="#downloads">
               <span>${PORTAL_META.latestVersion} 패치 내역</span>${ICONS.arrowRight(13)}
@@ -262,7 +262,7 @@ function mount(): void {
           <div class="section-header">
             <div>
               <h2 class="section-title">탐험 · 전술 · 배틀 조작 가이드</h2>
-              <p class="section-desc">직관적인 키보드/마우스 조작으로 3D 필드 탐험, 파도타기, 턴제 배틀, FM 전술실과 도감·육성실을 즉시 오갑니다.</p>
+              <p class="section-desc">직관적인 키보드/마우스 조작으로 3D 필드 탐험, 파도타기, 턴제 배틀, 전술·스쿼드실과 도감·육성실을 즉시 오갑니다.</p>
             </div>
             <a class="btn-chip" href="${PORTAL_META.webPlayUrl}">
               <span>웹에서 바로 체험</span>${ICONS.arrowRight(13)}
@@ -306,10 +306,10 @@ function mount(): void {
               </div>
 
               <div class="ctrl-hand-col">
-                <span class="ctrl-hand-label">FM 포털 · 도감 · 육성 단축키</span>
+                <span class="ctrl-hand-label">전술 · 도감 · 육성 단축키</span>
                 <div class="arrow-cluster">
                   <div class="arrow-top">
-                    <div class="keycap-unit is-arrow"><kbd>M</kbd><span>BW2 타운맵</span></div>
+                    <div class="keycap-unit is-arrow"><kbd>M</kbd><span>타운맵</span></div>
                     <div class="keycap-unit is-arrow"><kbd>P</kbd><span>전술·스쿼드</span></div>
                     <div class="keycap-unit is-arrow"><kbd>X</kbd><span>251 전국 도감</span></div>
                   </div>
@@ -338,7 +338,7 @@ function mount(): void {
 
               <div class="ctrl-side-box is-defense">
                 <div class="ctrl-side-title">
-                  <span class="pill pill-crimson">◆ FM 스타일 감독 · 육성 모드</span>
+                  <span class="pill pill-crimson">◆ 리그 감독 · 육성 시뮬레이션</span>
                   <strong>선발 라인업 · 개별 육성실 · 251종 서식지 스카우트</strong>
                 </div>
                 <ul class="ctrl-kv-list">
