@@ -1,0 +1,321 @@
+export interface PortalActionLink {
+  label: string;
+  href: string;
+  downloadFilename?: string;
+  external?: boolean;
+}
+
+export interface PortalEdition {
+  id: string;
+  platformKey: 'web' | 'windows' | 'macos';
+  platformLabel: string;
+  badge: string;
+  title: string;
+  version: string;
+  sizeText: string;
+  summary: string;
+  image: string;
+  actionLabel: string;
+  actionHref: string;
+  downloadFilename?: string;
+  secondaryAction?: PortalActionLink;
+  external: boolean;
+  requirement: string;
+}
+
+export interface PortalPreviewShot {
+  id: string;
+  title: string;
+  caption: string;
+  image: string;
+}
+
+export interface PortalReleaseDownload {
+  label: string;
+  href: string;
+  filename: string;
+  primary?: boolean;
+}
+
+export interface PortalRelease {
+  version: string;
+  date: string;
+  isLatest: boolean;
+  platform: string;
+  sizeText: string;
+  downloads: PortalReleaseDownload[];
+  highlights: string[];
+}
+
+export interface PortalFaq {
+  question: string;
+  answer: string;
+}
+
+export interface PortalSystemCard {
+  id: string;
+  pillLabel: string;
+  pillTone: 'gold' | 'crimson' | 'default';
+  title: string;
+  description: string;
+}
+
+export const PORTAL_META = {
+  gameTitle: '포켓몬 트레이너 시뮬레이터',
+  shortTitle: '포켓몬 트레이너 시뮬레이터',
+  heroHeadline: '관동에서 은빛산까지, 감독처럼 지휘하고 직접 걷다.',
+  heroDescription:
+    '관동 40거점 · 성도 38거점 · 공식 특수 실내 8곳(실프컴퍼니·라디오타워·용의 굴·용의 사당 등) 총 86개 HD-2.5D 3D 월드를 직접 걷고 파도타기하며, Football Manager 스타일 전술 플래너·개별 육성실(IV/EV·특훈·TM)·251종 전국 도감 & 서식지 레이더·정품 HGSS OST 59곡까지 한 편에 담았습니다.',
+  latestVersion: 'v0.99.0',
+  webPlayUrl: './play/',
+  winExeUrl:
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v0.99.0/Pokemon-Trainer-Simulator-v0.99.0-Setup-x64.exe',
+  winExeFilename: 'Pokemon-Trainer-Simulator-v0.99.0-Setup-x64.exe',
+  dmgDirectUrl:
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v0.99.0/Pokemon-Trainer-Simulator-v0.99.0-macOS-arm64.dmg',
+  dmgFilename: 'Pokemon-Trainer-Simulator-v0.99.0-macOS-arm64.dmg',
+  gatekeeperCmd: 'xattr -cr "/Applications/PokemonTrainerSimulator.app"',
+  legalNotice:
+    '© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.',
+};
+
+export const PORTAL_SYSTEMS: PortalSystemCard[] = [
+  {
+    id: 'world-86-scenes',
+    pillLabel: '86개 3D HD-2.5D 월드',
+    pillTone: 'crimson',
+    title: '관동 40 · 성도 38 · 공식 특수 실내 8종 완결',
+    description:
+      '태초마을·상록숲·달맞이산·석영고원부터 연두마을·인주시티·불탄 탑·소용돌이섬·은빛산 정상, 그리고 실프컴퍼니·금빛 라디오타워·용의 굴·용의 사당까지 전 86개 3D 필드를 45° HD-2.5D 시점과 파도타기 탑승체(라프라스 등 6종)로 자유롭게 탐험합니다.',
+  },
+  {
+    id: 'fm-tactics-roster',
+    pillLabel: 'FM 스타일 전술 · 스카우트',
+    pillTone: 'gold',
+    title: '포켓몬 리그 선발 라인업 & 다음 상대 스카우팅',
+    description:
+      '선두 에이스(1번)·주력 교대(2–3번)·후발 예비(4–6번) 출전 순서를 클릭 한 번으로 교체하고, 다음 체육관 관장·사천왕·챔피언·은빛산 레드의 전문 타입과 현재 파티의 상성 유불리를 실시간으로 진단합니다. 자율 원정 관전(1x/2x/4x)과 직접 탐험을 자유롭게 오갑니다.',
+  },
+  {
+    id: 'profile-training-room',
+    pillLabel: '개별 육성실 · IV/EV · TM',
+    pillTone: 'crimson',
+    title: '6능력치 정밀 분석 · 노력치 특훈 · 기술 떠올리기/TM',
+    description:
+      '파티와 박스의 모든 포켓몬을 상세 프로필로 열어 6능력치 실능·개체값(IV)·노력치(EV 510)를 한눈에 확인합니다. 물리/특수 스위퍼·탱커 개별 노력치 특훈, Lv.50+ 은왕관/금왕관 대단한 특훈, 510 EV 리본, 진화의돌/통신 즉시 진화, 지닌 물건 8종, 기술 떠올리기 & 기술머신(TM)까지 완비했습니다.',
+  },
+  {
+    id: 'pokedex-251-radar',
+    pillLabel: '251종 전국 도감 · [X]',
+    pillTone: 'gold',
+    title: '관동·성도 251종 도감 & 실시간 야생 서식지 1클릭 이동',
+    description:
+      '관동 151종과 성도 100종 전원의 종족값·포획률·진화 계통·실제 울음소리를 열람하고, 78개 정본 인카운터 테이블을 실시간 파싱해 풀숲·동굴·수상 서식지와 출현 확률을 즉시 조회한 뒤 1클릭 공중날기로 바로 이동합니다.',
+  },
+  {
+    id: 'live-3d-battle',
+    pillLabel: '무줌인 3D 노상 배틀',
+    pillTone: 'default',
+    title: '실전 턴제 3D 필드 배틀 & 기술 상성 실시간 배지',
+    description:
+      '풀숲·동굴 바닥·수면 파도타기 조우와 필드 야생 포켓몬(25초 자동 리젠), 관동·성도 16관장·사천왕·챔피언·레드·고정 전설 배틀을 카메라 줌인 없는 3D 현장 배틀로 치릅니다. 4개 기술 버튼에 4× 초특효 / 2× 굉장 / 0.5× 반감 / 0× 무효 및 자속(STAB) 배지를 실시간 표시합니다.',
+  },
+  {
+    id: 'authentic-audio-badges',
+    pillLabel: '정품 HGSS OST · 공식 16뱃지',
+    pillTone: 'default',
+    title: '정품 하트골드 OST 59곡 · 251 울음소리 · 공식 16종 뱃지',
+    description:
+      '관동·성도 각 도시·도로·체육관·라이벌·챔피언·은빛산 결전 상황에 맞춰 정품 HGSS BGM 59곡과 BW2 효과음 14종, 1~2세대 실 울음소리 251종이 자동 전환됩니다. 공식 16종 체육관 뱃지 PNG와 3슬롯 3중 영구 저장(웹/PC)을 완벽 지원합니다.',
+  },
+];
+
+export const PORTAL_EDITIONS: PortalEdition[] = [
+  {
+    id: 'web-play',
+    platformKey: 'web',
+    platformLabel: 'Web Play',
+    badge: 'INSTANT BROWSER',
+    title: '웹에서 바로 플레이 (설치 불필요)',
+    version: 'v0.99.0',
+    sizeText: '브라우저 즉시 실행',
+    summary:
+      '별도 설치 없이 브라우저에서 바로 즐기는 Unity WebGL 버전입니다. 관동·성도 86개 3D 씬, 정품 HGSS OST 59곡, 251종 울음소리, LocalStorage + IndexedDB + .json 백업 3중 영구 저장을 모두 지원합니다.',
+    image: './media/shot_00_title.jpg',
+    actionLabel: '▶ 웹에서 바로 플레이',
+    actionHref: './play/',
+    external: false,
+    requirement: 'Chrome · Edge · Safari · Firefox',
+  },
+  {
+    id: 'windows-exe',
+    platformKey: 'windows',
+    platformLabel: 'Windows EXE',
+    badge: 'WINDOWS 64-BIT',
+    title: 'Windows 원클릭 설치파일 (.exe)',
+    version: 'v0.99.0',
+    sizeText: '111 MB',
+    summary:
+      '압축을 풀 필요 없이 실행해 바로 설치·플레이하는 Windows x64 공식 설치파일(Setup.exe)입니다. 한글 폰트(Pretendard)와 정품 HGSS OST 59곡이 완전 내장되어 있으며 바탕화면 바로가기를 자동 생성합니다.',
+    image: './media/shot_04_tactics_squad.jpg',
+    actionLabel: '설치파일 (.exe) 받기',
+    actionHref: PORTAL_META.winExeUrl,
+    downloadFilename: PORTAL_META.winExeFilename,
+    external: false,
+    requirement: 'Windows 10 / 11 (x64)',
+  },
+  {
+    id: 'macos-dmg',
+    platformKey: 'macos',
+    platformLabel: 'macOS DMG',
+    badge: 'MACOS APPLE SILICON',
+    title: 'macOS 설치용 패키지 (.dmg)',
+    version: 'v0.99.0',
+    sizeText: '167 MB',
+    summary:
+      'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS용 디스크 이미지입니다. 정품 HGSS OST와 86개 전 3D 씬을 가장 쾌적한 프레임으로 즐깁니다.',
+    image: './media/shot_08_profile_training.jpg',
+    actionLabel: 'DMG 받기',
+    actionHref: PORTAL_META.dmgDirectUrl,
+    downloadFilename: PORTAL_META.dmgFilename,
+    external: false,
+    requirement: 'macOS 12+ (Apple Silicon)',
+  },
+];
+
+export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
+  {
+    id: 'title-launcher',
+    title: '풀블리드 16:9 황혼 스타디움 타이틀 & 커리어 레일',
+    caption:
+      '관동·성도 지역과 스타팅 포켓몬(피카츄·파이리·꼬부기·이상해씨 / 브케인·리아코·치코리타)을 고르고 즉시 탐험하거나 3슬롯 세이브로 이어하기를 시작합니다.',
+    image: './media/shot_00_title.jpg',
+  },
+  {
+    id: 'overworld-hud',
+    title: 'HD-2.5D 3D 오버월드 · 공식 16종 뱃지 랙 · 파트너 동행',
+    caption:
+      '단일 통합 FM26 상단 바와 공식 체육관 뱃지 랙, 1~2세대 파트너 포켓몬 팔로워 동행, 야생 풀숲/동굴/수면 파도타기 실시간 탐험 화면입니다.',
+    image: './media/shot_01_overworld_hud.jpg',
+  },
+  {
+    id: 'kanto-map',
+    title: '[M] 관동 40거점 공식 한국어 정본 BW2 타운맵',
+    caption:
+      '태초마을부터 블루시티·노랑시티·홍련섬·석영고원까지 관동 전 40거점을 정본 지명과 관장·야생 스카우팅 정보, 1클릭 공중날기 이동과 함께 확인합니다.',
+    image: './media/shot_02_kanto_map.jpg',
+  },
+  {
+    id: 'johto-map',
+    title: '[M] 성도 38거점 공식 한국어 정본 BW2 타운맵 & 은빛산',
+    caption:
+      '연두마을·금빛시티·인주시티·분노의 호수·검은먹시티·은빛산 정상까지 성도 전 38거점과 리니어모터카 관동↔성도 직통 이동을 지원합니다.',
+    image: './media/shot_03_johto_map.jpg',
+  },
+  {
+    id: 'tactics-squad',
+    title: '[P] 포켓몬 리그 선발 라인업 보드 & 다음 상대 스카우트',
+    caption:
+      '포켓볼 엠블럼 전술 보드에서 선두·주력·예비 순서를 클릭 교체하고, 다음 체육관 관장/사천왕·챔피언/레드 대비 파티 상성 판정을 실시간 확인합니다.',
+    image: './media/shot_04_tactics_squad.jpg',
+  },
+  {
+    id: 'profile-training',
+    title: '포켓몬 상세 프로필 & 개별 육성실 (IV/EV · 특훈 · TM)',
+    caption:
+      '6능력치 실능·IV·EV 분포 바, 개별 노력치 특훈, 은왕관/금왕관 대단한 특훈, 노력 리본, 진화의돌/통신 진화, 지닌 물건, 기술 떠올리기 & TM 습득을 한 화면에 담았습니다.',
+    image: './media/shot_08_profile_training.jpg',
+  },
+  {
+    id: 'pokedex-scout',
+    title: '[X] 251종 전국 포켓몬 도감 & 실시간 야생 서식지 레이더',
+    caption:
+      '지역·포획·타입 필터와 종족값 정렬, 실제 울음소리 재생, 클릭형 진화 계통, 78개 인카운터 테이블 기반 실시간 야생 서식지 1클릭 공중날기를 제공합니다.',
+    image: './media/shot_09_pokedex_scout.jpg',
+  },
+  {
+    id: 'kanto-hof',
+    title: '[H] 관동 공식 8배지 타임라인 & 석영리그 전당등록 우승 스쿼드',
+    caption:
+      '웅이부터 상록 그린까지 8개 공식 관동 뱃지 획득 일지와 사천왕·챔피언 격파 전당등록 우승 파티를 기록합니다.',
+    image: './media/shot_05_kanto_hof.jpg',
+  },
+  {
+    id: 'johto-mtsilver',
+    title: '[H] 성도 공식 8배지 타임라인 & 은빛산 정상 레드 격파 전설 기록',
+    caption:
+      '비상부터 검은먹 이향까지 성도 8뱃지와 최종 결전 은빛산 정상 레드 격파 스쿼드를 공식 기록으로 남깁니다.',
+    image: './media/shot_06_johto_mtsilver.jpg',
+  },
+  {
+    id: 'options-ui',
+    title: '[O] 환경 설정 · 파도타기 탑승 6종 · 사운드 · 카메라',
+    caption:
+      '사운드 ON/OFF 및 BGM·효과음·울음소리 볼륨, 라프라스·갸라도스·거북왕·장크로다일·만타인 등 파도타기 탑승체 6종, 시점·배틀 속도를 즉시 전환합니다.',
+    image: './media/shot_07_options.jpg',
+  },
+];
+
+export const PORTAL_RELEASES: PortalRelease[] = [
+  {
+    version: 'v0.99.0',
+    date: '2026. 12. 03.',
+    isLatest: true,
+    platform: '웹(WebGL) · Windows .exe · macOS .dmg',
+    sizeText: 'EXE 111 MB / DMG 167 MB',
+    downloads: [
+      {
+        label: 'Windows EXE',
+        href: PORTAL_META.winExeUrl,
+        filename: PORTAL_META.winExeFilename,
+        primary: true,
+      },
+      {
+        label: 'macOS DMG',
+        href: PORTAL_META.dmgDirectUrl,
+        filename: PORTAL_META.dmgFilename,
+      },
+    ],
+    highlights: [
+      'Darkrabbit 공식 웹 즉시 플레이(Unity WebGL) 정식 지원: <38MB 청크 스트리밍 로더, Pretendard 한글 폰트 완전 내장, 정품 HGSS ROM OST 59곡 + 251종 울음소리 + BW2 SE Web Audio 스트리밍, LocalStorage + IndexedDB + .json 3중 세이브 보호',
+      '공식 관동·성도 16종 체육관 뱃지 PNG 전 화면 적용 (상단 HUD · [H] 8배지 타임라인 · [B] 배지함 · [P] 다음 상대 스카우트, 미획득 슬롯 다크 슬레이트 실루엣 자동 표시)',
+      '포켓몬 상세 프로필 & 개별 육성실 신설: 6능력치 실능/IV/EV 분포 바, 개별 노력치 특훈(+24 EV), Lv.50+ 은왕관/금왕관 대단한 특훈, 510 EV 리본, 돌/통신/보류 즉시 진화, 지닌 물건 8종, 기술 순서(위/아래)·떠올리기·기술머신(TM) 습득',
+      '251종 전국 포켓몬 도감 & 실시간 야생 서식지 레이더([X]) 신설: 지역/포획/타입 필터, 종족값 정렬, 실 울음소리, 클릭형 진화 계통, 78개 정본 인카운터 JSON 기반 실시간 서식지 1클릭 공중날기 이동',
+      '실전 3D 필드 배틀 기술 상성 프리뷰(4× 초특효 / 2× 굉장 / 0.5× 반감 / 0× 무효 + 자속) 및 [P] 포켓몬 리그 선발 라인업 보드 · 다음 주요 상대 스카우팅 스트립 완비',
+      '전 86개 3D HD-2.5D 씬(관동 40 · 성도 38 · 실프컴퍼니/라디오타워/용의 굴/용의 사당 등 특수 실내 8) + 동굴/숲/수로 바닥 조우 & 필드 야생 포켓몬 25초 자동 리젠 완결',
+    ],
+  },
+];
+
+export const PORTAL_FAQS: PortalFaq[] = [
+  {
+    question: '웹 플레이(WebGL)는 설치 없이 바로 실행되나요? 세이브도 유지되나요?',
+    answer:
+      '네! 상단의 <strong>▶ 웹에서 바로 플레이</strong> 버튼을 누르면 크롬·엣지·사파리·파이어폭스에서 별도 설치 없이 바로 실행됩니다. <code>F5</code> 또는 메뉴에서 저장하면 즉시 <strong>LocalStorage + IndexedDB</strong>에 이중 영구 기록되며, 상단 바의 <strong>⬇ 세이브 백업(.json) / ⬆ 세이브 복원(.json)</strong>으로 파일을 보관하거나 다른 PC로 옮길 수 있습니다.',
+  },
+  {
+    question: 'Windows에서 SmartScreen("Windows의 PC 보호") 경고가 뜹니다.',
+    answer:
+      '비상업 개인 팬게임이라 유료 코드 서명이 적용되지 않아 최초 실행 시 SmartScreen 창이 뜰 수 있습니다. 창 왼쪽의 <strong>추가 정보</strong> → <strong>실행</strong>을 누르면 관리자 권한 없이 설치되며, 완료 즉시 게임을 바로 실행할 수 있습니다.',
+  },
+  {
+    question: 'macOS에서 "손상되었기 때문에 열 수 없습니다" 또는 확인되지 않은 개발자 경고가 뜹니다.',
+    answer:
+      '비상업 개인 팬게임 빌드이므로 Apple 공증(Notarization) 대신 애드혹 서명이 적용되어 있습니다. 응용 프로그램 폴더로 옮긴 뒤 아래 터미널 명령을 한 번 실행해 주세요: <code>xattr -cr "/Applications/PokemonTrainerSimulator.app"</code>',
+  },
+  {
+    question: '직접 걸어 다니는 RPG 모드와 FM 스타일 자율 관전 모드의 차이는 무엇인가요?',
+    answer:
+      '둘 다 한 게임 안에서 실시간으로 오갈 수 있습니다! <code>WASD</code>로 직접 86개 3D 마을·도로·동굴·수로를 걸으며 야생 배틀·포획·체육관 도전을 즐길 수 있고, 상단 바의 <strong>관동 리그 진행 / 성도 여정 진행</strong>을 누르면 감독(FM)처럼 1x/2x/4x 배속으로 스쿼드의 자율 모험과 전당등록·은빛산 결전을 지휘·관전할 수 있습니다.',
+  },
+  {
+    question: '개체 상세 프로필과 251종 전국 도감은 어떻게 열 수 있나요?',
+    answer:
+      '<code>X</code> 키 또는 상단 바의 <strong>도감</strong>을 누르면 251종 전국 도감과 실시간 야생 서식지 레이더가 열립니다. 개체 상세 프로필(IV/EV·노력치 특훈·왕관 특훈·진화·기술 떠올리기/TM)은 <code>P</code>(전술·스쿼드) 또는 <code>B</code>(파티·가방) 화면에서 각 포켓몬 우측의 <strong>상세</strong> 버튼을 눌러 바로 열 수 있습니다.',
+  },
+  {
+    question: '상업적 목적이나 수익 창출이 있는 프로젝트인가요?',
+    answer:
+      '아닙니다. 본 프로젝트는 포켓몬스터 1~2세대(관동·성도)와 HD-2.5D·Football Manager 스타일 시뮬레이션을 좋아하는 개인이 제작한 100% 비영리·비상업 팬메이드 게임입니다.',
+  },
+];
