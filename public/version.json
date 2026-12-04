@@ -1,12 +1,12 @@
 {
-  "version": "2.2.0",
-  "tag": "v2.2.0",
+  "version": "2.2.1",
+  "tag": "v2.2.1",
   "releasedAt": "2026-12-04",
-  "releaseNotesKo": "하이브리드 포켓몬 실전 배틀 대개편 · 야생·길거리 트레이너 실시간 필드 몬스터볼 투척 배틀 · 16개 체육관 전용 광폭 3D 경기장 시네마틱 대결 · 18타입 픽셀아트 전용 기술 VFX & 상태이상/능력변화/회복 파티클 · 기술명 중계 컷인 · 3D 플로팅 데미지/상성/급소 팝업 · 트라우마 카메라 쉐이크 & 안전 히트스톱",
-  "macUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.0/Pokemon-Trainer-Simulator-v2.2.0-macOS-arm64.dmg",
-  "winUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.0/Pokemon-Trainer-Simulator-v2.2.0-Setup-x64.exe",
+  "releaseNotesKo": "오버월드 카메라 시야 대폭 확대(29.5m 기본 + 환경설정 가까이/표준/넓게 3단계) · 상단 관동/성도 임의 전환 버튼 및 구버전 캠페인 중복 UI 완전 제거 · 실제 플레이 데이터 100% 실시간 연동 단일 HUD 통합 · 전 맵 파트너 포켓몬 자동 동행 보강",
+  "macUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.1/Pokemon-Trainer-Simulator-v2.2.1-macOS-arm64.dmg",
+  "winUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.1/Pokemon-Trainer-Simulator-v2.2.1-Setup-x64.exe",
   "webUrl": "https://darkrabbitkr-oss.github.io/pokemon-trainer/play/",
-  "releaseUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/tag/v2.2.0",
+  "releaseUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/tag/v2.2.1",
   "portalUrl": "https://darkrabbitkr-oss.github.io/pokemon-trainer/",
   "webPlayUrl": "https://darkrabbitkr-oss.github.io/pokemon-trainer/play/"
 }

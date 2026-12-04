@@ -66,14 +66,14 @@ export const PORTAL_META = {
   heroHeadline: '목표·전술·4기술만 지휘하라 — 16개 전용 경기장에서 펼쳐지는 순수 포켓몬 감독 시뮬레이션.',
   heroDescription:
     '직접 걷거나 기술을 클릭할 필요 없이, 감독으로서 목표·선발·4기술 배치·터치라인 전술만 지시하면 AI가 4프레임 보행으로 관동·성도 102개 3D 월드(16개 체육관 전용 광폭 경기장 포함)를 누비며 낚시·풀숲 포획·배지 동적 스케일링 체육관전·전설 11종 이벤트까지 스스로 수행합니다.',
-  latestVersion: 'v2.2.0',
+  latestVersion: 'v2.2.1',
   webPlayUrl: './play/',
   winExeUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.0/Pokemon-Trainer-Simulator-v2.2.0-Setup-x64.exe',
-  winExeFilename: 'Pokemon-Trainer-Simulator-v2.2.0-Setup-x64.exe',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.1/Pokemon-Trainer-Simulator-v2.2.1-Setup-x64.exe',
+  winExeFilename: 'Pokemon-Trainer-Simulator-v2.2.1-Setup-x64.exe',
   dmgDirectUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.0/Pokemon-Trainer-Simulator-v2.2.0-macOS-arm64.dmg',
-  dmgFilename: 'Pokemon-Trainer-Simulator-v2.2.0-macOS-arm64.dmg',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.1/Pokemon-Trainer-Simulator-v2.2.1-macOS-arm64.dmg',
+  dmgFilename: 'Pokemon-Trainer-Simulator-v2.2.1-macOS-arm64.dmg',
   gatekeeperCmd: 'xattr -cr "/Applications/PokemonTrainerSimulator.app"',
   legalNotice:
     '© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.',
@@ -161,7 +161,7 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Web Play',
     badge: 'INSTANT BROWSER',
     title: '웹에서 바로 플레이 (PC · 모바일 반응형)',
-    version: 'v2.2.0',
+    version: 'v2.2.1',
     sizeText: '브라우저 즉시 실행',
     summary:
       '별도 설치 없이 PC와 스마트폰 브라우저에서 바로 감독 커리어를 즐길 수 있는 웹 버전입니다. 하이브리드 필드 몬스터볼 배틀·18타입 픽셀아트 VFX·16개 전용 체육관 경기장·4프레임 보행·4기술 배치·경기 MVP 리포트·자동 업데이트 확인·3중 영구 저장을 모두 지원합니다.',
@@ -177,7 +177,7 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Windows EXE',
     badge: 'WINDOWS 64-BIT',
     title: 'Windows 원클릭 설치파일 (.exe)',
-    version: 'v2.2.0',
+    version: 'v2.2.1',
     sizeText: '119 MB',
     summary:
       '압축 해제 없이 실행해 바로 설치·플레이하는 Windows x64 설치파일(Setup.exe)입니다. 몬스터볼 리그 전용 아이콘, Pretendard 한글 폰트, 사운드트랙 65곡, 102개 3D 씬, 18타입 실전 배틀 VFX 및 자동 업데이트 확인 기능이 완전 내장되어 있습니다.',
@@ -194,8 +194,8 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'macOS DMG',
     badge: 'MACOS APPLE SILICON',
     title: 'macOS 설치용 패키지 (.dmg)',
-    version: 'v2.2.0',
-    sizeText: '188 MB',
+    version: 'v2.2.1',
+    sizeText: '186 MB',
     summary:
       'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS 디스크 이미지입니다. 몬스터볼 리그 아이콘과 자동 업데이트 확인기, 하이브리드 배틀 연출 및 16개 전용 체육관 경기장 포함 102개 전 3D 씬을 가장 쾌적하게 즐깁니다.',
     image: './media/shot_18_next_gym_lineup.jpg',
@@ -294,7 +294,7 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
   },
   {
     id: 'options-ui',
-    title: '[O] 환경 설정 · 버전 v2.2.0 자동 업데이트 확인 · 파도타기 6종',
+    title: '[O] 환경 설정 · 버전 v2.2.1 자동 업데이트 확인 · 파도타기 6종',
     caption:
       '사운드·화면 크기·파도타기 탑승 6종·카메라·배틀 속도와 함께 macOS·Windows·WebGL 자동 업데이트 확인 기능을 제공합니다.',
     image: './media/shot_07_options.jpg',
@@ -303,11 +303,11 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
 
 export const PORTAL_RELEASES: PortalRelease[] = [
   {
-    version: 'v2.2.0',
+    version: 'v2.2.1',
     date: '2026. 12. 04.',
     isLatest: true,
     platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
-    sizeText: 'EXE 119 MB / DMG 188 MB',
+    sizeText: 'EXE 119 MB / DMG 186 MB',
     downloads: [
       {
         label: 'Windows EXE',
@@ -319,6 +319,30 @@ export const PORTAL_RELEASES: PortalRelease[] = [
         label: 'macOS DMG',
         href: PORTAL_META.dmgDirectUrl,
         filename: PORTAL_META.dmgFilename,
+      },
+    ],
+    highlights: [
+      '오버월드 카메라 과도한 줌인 전면 해소: 기본 시야 거리를 17.0m에서 29.5m로 넓혀 캐릭터와 주변 마을·건물·NPC가 시원하게 한눈에 들어오도록 개선(실내는 23.0m 자동 조정) 및 [O] 환경설정 카메라 시야 3단계(가까이/표준/넓게) 추가',
+      '상단 [관동]/[성도] 임의 전환 버튼 및 구버전 캠페인 UI 완전 제거: 현재 캐릭터가 서 있는 실제 지역·도시명(예: 관동 지방 · 태초마을)이 자동 표시되며, 배지·비전머신·소지금·목표가 실제 플레이 데이터와 100% 실시간 동기화되도록 통합',
+      '전 맵 파트너 포켓몬 자동 동행 보강 및 타이틀 화면 시작 흐름 단순화',
+    ],
+  },
+  {
+    version: 'v2.2.0',
+    date: '2026. 12. 04.',
+    isLatest: false,
+    platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
+    sizeText: 'EXE 119 MB / DMG 188 MB',
+    downloads: [
+      {
+        label: 'Windows EXE',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.0/Pokemon-Trainer-Simulator-v2.2.0-Setup-x64.exe',
+        filename: 'Pokemon-Trainer-Simulator-v2.2.0-Setup-x64.exe',
+      },
+      {
+        label: 'macOS DMG',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.2.0/Pokemon-Trainer-Simulator-v2.2.0-macOS-arm64.dmg',
+        filename: 'Pokemon-Trainer-Simulator-v2.2.0-macOS-arm64.dmg',
       },
     ],
     highlights: [
