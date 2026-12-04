@@ -261,8 +261,8 @@ function mount(): void {
         <section id="controls" class="page-section">
           <div class="section-header">
             <div>
-              <h2 class="section-title">탐험 · 전술 · 배틀 조작 가이드</h2>
-              <p class="section-desc">직관적인 키보드/마우스 조작으로 3D 필드 탐험, 파도타기, 턴제 배틀, 전술·스쿼드실과 도감·육성실을 즉시 오갑니다.</p>
+              <h2 class="section-title">감독 지휘 · 전술 · 배속 가이드</h2>
+              <p class="section-desc">직접 걷거나 기술을 일일이 누를 필요 없이, 감독으로서 목표·선발·4기술·터치라인 전술만 지휘하면 AI가 3D 월드와 16개 체육관 경기장에서 모든 이동·낚시·포획·배틀을 수행합니다.</p>
             </div>
             <a class="btn-chip" href="${PORTAL_META.webPlayUrl}">
               <span>웹에서 바로 체험</span>${ICONS.arrowRight(13)}
@@ -270,28 +270,28 @@ function mount(): void {
           </div>
 
           <div class="ctrl-guide-deck">
-            <div class="ctrl-keycap-board" aria-label="핵심 탐험 및 포털 단축키">
+            <div class="ctrl-keycap-board" aria-label="핵심 감독 지휘 및 포털 단축키">
               <div class="ctrl-hand-col">
-                <span class="ctrl-hand-label">필드 이동 · 상호작용 · 배틀</span>
+                <span class="ctrl-hand-label">자율 시뮬레이션 · 배속 · 저장</span>
                 <div class="keycap-rows">
                   <div class="keycap-row">
                     <div class="keycap-unit is-gold">
-                      <kbd>WASD</kbd>
-                      <span>필드 이동</span>
+                      <kbd>Space</kbd>
+                      <span>일시정지 / 재개</span>
                     </div>
                     <div class="keycap-unit is-crimson">
-                      <kbd>Shift</kbd>
-                      <span>달리기</span>
+                      <kbd>1 · 2 · 3</kbd>
+                      <span>1× / 2× / 4× 배속</span>
                     </div>
                     <div class="keycap-unit is-cobalt">
-                      <kbd>Space</kbd>
-                      <span>대화 · 배틀</span>
+                      <kbd>하단 도크</kbd>
+                      <span>감독 목표 지시</span>
                     </div>
                   </div>
                   <div class="keycap-row keycap-row-shift">
                     <div class="keycap-unit is-orange">
-                      <kbd>1~4</kbd>
-                      <span>기술 선택</span>
+                      <kbd>터치라인</kbd>
+                      <span>배틀 전술 외침</span>
                     </div>
                     <div class="keycap-unit is-emerald">
                       <kbd>F5 / F9</kbd>
@@ -306,17 +306,17 @@ function mount(): void {
               </div>
 
               <div class="ctrl-hand-col">
-                <span class="ctrl-hand-label">전술 · 도감 · 육성 단축키</span>
+                <span class="ctrl-hand-label">전술 · 4기술 · 도감 · 설정 단축키</span>
                 <div class="arrow-cluster">
                   <div class="arrow-top">
                     <div class="keycap-unit is-arrow"><kbd>M</kbd><span>타운맵</span></div>
-                    <div class="keycap-unit is-arrow"><kbd>P</kbd><span>전술·스쿼드</span></div>
+                    <div class="keycap-unit is-arrow"><kbd>P</kbd><span>전술·4기술배치</span></div>
                     <div class="keycap-unit is-arrow"><kbd>X</kbd><span>251 전국 도감</span></div>
                   </div>
                   <div class="arrow-bottom">
                     <div class="keycap-unit is-arrow"><kbd>B</kbd><span>파티·가방·배지</span></div>
-                    <div class="keycap-unit is-arrow"><kbd>H</kbd><span>배지·전당 결산</span></div>
-                    <div class="keycap-unit is-arrow"><kbd>O</kbd><span>환경 설정</span></div>
+                    <div class="keycap-unit is-arrow"><kbd>H</kbd><span>경기 일지·전당</span></div>
+                    <div class="keycap-unit is-arrow"><kbd>O</kbd><span>설정·업데이트</span></div>
                   </div>
                 </div>
               </div>
@@ -325,33 +325,33 @@ function mount(): void {
             <div class="ctrl-side-compare">
               <div class="ctrl-side-box is-offense">
                 <div class="ctrl-side-title">
-                  <span class="pill pill-gold">★ 직접 탐험 RPG 모드</span>
-                  <strong>관동·성도 86씬 자유 모험 &amp; 실시간 3D 배틀</strong>
+                  <span class="pill pill-gold">★ 100% 자율 감독 시뮬레이션</span>
+                  <strong>AI 실시간 4프레임 보행 · 낚시/풀숲 · 자동 배틀</strong>
                 </div>
                 <ul class="ctrl-kv-list">
-                  <li><span>야생 조우·리젠</span><span>풀숲·동굴·파도타기 수면 조우 + 필드 야생 포켓몬 25초 리젠</span></li>
-                  <li><span>시설·상점</span><span>포켓몬센터 100% 회복 · 프렌들리숍 8종 보급 · 6파티 + PC박스</span></li>
-                  <li><span>보스·전설</span><span>16관장 · 사천왕 · 챔피언 · 은빛산 레드 · 삼전설/루기아/뮤츠</span></li>
-                  <li><span>배틀 편의</span><span>4×/2×/0.5×/0× 상성 배지 &amp; 자속 태그 · 다이브볼 수상 포획</span></li>
+                  <li><span>감독 목표 지시</span><span>자동 리그 · 레벨업 훈련 · 낚시(파도타기) · 풀숲(공중날기) · 도감 포획 · 체육관 지정</span></li>
+                  <li><span>비전머신 요건</span><span>파티에 해당 기술 가능 포켓몬 필수 — 없으면 AI가 박스 승격 또는 낚시·풀숲 포획</span></li>
+                  <li><span>터치라인 외침</span><span>배틀 중 균형 · 화력집중 · 안전교체 · 포획우선 실시간 전술 전환 (야생 후퇴지시)</span></li>
+                  <li><span>건물 입구 진입</span><span>102개 전 맵 290개 문 정밀 정렬 — AI가 실제 건물 입구 문까지 걸어가 입장</span></li>
                 </ul>
               </div>
 
               <div class="ctrl-side-box is-defense">
                 <div class="ctrl-side-title">
-                  <span class="pill pill-crimson">◆ 리그 감독 · 육성 시뮬레이션</span>
-                  <strong>선발 라인업 · 개별 육성실 · 251종 서식지 스카우트</strong>
+                  <span class="pill pill-crimson">◆ 16개 전용 경기장 · 스쿼드 전략</span>
+                  <strong>동적 배지 스케일링 · 4기술 배치 · MVP 평점 리포트</strong>
                 </div>
                 <ul class="ctrl-kv-list">
-                  <li><span>개별 육성실</span><span>[P]/[B] 상세 버튼 → IV/EV 분포 · 노력치 특훈 · 왕관 특훈 · TM</span></li>
-                  <li><span>도감 레이더</span><span>[X] 251종 필터/종족값 정렬 · 진화 계통 · 서식지 1클릭 공중날기</span></li>
-                  <li><span>자율 캠페인</span><span>상단 바 1x/2x/4x 자율 원정 관전 &amp; 16배지·전당등록·은빛산 결산</span></li>
-                  <li><span>파도타기 탑승</span><span>[O] 설정에서 라프라스·갸라도스·거북왕 등 6종 즉시 변경</span></li>
+                  <li><span>16개 광폭 경기장</span><span>관동 8 · 성도 8 체육관마다 원작 고증 전용 3D 경기장에서 와이드 중계 관전</span></li>
+                  <li><span>배지 동적 스케일</span><span>보유 배지 수(0~7+)에 맞춰 관장 포켓몬 2~6마리·레벨·진화 단계 자동 조정</span></li>
+                  <li><span>4기술 &amp; 최적 선발</span><span>[P] 레벨 이하 기술 무료 즉시 교체 + 1클릭 다음 체육관 맞춤 선발 자동편성</span></li>
+                  <li><span>평점 &amp; 자동 업데이트</span><span>경기 종료 후 S/A/B 등급·MVP(5.0~10.0) 결산 &amp; [O] 자동 업데이트 확인 지원</span></li>
                 </ul>
               </div>
             </div>
 
             <div class="ctrl-pad-footnote">
-              <span><strong>팁:</strong> 해안가에서 수면 방향으로 걸어가면 자동으로 파도타기 탑승체를 타고 입수하며, <code>[M]</code> 타운맵이나 <code>[X]</code> 도감의 서식지 <code>이동 »</code> 버튼으로 원하는 관동·성도 거점에 즉시 공중날기할 수 있습니다.</span>
+              <span><strong>팁:</strong> <code>[P]</code> 전술·스쿼드실의 <code>기술 4칸</code> 탭에서 레벨에 맞는 기술을 무료로 배치하고, <code>★ 다음 체육관 맞춤 선발 편성</code>을 누르면 AI가 다음 체육관 경기장에서 즉시 해당 전략으로 전투합니다.</span>
             </div>
           </div>
         </section>

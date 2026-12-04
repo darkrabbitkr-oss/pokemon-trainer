@@ -63,17 +63,17 @@ export interface PortalSystemCard {
 export const PORTAL_META = {
   gameTitle: '포켓몬 트레이너 시뮬레이터',
   shortTitle: '포켓몬 트레이너 시뮬레이터',
-  heroHeadline: '관동에서 은빛산까지, 원하는 트레이너로 시작해 리그를 제패하다.',
+  heroHeadline: '목표·전술·4기술만 지휘하라 — 16개 전용 경기장에서 펼쳐지는 순수 포켓몬 감독 시뮬레이션.',
   heroDescription:
-    '레드·그린·리프·심향·금선·크리스·실버·공명·명희·투지·투희 11명의 주인공과 벌레잡이 소년·엘리트 트레이너·로켓단원 등 15종 트레이너 클래스(총 26명)로 관동·성도 20개 도시 어디서나 251종 파트너와 출발하세요. 전 22개 도시 NPC 완전 구현(110명+동행 포켓몬·무료 회복·야외 상점·선물·친밀도 미용), 전설·환상 11종 이벤트, 사운드트랙 65곡을 모두 담았습니다.',
-  latestVersion: 'v1.2.2',
+    '직접 걷거나 기술을 클릭할 필요 없이, 감독으로서 목표·선발·4기술 배치·터치라인 전술만 지시하면 AI가 4프레임 보행으로 관동·성도 102개 3D 월드(16개 체육관 전용 광폭 경기장 포함)를 누비며 낚시·풀숲 포획·배지 동적 스케일링 체육관전·전설 11종 이벤트까지 스스로 수행합니다.',
+  latestVersion: 'v2.1.0',
   webPlayUrl: './play/',
   winExeUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.2/Pokemon-Trainer-Simulator-v1.2.2-Setup-x64.exe',
-  winExeFilename: 'Pokemon-Trainer-Simulator-v1.2.2-Setup-x64.exe',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.1.0/Pokemon-Trainer-Simulator-v2.1.0-Setup-x64.exe',
+  winExeFilename: 'Pokemon-Trainer-Simulator-v2.1.0-Setup-x64.exe',
   dmgDirectUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.2/Pokemon-Trainer-Simulator-v1.2.2-macOS-arm64.dmg',
-  dmgFilename: 'Pokemon-Trainer-Simulator-v1.2.2-macOS-arm64.dmg',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.1.0/Pokemon-Trainer-Simulator-v2.1.0-macOS-arm64.dmg',
+  dmgFilename: 'Pokemon-Trainer-Simulator-v2.1.0-macOS-arm64.dmg',
   gatekeeperCmd: 'xattr -cr "/Applications/PokemonTrainerSimulator.app"',
   legalNotice:
     '© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.',
@@ -81,12 +81,44 @@ export const PORTAL_META = {
 
 export const PORTAL_SYSTEMS: PortalSystemCard[] = [
   {
-    id: 'all-22-city-npcs',
-    pillLabel: 'NEW · 전 22도시 NPC 풀구현',
+    id: 'dedicated-16-gym-arenas',
+    pillLabel: 'NEW · 16개 전용 광폭 경기장',
     pillTone: 'gold',
-    title: '관동 11도시 · 성도 11도시 주민 NPC 110명+ & 도시별 특화 서비스',
+    title: '관동 8 · 성도 8 체육관 원작 고증 전용 3D 경기장 & 와이드 중계',
     description:
-      '태초마을 엄마·오박사·데이지부터 무지개·금빛 백화점 야외 점원, 갈색시티 낚시 명인·포켓몬 애호가 회장, 노랑시티 에스퍼 아저씨·흉내쟁이, 석영고원·은빛산 간호순·보급 점원까지 전 22개 도시마다 5명씩(총 110명 + 동행 포켓몬)과 기존 도시 NPC 27종의 고유 대사·무료 회복·상점·1회성 선물·친밀도 미용을 완비했습니다.',
+      '블루시티 실내 수영장·회색시티 채석장·검은먹시티 용암 용의 신전·인주시티 영혼 신사·도라지시티 천창 목조 코트 등 관동·성도 16개 체육관마다 전용 광폭 3D 경기장을 완비했습니다. 체육관 도전 시 전용 경기장으로 입장해 상단 중계 배너와 와이드 카메라로 자동 배틀을 관전하고, 종료 후 평점·MVP 정산 뒤 문 앞으로 복귀합니다.',
+  },
+  {
+    id: 'pure-director-sim',
+    pillLabel: 'NEW · 100% 순수 감독 시뮬레이션',
+    pillTone: 'crimson',
+    title: '4프레임 실제 보행 · 하단 감독 도크 · AI 자율 배틀 & 터치라인 지시',
+    description:
+      '수동 이동과 직접 기술 클릭을 전면 제거했습니다. 하단 감독 도크에서 목표(자동 리그·레벨업·낚시·풀숲·도감·체육관 지정)와 1×/2×/4× 배속을 지시하면 AI가 실제 4프레임 보행 애니메이션으로 건물 입구 문까지 걸어가 입장하고, 배틀 중에는 터치라인 외침(균형·화력집중·안전교체·포획우선)으로 전술만 조율합니다.',
+  },
+  {
+    id: 'dynamic-gyms-hm-ai',
+    pillLabel: 'NEW · 동적 배지 스케일링 & 비전머신 AI',
+    pillTone: 'gold',
+    title: '보유 배지 수 맞춤 16관장 스케일링 · 비전머신 요원 자율 낚시·풀숲 영입',
+    description:
+      '20개 어느 도시에서 출발해도 말이 되도록 보유 지역 배지 수(0~7+)에 맞춰 16관장의 포켓몬 수(2~6마리)·레벨대(Lv.11~53)·진화 단계가 동적 스케일링됩니다. 파도타기·공중날기·풀베기·괴력·폭포오르기는 실제 구사 가능한 포켓몬이 파티에 있어야 작동하며, 없으면 AI가 자동으로 물가 낚시나 풀숲 탐색으로 영입합니다.',
+  },
+  {
+    id: 'move-loadout-mvp-scout',
+    pillLabel: 'NEW · 4기술 배치 · 1클릭 선발 · MVP',
+    pillTone: 'crimson',
+    title: '레벨 맞춤 무료 4기술 배치실 · 1클릭 체육관 맞춤 선발 · 경기 평점/MVP',
+    description:
+      '[P] 전술·스쿼드실의 [기술 4칸] 탭에서 현재 레벨 이하 습득 가능 기술을 무료 즉시 장착하면 AI가 다음 전투부터 바로 사용합니다. 또한 다음 체육관 예상 승률 분석과 1클릭 최적 선발 자동편성, 경기 종료 후 S/A/B 전술 등급·MVP(5.0~10.0) 결산 리포트 및 커리어 경기 일지까지 지원합니다.',
+  },
+  {
+    id: 'all-22-city-npcs',
+    pillLabel: '전 22도시 NPC & 건물 입구 정렬',
+    pillTone: 'gold',
+    title: '관동·성도 22도시 주민 NPC 110명+ & 102개 맵 290개 문 진입 정밀 검증',
+    description:
+      '태초마을 엄마·오박사부터 무지개·금빛 백화점 점원, 석영고원·은빛산 간호순까지 전 22도시 110명+ NPC와 고유 대사·선물·미용 서비스를 완비했고, 전 102개 맵 290개 건물 입구 문 좌표를 3D 건물 메시와 1:1 정렬해 실제 문으로 들어가야만 열리도록 엄격 검증했습니다.',
   },
   {
     id: 'legendary-events-11',
@@ -94,55 +126,23 @@ export const PORTAL_SYSTEMS: PortalSystemCard[] = [
     pillTone: 'gold',
     title: '관동 5종 · 성도 6종 전설 이벤트 & 전설 전용 배틀 BGM 6곡',
     description:
-      '불탄 탑 삼전설 각성(라이코·앤테이·스이쿤), 방울탑 장로의 무지개빛날개(칠색조), 은빛날개(루기아), 강집의 GS볼(세레비), 무인발전소 썬더·쌍둥이섬 프리져·챔피언로드 파이어·하늘동굴 뮤츠·태초마을 뮤까지 전 11종 이벤트를 전용 전설 배틀곡 6종과 [H] 전설 트래커·타운맵 ★ 마커로 완비했습니다.',
+      '불탄 탑 삼전설 각성(라이코·앤테이·스이쿤), 방울탑 장로의 무지개빛날개(칠색조), 은빛날개(루기아), 강집의 GS볼(세레비), 무인발전소 썬더·쌍둥이섬 프리져·챔피언로드 파이어·하늘동굴 뮤츠·태초마을 뮤까지 전 11종 이벤트를 전용 배틀곡 6종과 [H] 전설 트래커로 완비했습니다.',
   },
   {
     id: 'free-career-26-origins',
-    pillLabel: '하드코어 커리어 & 이름 설정',
+    pillLabel: '26트레이너 · 하드코어 · 자동 업데이트',
     pillTone: 'crimson',
-    title: '26트레이너 · 클래스별 하드코어 제한(벌레 단일 등) · 너즐록 · 직접 이름 지정',
+    title: '주인공 11명 + 클래스 15종 · 단일타입 하드코어/너즐록 · 자동 업데이트 확인',
     description:
-      '트레이너 이름을 직접 짓고(웹 한글 IME 입력 지원), 벌레잡이 소년(벌레 단일)·낚시꾼(물 단일)·태권왕(격투 단일)·등산가(바위·땅)·엘리트(배틀 회복템/주타입 중복 금지)·베테랑(파티 4인 제한)·로켓단원(악·독·고스트) 등 클래스 전용 하드코어 룰과 너즐록(기절 영구 은퇴)에 도전하세요.',
+      '레드·그린·리프·심향·금선·크리스·실버 등 26명 트레이너와 벌레 단일·물 단일·격투 단일 등 클래스 하드코어 룰, 너즐록, 커스텀 이름(웹 한글 IME 지원), 251종 도감·육성실(IV/EV·특훈·TM)에 더해 macOS·Windows·WebGL 자동 업데이트 확인 기능까지 기본 탑재했습니다.',
   },
   {
-    id: 'world-86-scenes',
-    pillLabel: '86개 3D HD-2.5D 월드',
-    pillTone: 'gold',
-    title: '관동 40 · 성도 38 · 특수 실내 8종 완결',
-    description:
-      '태초마을·상록숲·달맞이산·석영고원부터 연두마을·인주시티·불탄 탑·소용돌이섬·은빛산 정상, 그리고 실프컴퍼니·금빛 라디오타워·용의 굴·용의 사당까지 전 86개 3D 필드를 45° HD-2.5D 시점과 파도타기 탑승체(라프라스 등 6종)로 자유롭게 탐험합니다.',
-  },
-  {
-    id: 'league-tactics-roster',
-    pillLabel: '전술 · 스카우트 · 자율 원정',
-    pillTone: 'gold',
-    title: '포켓몬 리그 선발 라인업 & 다음 상대 스카우팅',
-    description:
-      '선두 에이스(1번)·주력 교대(2–3번)·후발 예비(4–6번) 출전 순서를 클릭 한 번으로 교체하고, 다음 체육관 관장·사천왕·챔피언·은빛산 레드의 전문 타입과 현재 파티의 상성 유불리를 실시간으로 진단합니다. 자율 원정 관전(1x/2x/4x)과 직접 탐험을 자유롭게 오갑니다.',
-  },
-  {
-    id: 'profile-training-room',
-    pillLabel: '개별 육성실 · IV/EV · TM',
-    pillTone: 'crimson',
-    title: '6능력치 정밀 분석 · 노력치 특훈 · 기술 떠올리기/TM',
-    description:
-      '파티와 박스의 모든 포켓몬을 상세 프로필로 열어 6능력치 실능·개체값(IV)·노력치(EV 510)를 한눈에 확인합니다. 물리/특수 스위퍼·탱커 개별 노력치 특훈, Lv.50+ 은왕관/금왕관 대단한 특훈, 510 EV 리본, 진화의돌/통신 즉시 진화, 지닌 물건 8종, 기술 떠올리기 & 기술머신(TM)까지 완비했습니다.',
-  },
-  {
-    id: 'pokedex-251-radar',
-    pillLabel: '251종 전국 도감 · [X]',
-    pillTone: 'gold',
-    title: '관동·성도 251종 도감 & 실시간 야생 서식지 1클릭 이동',
-    description:
-      '관동 151종과 성도 100종 전원의 종족값·포획률·진화 계통·실제 울음소리를 열람하고, 78개 지역 인카운터 테이블을 실시간 파싱해 풀숲·동굴·수상 서식지와 출현 확률을 즉시 조회한 뒤 1클릭 공중날기로 바로 이동합니다.',
-  },
-  {
-    id: 'live-3d-battle',
-    pillLabel: '무줌인 3D 노상 배틀 · 사운드',
+    id: 'world-102-scenes',
+    pillLabel: '102개 3D 월드 · 사운드 65곡',
     pillTone: 'default',
-    title: '실전 턴제 3D 필드 배틀 · 사운드트랙 65곡 · 16종 뱃지',
+    title: '관동 40 · 성도 38 · 실내 8 · 체육관 경기장 16 완결',
     description:
-      '풀숲·동굴 바닥·수면 파도타기 조우와 필드 야생 포켓몬(25초 자동 리젠), 16관장·사천왕·챔피언·레드·고정 전설 배틀을 카메라 줌인 없는 3D 현장 배틀로 치릅니다. 4×/2×/0.5×/0× 기술 상성 배지, 사운드트랙 65곡·251종 울음소리·16종 체육관 뱃지와 3중 영구 저장을 완비했습니다.',
+      '총 102개 3D 씬, 사운드트랙 65곡·251종 포켓몬 울음소리·16종 체육관 뱃지, 포켓몬 몬스터볼 엠블럼 아이콘, 고해상도(Retina) 자동 메뉴 확대 및 3중 세이브 보호(LocalStorage + IndexedDB + .json 백업)를 완비했습니다.',
   },
 ];
 
@@ -152,12 +152,12 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformKey: 'web',
     platformLabel: 'Web Play',
     badge: 'INSTANT BROWSER',
-    title: '웹에서 바로 플레이 (PC · 모바일 터치 지원)',
-    version: 'v1.2.2',
+    title: '웹에서 바로 플레이 (PC · 모바일 반응형)',
+    version: 'v2.1.0',
     sizeText: '브라우저 즉시 실행',
     summary:
-      '별도 설치 없이 PC와 스마트폰 브라우저에서 바로 즐기는 웹 버전입니다. 고해상도(Retina) 자동 메뉴 확대·모바일 세로/가로 반응형 UI·온스크린 터치 패드(D-Pad·A/B·달리기), 전 22도시 NPC 풀구현, 전설 11종 이벤트, 사운드트랙 65곡, 3중 영구 저장을 모두 지원합니다.',
-    image: './media/shot_11_legendary_events.jpg',
+      '별도 설치 없이 PC와 스마트폰 브라우저에서 바로 감독 커리어를 즐길 수 있는 웹 버전입니다. 100% 자율 감독 시뮬레이션, 16개 전용 체육관 경기장, 4프레임 보행, 4기술 배치, 경기 MVP 리포트, 자동 업데이트 확인, 3중 영구 저장을 모두 지원합니다.',
+    image: './media/shot_16_gym_stadium_battle.jpg',
     actionLabel: '▶ 웹에서 바로 플레이',
     actionHref: './play/',
     external: false,
@@ -169,11 +169,11 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Windows EXE',
     badge: 'WINDOWS 64-BIT',
     title: 'Windows 원클릭 설치파일 (.exe)',
-    version: 'v1.2.2',
-    sizeText: '118 MB',
+    version: 'v2.1.0',
+    sizeText: '119 MB',
     summary:
-      '압축을 풀 필요 없이 실행해 바로 설치·플레이하는 Windows x64 설치파일(Setup.exe)입니다. 한글 폰트(Pretendard)와 사운드트랙 65곡(전설 배틀 6곡 포함)이 완전 내장되어 있으며 바탕화면 바로가기를 자동 생성합니다.',
-    image: './media/shot_12_legendary_hooh.jpg',
+      '압축 해제 없이 실행해 바로 설치·플레이하는 Windows x64 설치파일(Setup.exe)입니다. 몬스터볼 리그 전용 아이콘, Pretendard 한글 폰트, 사운드트랙 65곡, 102개 3D 씬 및 자동 업데이트 확인 기능이 완전 내장되어 있습니다.',
+    image: './media/shot_17_post_gym_mvp.jpg',
     actionLabel: '설치파일 (.exe) 받기',
     actionHref: PORTAL_META.winExeUrl,
     downloadFilename: PORTAL_META.winExeFilename,
@@ -186,11 +186,11 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'macOS DMG',
     badge: 'MACOS APPLE SILICON',
     title: 'macOS 설치용 패키지 (.dmg)',
-    version: 'v1.2.2',
+    version: 'v2.1.0',
     sizeText: '179 MB',
     summary:
-      'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS용 디스크 이미지입니다. 사운드트랙 65곡과 86개 전 3D 씬, 전 22도시 NPC 월드를 가장 쾌적한 프레임으로 즐깁니다.',
-    image: './media/shot_08_profile_training.jpg',
+      'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS 디스크 이미지입니다. 몬스터볼 리그 아이콘과 자동 업데이트 확인기, 16개 전용 체육관 경기장 포함 102개 전 3D 씬을 가장 쾌적하게 즐깁니다.',
+    image: './media/shot_18_next_gym_lineup.jpg',
     actionLabel: 'DMG 받기',
     actionHref: PORTAL_META.dmgDirectUrl,
     downloadFilename: PORTAL_META.dmgFilename,
@@ -201,112 +201,98 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
 
 export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
   {
-    id: 'legendary-events-tracker',
-    title: '[H] ★ 전설 · 환상 포켓몬 11종 이벤트 트래커 & 키 아이템 현황',
+    id: 'v21-gym-stadium-battle',
+    title: 'NEW · 16개 체육관 전용 광폭 3D 경기장 실전 배틀 & 상단 중계 배너',
     caption:
-      '관동 5종(프리져·썬더·파이어·뮤츠·뮤)과 성도 6종(라이코·앤테이·스이쿤·루기아·칠색조·세레비)의 해금 조건·키 아이템 보유 현황(불탄 탑 각성·GS볼·무지개빛날개·은빛날개·마스터볼)을 한눈에 보고 1클릭 공중날기로 즉시 출동합니다.',
-    image: './media/shot_11_legendary_events.jpg',
+      '회색시티 채석장 코트에서 레드·꼬부기와 웅이·꼬마돌이 맞붙는 전용 광폭 경기장 화면입니다. 상단 중계 배너(예상 승률·배지 결정전)와 하단 AI 자동 배틀 터치라인 지시 패널로 진짜 경기장을 관전하듯 지휘합니다.',
+    image: './media/shot_16_gym_stadium_battle.jpg',
   },
   {
-    id: 'legendary-hooh-ecruteak',
-    title: '인주시티 방울탑 성역 칠색조(#250) 강림 · 전용 전설 BGM',
+    id: 'v21-post-gym-mvp',
+    title: 'NEW · 경기 종료 후 전술 등급(S/A/B) & MVP 평점 결산 리포트',
     caption:
-      '방울탑 장로에게 무지개빛날개를 받는 즉시 칠색조가 강림하며, 6곡의 전용 전설 배틀 OST·황금 플래시·★ LEGENDARY 보스 HUD와 함께 포획 시 영구 소멸 및 세이브 영구 기록이 적용됩니다.',
-    image: './media/shot_12_legendary_hooh.jpg',
+      '체육관전이 끝나면 스코어·소요 턴·기절 수·획득 배지/상금과 함께 경기 MVP(5.0~10.0)와 출전 포켓몬별 활약 평점이 결산 카드로 표시되며 커리어 경기 일지에 영구 기록됩니다.',
+    image: './media/shot_17_post_gym_mvp.jpg',
+  },
+  {
+    id: 'v21-next-gym-lineup',
+    title: 'NEW · [P] 다음 체육관 상성 분석 & 1클릭 최적 선발 자동편성',
+    caption:
+      '배지 스케일링이 적용된 다음 관장을 분석해 예상 승률 게이지를 표시하고, [★ 다음 체육관 맞춤 선발 편성] 클릭 한 번으로 PC 박스 카운터 포켓몬까지 즉시 승격·재배치합니다.',
+    image: './media/shot_18_next_gym_lineup.jpg',
+  },
+  {
+    id: 'v20-director-dock',
+    title: 'NEW · 100% 자율 감독 도크 & 오버월드 4프레임 실제 보행',
+    caption:
+      '팔·다리가 실제로 교대하는 4프레임 보행 애니메이션과 하단 감독 커맨드 도크(자동 리그·레벨업·낚시/파도타기·풀숲/공중날기·도감 포획·체육관 지정 · 1×/2×/4× 배속) 화면입니다.',
+    image: './media/shot_13_director_dock.jpg',
+  },
+  {
+    id: 'v20-move-loadout',
+    title: 'NEW · [P] 레벨 맞춤 무료 4기술 배치실 (AI 다음 배틀 즉시 반영)',
+    caption:
+      '현재 레벨 이하로 습득 가능한 기술 목록을 한눈에 보고 클릭 한 번으로 4칸 기술을 무료 교체하면, AI가 다음 전투부터 즉시 해당 4기술로 싸웁니다.',
+    image: './media/shot_15_move_loadout.jpg',
+  },
+  {
+    id: 'arena-violet',
+    title: '도라지시티 체육관(비상) 전용 광폭 목조 아트리움 경기장',
+    caption:
+      '개방형 하늘 창문과 다크 오크 바닥, 붉은 팔각 기둥과 민트 대형 배틀 매트를 갖춘 도라지시티 전용 광폭 경기장입니다.',
+    image: './media/shot_arena_violet.jpg',
+  },
+  {
+    id: 'arena-cerulean',
+    title: '블루시티 체육관(이슬) 실내 수영장 해자 경기장',
+    caption:
+      '투명한 수로 해자와 다이빙 아치, 푸른 물결 타일로 원작 블루시티 체육관을 광폭 경기장으로 재현했습니다.',
+    image: './media/shot_arena_cerulean.jpg',
+  },
+  {
+    id: 'arena-blackthorn',
+    title: '검은먹시티 체육관(이향) 용암 해자 & 흑요석 용의 신전 경기장',
+    caption:
+      '붉게 끓는 용암 해자와 황금 테두리 흑요석 코트, 용의 신전 도리이 아치를 갖춘 검은먹시티 최종 관문 경기장입니다.',
+    image: './media/shot_arena_blackthorn.jpg',
+  },
+  {
+    id: 'arena-ecruteak',
+    title: '인주시티 체육관(유빈) 영혼 다리 & 푸른 화로 신사 경기장',
+    caption:
+      '심야 안개 속 푸른 영혼 화로와 암자색 신사 기둥이 어우러진 인주시티 고스트 타입 전용 경기장입니다.',
+    image: './media/shot_arena_ecruteak.jpg',
   },
   {
     id: 'title-launcher',
-    title: '통합 캐릭터 선택 · 주인공·라이벌 11명 & 실시간 캐릭터 설명칸',
+    title: '몬스터볼 리그 엠블럼 & 26트레이너 통합 커리어 시작 화면',
     caption:
-      '모드 구분 없이 하나의 새 커리어 화면에서 레드·그린·리프·심향·금선·크리스·실버·공명·명희·투지·투희의 소개·초기 특전을 설명칸으로 바로 확인하고 관동·성도 20도시 어디서나 출발합니다.',
+      '레드·그린·리프·심향·금선·크리스·실버·공명 등 주인공 11명과 트레이너 클래스 15종(하드코어 제한/너즐록)을 관동·성도 20도시 어디서나 251종 파트너와 조합해 출발합니다.',
     image: './media/shot_00_title.jpg',
   },
   {
-    id: 'free-career-title',
-    title: '트레이너 클래스 15종 설명칸 · 하드코어 단일타입 · 커스텀 이름',
-    caption:
-      '벌레잡이 소년·엘리트 트레이너·반바지 꼬마·태권왕·낚시꾼·등산가·연구원·로켓단원 등 클래스 선택 시 고유 클래스 소개와 하드코어 제한 룰(벌레 단일 등)을 설명칸에서 즉시 확인하고 ON/OFF 전환합니다.',
-    image: './media/shot_00b_free_career.jpg',
-  },
-  {
-    id: 'bugcatcher-viridian',
-    title: '실제 4방향 도트 외형 교체 · 벌레잡이 소년 × 스라크 상록시티 출발',
-    caption:
-      '선택한 트레이너 클래스의 실제 4방향 픽셀 스프라이트와 클래스 전용 특전(네트볼·다크볼·하이퍼볼 등)이 3D 월드·상단 HUD·세이브에 그대로 반영되며, 상록시티 주민 NPC들과 바로 대화할 수 있습니다.',
-    image: './media/shot_10_bugcatcher_viridian.jpg',
-  },
-  {
-    id: 'overworld-hud',
-    title: 'HD-2.5D 3D 오버월드 · 전 22도시 NPC · 16종 뱃지 랙 · 파트너 동행',
-    caption:
-      '통합 상단 바와 16종 체육관 뱃지 랙, 관동·성도 전 22개 도시 주민 NPC와 동행 포켓몬, 1~2세대 파트너 팔로워 동행, 야생 풀숲/동굴/수면 파도타기 실시간 탐험 화면입니다.',
-    image: './media/shot_01_overworld_hud.jpg',
-  },
-  {
-    id: 'kanto-map',
-    title: '[M] 관동 40거점 한국어 타운맵 & 1클릭 공중날기',
-    caption:
-      '태초마을부터 블루시티·노랑시티·홍련섬·석영고원까지 관동 전 40거점을 한국어 지명과 관장·야생 스카우팅·전설 ★ 마커, 1클릭 공중날기 이동과 함께 확인합니다.',
-    image: './media/shot_02_kanto_map.jpg',
-  },
-  {
-    id: 'johto-map',
-    title: '[M] 성도 38거점 한국어 타운맵 & 은빛산',
-    caption:
-      '연두마을·금빛시티·인주시티·분노의 호수·검은먹시티·은빛산 정상까지 성도 전 38거점과 리니어모터카 관동↔성도 직통 이동을 지원합니다.',
-    image: './media/shot_03_johto_map.jpg',
-  },
-  {
-    id: 'tactics-squad',
-    title: '[P] 포켓몬 리그 선발 라인업 보드 & 다음 상대 스카우트',
-    caption:
-      '포켓볼 엠블럼 전술 보드에서 선두·주력·예비 순서를 클릭 교체하고, 다음 체육관 관장/사천왕·챔피언/레드 대비 파티 상성 판정을 실시간 확인합니다.',
-    image: './media/shot_04_tactics_squad.jpg',
-  },
-  {
-    id: 'profile-training',
-    title: '포켓몬 상세 프로필 & 개별 육성실 (IV/EV · 특훈 · TM)',
-    caption:
-      '6능력치 실능·IV·EV 분포 바, 개별 노력치 특훈, 은왕관/금왕관 대단한 특훈, 노력 리본, 진화의돌/통신 진화, 지닌 물건, 기술 떠올리기 & TM 습득을 한 화면에 담았습니다.',
-    image: './media/shot_08_profile_training.jpg',
-  },
-  {
-    id: 'pokedex-scout',
-    title: '[X] 251종 전국 포켓몬 도감 & 실시간 야생 서식지 레이더',
-    caption:
-      '지역·포획·타입 필터와 종족값 정렬, 실제 울음소리 재생, 클릭형 진화 계통, 78개 인카운터 테이블 기반 실시간 야생 서식지 1클릭 공중날기를 제공합니다.',
-    image: './media/shot_09_pokedex_scout.jpg',
-  },
-  {
     id: 'kanto-hof',
-    title: '[H] 관동 8배지 타임라인 & 석영리그 전당등록 우승 스쿼드',
+    title: '[H] 관동 8배지 타임라인 · 커리어 체육관 MVP 일지 · 전당등록',
     caption:
-      '웅이부터 상록 그린까지 8개 관동 뱃지 획득 일지와 사천왕·챔피언 격파 전당등록 우승 파티를 기록합니다.',
+      '배지 획득 타임라인과 함께 모든 체육관전의 전술 등급·MVP 평점 기록을 누적 열람하고 원클릭으로 리포트를 다시 봅니다.',
     image: './media/shot_05_kanto_hof.jpg',
   },
   {
-    id: 'johto-mtsilver',
-    title: '[H] 성도 8배지 타임라인 & 은빛산 정상 레드 격파 전설 기록',
-    caption:
-      '비상부터 검은먹 이향까지 성도 8뱃지와 최종 결전 은빛산 정상 레드 격파 스쿼드를 기록으로 남깁니다.',
-    image: './media/shot_06_johto_mtsilver.jpg',
-  },
-  {
     id: 'options-ui',
-    title: '[O] 환경 설정 · 파도타기 탑승 6종 · 사운드 · 카메라',
+    title: '[O] 환경 설정 · 버전 v2.1.0 자동 업데이트 확인 · 파도타기 6종',
     caption:
-      '사운드 ON/OFF 및 BGM·효과음·울음소리 볼륨, 라프라스·갸라도스·거북왕·장크로다일·만타인 등 파도타기 탑승체 6종, 시점·배틀 속도를 즉시 전환합니다.',
+      '사운드·화면 크기·파도타기 탑승 6종·카메라·배틀 속도와 함께 macOS·Windows·WebGL 자동 업데이트 확인 기능을 제공합니다.',
     image: './media/shot_07_options.jpg',
   },
 ];
 
 export const PORTAL_RELEASES: PortalRelease[] = [
   {
-    version: 'v1.2.2',
+    version: 'v2.1.0',
     date: '2026. 12. 04.',
     isLatest: true,
     platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
-    sizeText: 'EXE 118 MB / DMG 179 MB',
+    sizeText: 'EXE 119 MB / DMG 179 MB',
     downloads: [
       {
         label: 'Windows EXE',
@@ -321,10 +307,34 @@ export const PORTAL_RELEASES: PortalRelease[] = [
       },
     ],
     highlights: [
-      '웹(WebGL) 고해상도(Retina 2x/3x) 메뉴 축소 문제 완전 해결: 실제 캔버스 DPI 비율에 맞춰 전 화면 UI(타이틀·상단 바·배틀·도감·타운맵·전술·육성실·파티/가방·상점·대화창·설정)를 자동 확대 스케일링해 크고 선명한 메뉴 크기 구현',
-      '모바일 세로·가로 반응형 UI 전면 대응: 스마트폰·태블릿·좁은 창에서 타이틀 카드 중앙 풀폭 배치, 2줄 상단 내비게이션(타운맵·전술·도감·전당·파티·설정 상시 노출), 1열 스택/탭 전환(도감·타운맵·전술·결산·프로필·파티/가방·배틀 커맨드 풀폭) 적용',
-      '모바일 온스크린 터치 게임패드 신설: 좌하단 4방향 터치 D-Pad(꾹 누르기·슬라이드 연속 이동), 우하단 A(대화·조사)/B(메뉴)/파티·가방/달리기 토글 및 NPC 말풍선 터치 넘김 지원 + 모바일 브라우저 100dvh·안전 영역·터치 제스처 보호',
-      '[O] 환경 설정에 [메뉴 크기(자동/크게/더 크게)] 및 [터치 패드(자동/항상 표시/숨김)] 옵션 추가(세이브 영구 저장)',
+      '관동·성도 16개 체육관 전용 광폭 3D 경기장 구축: 도라지시티(비상) 광폭 목조 경기장 1:1 실장 + 나머지 15개 체육관(블루 수영장·회색 채석장·검은먹 용암 신전·인주 영혼 신사 등) 원작 고증 전용 3D 경기장 16종 생성 및 입장·와이드 중계·문 앞 복귀 파이프라인 완결',
+      '100% 순수 감독(디렉터) 시뮬레이션 전면 개편: 수동 WASD 이동·수동 배틀 클릭·가상 터치 패드 전면 제거, 4프레임 실제 보행 애니메이션 적용, 하단 감독 도크(목표 지시·1×/2×/4× 배속) 및 배틀 중 터치라인 전술 외침(균형·화력집중·안전교체·포획우선) 신설',
+      '16개 체육관 배지 수 동적 스케일링 + 비전머신 포켓몬 요건 + 레벨 맞춤 4기술 배치실: 보유 배지 수(0~7+)에 맞춰 관장 포켓몬 2~6마리(Lv.11~53) 동적 조정, 파도타기·공중날기 등 비전머신 요원 미보유 시 AI 자율 낚시·풀숲 포획, [P] 기술 4칸 무료 교체 완비',
+      '순수 감독 심화 기능 신설: 체육관전 상단 중계 배너, 경기 종료 후 전술 등급(S/A/B/C)·MVP 평점(5.0~10.0) 결산 카드 및 커리어 경기 일지, [P] 다음 체육관 예상 승률 스카우트 & 1클릭 최적 선발 자동편성 추가',
+      '전 102개 맵 290개 건물 입구 문 진입 정밀 감사·교정(115/115 건물 문 3D 메시 정렬 + 실제 문 앞 진입 시에만 열리도록 엄격 가드) + 포켓몬 몬스터볼 리그 아이콘 전면 교체 + macOS·Windows·WebGL 자동 업데이트 확인기 탑재',
+    ],
+  },
+  {
+    version: 'v1.2.2',
+    date: '2026. 12. 04.',
+    isLatest: false,
+    platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
+    sizeText: 'EXE 118 MB / DMG 179 MB',
+    downloads: [
+      {
+        label: 'Windows EXE',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.2/Pokemon-Trainer-Simulator-v1.2.2-Setup-x64.exe',
+        filename: 'Pokemon-Trainer-Simulator-v1.2.2-Setup-x64.exe',
+      },
+      {
+        label: 'macOS DMG',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.2/Pokemon-Trainer-Simulator-v1.2.2-macOS-arm64.dmg',
+        filename: 'Pokemon-Trainer-Simulator-v1.2.2-macOS-arm64.dmg',
+      },
+    ],
+    highlights: [
+      '웹(WebGL) 고해상도(Retina 2x/3x) 메뉴 자동 확대 스케일링 및 모바일 세로·가로 반응형 UI 전면 대응',
+      '[O] 환경 설정 메뉴 크기(자동/크게/더 크게) 영구 저장 옵션 추가',
     ],
   },
   {
@@ -500,9 +510,9 @@ export const PORTAL_FAQS: PortalFaq[] = [
       '비상업 개인 팬게임 빌드이므로 Apple 공증(Notarization) 대신 애드혹 서명이 적용되어 있습니다. 응용 프로그램 폴더로 옮긴 뒤 아래 터미널 명령을 한 번 실행해 주세요: <code>xattr -cr "/Applications/PokemonTrainerSimulator.app"</code>',
   },
   {
-    question: '직접 걸어 다니는 RPG 모드와 자율 관전 모드의 차이는 무엇인가요?',
+    question: '직접 조작 없이 감독 모드로만 진행되나요? 어떻게 지휘하나요?',
     answer:
-      '둘 다 한 게임 안에서 실시간으로 오갈 수 있습니다! <code>WASD</code>로 직접 86개 3D 마을·도로·동굴·수로를 걸으며 22개 도시 주민 NPC 대화·야생 배틀·포획·체육관 도전·전설 이벤트를 즐길 수 있고, 상단 바의 <strong>관동 리그 진행 / 성도 여정 진행</strong>을 누르면 1x/2x/4x 배속으로 스쿼드의 자율 모험과 전당등록·은빛산 결전을 지휘·관전할 수 있습니다.',
+      '네! <code>v2.0+</code>부터는 100% 순수 감독 시뮬레이션으로 개편되었습니다. 하단 <strong>감독 커맨드 도크</strong>에서 목표(자동 리그·레벨업·낚시·풀숲·도감·체육관 지정)와 <code>1×/2×/4×</code> 배속을 고르고, <code>[P]</code> 전술·스쿼드실에서 <strong>4기술 배치</strong>와 <strong>1클릭 체육관 맞춤 선발</strong>을 지시하면 AI가 4프레임 보행으로 관동·성도 102개 3D 월드와 16개 전용 경기장에서 직접 싸웁니다.',
   },
   {
     question: '개체 상세 프로필과 251종 전국 도감은 어떻게 열 수 있나요?',
