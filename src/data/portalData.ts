@@ -66,14 +66,14 @@ export const PORTAL_META = {
   heroHeadline: '관동에서 은빛산까지, 원하는 트레이너로 시작해 감독처럼 지휘하다.',
   heroDescription:
     '레드·그린·리프·심향·금선·크리스·실버·공명·명희·투지·투희 11명의 주인공과 벌레잡이 소년·엘리트 트레이너·로켓단원 등 15종 트레이너 클래스(총 26명)로 관동·성도 20개 도시 어디서나 251종 중 원하는 파트너 1마리와 자유 커리어를 출발하세요. 전 86개 HD-2.5D 3D 월드·FM 전술 플래너·개별 육성실·정품 HGSS OST 59곡 완비.',
-  latestVersion: 'v1.1.0',
+  latestVersion: 'v1.1.1',
   webPlayUrl: './play/',
   winExeUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.1.0/Pokemon-Trainer-Simulator-v1.1.0-Setup-x64.exe',
-  winExeFilename: 'Pokemon-Trainer-Simulator-v1.1.0-Setup-x64.exe',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.1.1/Pokemon-Trainer-Simulator-v1.1.1-Setup-x64.exe',
+  winExeFilename: 'Pokemon-Trainer-Simulator-v1.1.1-Setup-x64.exe',
   dmgDirectUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.1.0/Pokemon-Trainer-Simulator-v1.1.0-macOS-arm64.dmg',
-  dmgFilename: 'Pokemon-Trainer-Simulator-v1.1.0-macOS-arm64.dmg',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.1.1/Pokemon-Trainer-Simulator-v1.1.1-macOS-arm64.dmg',
+  dmgFilename: 'Pokemon-Trainer-Simulator-v1.1.1-macOS-arm64.dmg',
   gatekeeperCmd: 'xattr -cr "/Applications/PokemonTrainerSimulator.app"',
   legalNotice:
     '© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.',
@@ -145,10 +145,10 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Web Play',
     badge: 'INSTANT BROWSER',
     title: '웹에서 바로 플레이 (설치 불필요)',
-    version: 'v1.1.0',
+    version: 'v1.1.1',
     sizeText: '브라우저 즉시 실행',
     summary:
-      '별도 설치 없이 브라우저에서 바로 즐기는 Unity WebGL 버전입니다. 커스텀 한글 트레이너명 입력, 클래스별 하드코어 단일타입·너즐록 룰, 전 86개 3D 씬, 정품 HGSS OST 59곡, 3중 영구 저장을 모두 지원합니다.',
+      '별도 설치 없이 브라우저에서 바로 즐기는 Unity WebGL 버전입니다. 통합 26트레이너 캐릭터 선택·클래스 설명칸, 커스텀 한글 트레이너명 입력, 클래스별 하드코어 단일타입·너즐록 룰, 전 86개 3D 씬, 정품 HGSS OST 59곡, 3중 영구 저장을 모두 지원합니다.',
     image: './media/shot_00b_free_career.jpg',
     actionLabel: '▶ 웹에서 바로 플레이',
     actionHref: './play/',
@@ -161,7 +161,7 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Windows EXE',
     badge: 'WINDOWS 64-BIT',
     title: 'Windows 원클릭 설치파일 (.exe)',
-    version: 'v1.1.0',
+    version: 'v1.1.1',
     sizeText: '111 MB',
     summary:
       '압축을 풀 필요 없이 실행해 바로 설치·플레이하는 Windows x64 공식 설치파일(Setup.exe)입니다. 한글 폰트(Pretendard)와 정품 HGSS OST 59곡이 완전 내장되어 있으며 바탕화면 바로가기를 자동 생성합니다.',
@@ -178,8 +178,8 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'macOS DMG',
     badge: 'MACOS APPLE SILICON',
     title: 'macOS 설치용 패키지 (.dmg)',
-    version: 'v1.1.0',
-    sizeText: '168 MB',
+    version: 'v1.1.1',
+    sizeText: '166 MB',
     summary:
       'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS용 디스크 이미지입니다. 정품 HGSS OST와 86개 전 3D 씬을 가장 쾌적한 프레임으로 즐깁니다.',
     image: './media/shot_08_profile_training.jpg',
@@ -194,16 +194,16 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
 export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
   {
     id: 'title-launcher',
-    title: '스토리 출발 · 관동/성도/하나 공식 주인공 11명 선택',
+    title: '통합 캐릭터 선택 · 공식 주인공 11명 & 실시간 캐릭터 설명칸',
     caption:
-      '레드·그린·리프·심향·금선·크리스·실버·공명·명희·투지·투희 중 원하는 주인공과 스타팅 포켓몬을 고르고 즉시 여정을 시작하거나 3슬롯 세이브를 불러옵니다.',
+      '모드 구분 없이 하나의 새 커리어 화면에서 레드·그린·리프·심향·금선·크리스·실버·공명·명희·투지·투희의 소개·초기 특전을 설명칸으로 바로 확인하고 관동·성도 20도시 어디서나 출발합니다.',
     image: './media/shot_00_title.jpg',
   },
   {
     id: 'free-career-title',
-    title: '자유 커리어 · 트레이너 클래스 15종 × 20도시 × 전국 251종 파트너',
+    title: '트레이너 클래스 15종 설명칸 · 하드코어 단일타입 · 커스텀 이름',
     caption:
-      '벌레잡이 소년·엘리트 트레이너·반바지 꼬마·태권왕·낚시꾼·등산가·연구원·로켓단원 등으로 관동·성도 20도시 어디서나 251종 중 원하는 파트너 1마리와 시작합니다.',
+      '벌레잡이 소년·엘리트 트레이너·반바지 꼬마·태권왕·낚시꾼·등산가·연구원·로켓단원 등 클래스 선택 시 고유 클래스 소개와 하드코어 제한 룰(벌레 단일 등)을 설명칸에서 즉시 확인하고 ON/OFF 전환합니다.',
     image: './media/shot_00b_free_career.jpg',
   },
   {
@@ -280,11 +280,11 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
 
 export const PORTAL_RELEASES: PortalRelease[] = [
   {
-    version: 'v1.1.0',
+    version: 'v1.1.1',
     date: '2026. 12. 04.',
     isLatest: true,
     platform: '웹(WebGL) · Windows .exe · macOS .dmg',
-    sizeText: 'EXE 111 MB / DMG 168 MB',
+    sizeText: 'EXE 111 MB / DMG 166 MB',
     downloads: [
       {
         label: 'Windows EXE',
@@ -296,6 +296,30 @@ export const PORTAL_RELEASES: PortalRelease[] = [
         label: 'macOS DMG',
         href: PORTAL_META.dmgDirectUrl,
         filename: PORTAL_META.dmgFilename,
+      },
+    ],
+    highlights: [
+      '타이틀 모드 분리 제거 — [새 커리어 | 이어하기] 단일 통합 UI로 개편: 스토리 출발과 자유 커리어의 경계를 없애고 한 화면에서 공식 주인공·라이벌 11명 + 트레이너 클래스 15종(총 26종)과 관동·성도 20도시·전국 251종 파트너를 자유롭게 조합해 출발',
+      '실시간 캐릭터·클래스 설명칸(Dossier Card) 신설: 캐릭터 선택 그리드 바로 아래에 선택된 트레이너의 픽셀 초상화, 조합된 트레이너명(예: 벌레잡이 소년 철수), 역할·하드코어 배지, 간단한 클래스 소개 문구, 초기 특전 및 하드코어 제한 룰을 한눈에 표시',
+      '전용 [이어하기] 탭 신설: 저장된 슬롯 개수 배지 표시와 함께 각 슬롯의 저장된 트레이너 픽셀 초상화·이름·하드코어 태그·지역·배지·자금을 깔끔하게 열람',
+    ],
+  },
+  {
+    version: 'v1.1.0',
+    date: '2026. 12. 04.',
+    isLatest: false,
+    platform: '웹(WebGL) · Windows .exe · macOS .dmg',
+    sizeText: 'EXE 111 MB / DMG 168 MB',
+    downloads: [
+      {
+        label: 'Windows EXE',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.1.0/Pokemon-Trainer-Simulator-v1.1.0-Setup-x64.exe',
+        filename: 'Pokemon-Trainer-Simulator-v1.1.0-Setup-x64.exe',
+      },
+      {
+        label: 'macOS DMG',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.1.0/Pokemon-Trainer-Simulator-v1.1.0-macOS-arm64.dmg',
+        filename: 'Pokemon-Trainer-Simulator-v1.1.0-macOS-arm64.dmg',
       },
     ],
     highlights: [
