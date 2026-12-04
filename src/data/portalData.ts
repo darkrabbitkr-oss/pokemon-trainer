@@ -65,21 +65,29 @@ export const PORTAL_META = {
   shortTitle: '포켓몬 트레이너 시뮬레이터',
   heroHeadline: '관동에서 은빛산까지, 원하는 트레이너로 시작해 감독처럼 지휘하다.',
   heroDescription:
-    '레드·그린·리프·심향·금선·크리스·실버·공명·명희·투지·투희 11명의 주인공과 벌레잡이 소년·엘리트 트레이너·로켓단원 등 15종 트레이너 클래스(총 26명)로 관동·성도 20개 도시 어디서나 251종 중 원하는 파트너 1마리와 자유 커리어를 출발하세요. 전 86개 HD-2.5D 3D 월드·FM 전술 플래너·개별 육성실·정품 HGSS OST 59곡 완비.',
-  latestVersion: 'v1.1.1',
+    '레드·그린·리프·심향·금선·크리스·실버·공명·명희·투지·투희 11명의 주인공과 벌레잡이 소년·엘리트 트레이너·로켓단원 등 15종 트레이너 클래스(총 26명)로 관동·성도 20개 도시 어디서나 251종 파트너와 출발하고, 프리져·썬더·파이어·뮤츠·뮤·라이코·앤테이·스이쿤·루기아·칠색조·세레비 전설·환상 11종 이벤트와 정품 HGSS OST 65곡을 정복하세요.',
+  latestVersion: 'v1.2.0',
   webPlayUrl: './play/',
   winExeUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.1.1/Pokemon-Trainer-Simulator-v1.1.1-Setup-x64.exe',
-  winExeFilename: 'Pokemon-Trainer-Simulator-v1.1.1-Setup-x64.exe',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.0/Pokemon-Trainer-Simulator-v1.2.0-Setup-x64.exe',
+  winExeFilename: 'Pokemon-Trainer-Simulator-v1.2.0-Setup-x64.exe',
   dmgDirectUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.1.1/Pokemon-Trainer-Simulator-v1.1.1-macOS-arm64.dmg',
-  dmgFilename: 'Pokemon-Trainer-Simulator-v1.1.1-macOS-arm64.dmg',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.0/Pokemon-Trainer-Simulator-v1.2.0-macOS-arm64.dmg',
+  dmgFilename: 'Pokemon-Trainer-Simulator-v1.2.0-macOS-arm64.dmg',
   gatekeeperCmd: 'xattr -cr "/Applications/PokemonTrainerSimulator.app"',
   legalNotice:
     '© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.',
 };
 
 export const PORTAL_SYSTEMS: PortalSystemCard[] = [
+  {
+    id: 'legendary-events-11',
+    pillLabel: 'NEW · 전설 · 환상 11종 이벤트',
+    pillTone: 'gold',
+    title: '관동 5종 · 성도 6종 전설 이벤트 & 정품 HGSS 전용 BGM 6곡',
+    description:
+      '불탄 탑 삼전설 각성(라이코·앤테이·스이쿤), 방울탑 장로의 무지개빛날개(칠색조), 은빛날개(루기아), 강집의 GS볼(세레비), 무인발전소 썬더·쌍둥이섬 프리져·챔피언로드 파이어·하늘동굴 뮤츠·태초마을 뮤까지 전 11종 이벤트를 전용 HGSS 전설 배틀곡 6종과 [H] 전설 트래커·타운맵 ★ 마커로 완비했습니다.',
+  },
   {
     id: 'free-career-26-origins',
     pillLabel: 'NEW · 하드코어 커리어 & 이름 설정',
@@ -145,11 +153,11 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Web Play',
     badge: 'INSTANT BROWSER',
     title: '웹에서 바로 플레이 (설치 불필요)',
-    version: 'v1.1.1',
+    version: 'v1.2.0',
     sizeText: '브라우저 즉시 실행',
     summary:
-      '별도 설치 없이 브라우저에서 바로 즐기는 Unity WebGL 버전입니다. 통합 26트레이너 캐릭터 선택·클래스 설명칸, 커스텀 한글 트레이너명 입력, 클래스별 하드코어 단일타입·너즐록 룰, 전 86개 3D 씬, 정품 HGSS OST 59곡, 3중 영구 저장을 모두 지원합니다.',
-    image: './media/shot_00b_free_career.jpg',
+      '별도 설치 없이 브라우저에서 바로 즐기는 Unity WebGL 버전입니다. 전설·환상 11종 이벤트(키 아이템·불탄 탑 각성·마스터볼·전용 BGM 6곡), 통합 26트레이너 캐릭터 선택·클래스 설명칸, 하드코어·너즐록 룰, 정품 HGSS OST 65곡, 3중 영구 저장을 모두 지원합니다.',
+    image: './media/shot_11_legendary_events.jpg',
     actionLabel: '▶ 웹에서 바로 플레이',
     actionHref: './play/',
     external: false,
@@ -161,11 +169,11 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Windows EXE',
     badge: 'WINDOWS 64-BIT',
     title: 'Windows 원클릭 설치파일 (.exe)',
-    version: 'v1.1.1',
-    sizeText: '111 MB',
+    version: 'v1.2.0',
+    sizeText: '118 MB',
     summary:
-      '압축을 풀 필요 없이 실행해 바로 설치·플레이하는 Windows x64 공식 설치파일(Setup.exe)입니다. 한글 폰트(Pretendard)와 정품 HGSS OST 59곡이 완전 내장되어 있으며 바탕화면 바로가기를 자동 생성합니다.',
-    image: './media/shot_10_bugcatcher_viridian.jpg',
+      '압축을 풀 필요 없이 실행해 바로 설치·플레이하는 Windows x64 공식 설치파일(Setup.exe)입니다. 한글 폰트(Pretendard)와 정품 HGSS OST 65곡(전설 배틀 6곡 포함)이 완전 내장되어 있으며 바탕화면 바로가기를 자동 생성합니다.',
+    image: './media/shot_12_legendary_hooh.jpg',
     actionLabel: '설치파일 (.exe) 받기',
     actionHref: PORTAL_META.winExeUrl,
     downloadFilename: PORTAL_META.winExeFilename,
@@ -178,10 +186,10 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'macOS DMG',
     badge: 'MACOS APPLE SILICON',
     title: 'macOS 설치용 패키지 (.dmg)',
-    version: 'v1.1.1',
-    sizeText: '166 MB',
+    version: 'v1.2.0',
+    sizeText: '176 MB',
     summary:
-      'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS용 디스크 이미지입니다. 정품 HGSS OST와 86개 전 3D 씬을 가장 쾌적한 프레임으로 즐깁니다.',
+      'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS용 디스크 이미지입니다. 정품 HGSS OST 65곡과 86개 전 3D 씬을 가장 쾌적한 프레임으로 즐깁니다.',
     image: './media/shot_08_profile_training.jpg',
     actionLabel: 'DMG 받기',
     actionHref: PORTAL_META.dmgDirectUrl,
@@ -192,6 +200,20 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
 ];
 
 export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
+  {
+    id: 'legendary-events-tracker',
+    title: '[H] ★ 전설 · 환상 포켓몬 11종 이벤트 트래커 & 키 아이템 현황',
+    caption:
+      '관동 5종(프리져·썬더·파이어·뮤츠·뮤)과 성도 6종(라이코·앤테이·스이쿤·루기아·칠색조·세레비)의 해금 조건·키 아이템 보유 현황(불탄 탑 각성·GS볼·무지개빛날개·은빛날개·마스터볼)을 한눈에 보고 1클릭 공중날기로 즉시 출동합니다.',
+    image: './media/shot_11_legendary_events.jpg',
+  },
+  {
+    id: 'legendary-hooh-ecruteak',
+    title: '인주시티 방울탑 성역 칠색조(#250) 강림 · 정품 HGSS 전설 BGM',
+    caption:
+      '방울탑 장로에게 무지개빛날개를 받는 즉시 칠색조가 강림하며, 6곡의 정품 HGSS 전설 전용 배틀 OST·황금 플래시·★ LEGENDARY 보스 HUD와 함께 포획 시 영구 소멸 및 세이브 영구 기록이 적용됩니다.',
+    image: './media/shot_12_legendary_hooh.jpg',
+  },
   {
     id: 'title-launcher',
     title: '통합 캐릭터 선택 · 공식 주인공 11명 & 실시간 캐릭터 설명칸',
@@ -280,11 +302,11 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
 
 export const PORTAL_RELEASES: PortalRelease[] = [
   {
-    version: 'v1.1.1',
+    version: 'v1.2.0',
     date: '2026. 12. 04.',
     isLatest: true,
     platform: '웹(WebGL) · Windows .exe · macOS .dmg',
-    sizeText: 'EXE 111 MB / DMG 166 MB',
+    sizeText: 'EXE 118 MB / DMG 176 MB',
     downloads: [
       {
         label: 'Windows EXE',
@@ -296,6 +318,32 @@ export const PORTAL_RELEASES: PortalRelease[] = [
         label: 'macOS DMG',
         href: PORTAL_META.dmgDirectUrl,
         filename: PORTAL_META.dmgFilename,
+      },
+    ],
+    highlights: [
+      '관동 · 성도 전설 · 환상 포켓몬 11종 완전 이벤트 시스템 신설: 누락됐던 썬더(10번 도로 무인발전소)·칠색조(인주시티 방울탑 성역)·뮤츠(블루시티 하늘동굴 앞)·뮤(태초마을 남서 숲가) 및 라이코(37번 도로)·앤테이(38번 도로) 포함 전 11종 완전체 배치',
+      '단계별 해금 & 키 아이템 스토리 이벤트 구현: 불탄 탑 유빈·수호 삼전설 각성, 고동마을 강집 [GS볼](세레비), 인주시티 방울탑 장로 [무지개빛날개](칠색조), 금빛 라디오타워 국장/담청 선원 [은빛날개](루기아), 실프컴퍼니 사장/8배지 [마스터볼 ×1] + 배지 자동 해금 이중 루트 지원',
+      '정품 HGSS 전설 전용 배틀 OST 6곡 추가(총 65곡): 칠색조·루기아·라이코·앤테이·스이쿤·고대전설(삼새/뮤츠/뮤/세레비) 각각 정품 전용 배틀곡 자동 재생',
+      '전설 연출 · 보스 HUD · 영구 저장 완비: 조우 화면 플래시 + ★ LEGENDARY 배틀 보스 HUD + 포획 시 영구 소멸(격파/도망 시 재방문 재도전) + F5/F9 및 웹 3중 세이브 영구 보존',
+      '[H] ★ 전설 이벤트 트래커 탭(키 아이템 칩 + 11종 현황 + 1클릭 공중날기) 및 [M] 관동·성도 타운맵 황금 ★ 전설 마커·지역 정보 카드 신설',
+    ],
+  },
+  {
+    version: 'v1.1.1',
+    date: '2026. 12. 04.',
+    isLatest: false,
+    platform: '웹(WebGL) · Windows .exe · macOS .dmg',
+    sizeText: 'EXE 111 MB / DMG 166 MB',
+    downloads: [
+      {
+        label: 'Windows EXE',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.1.1/Pokemon-Trainer-Simulator-v1.1.1-Setup-x64.exe',
+        filename: 'Pokemon-Trainer-Simulator-v1.1.1-Setup-x64.exe',
+      },
+      {
+        label: 'macOS DMG',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.1.1/Pokemon-Trainer-Simulator-v1.1.1-macOS-arm64.dmg',
+        filename: 'Pokemon-Trainer-Simulator-v1.1.1-macOS-arm64.dmg',
       },
     ],
     highlights: [
