@@ -63,17 +63,17 @@ export interface PortalSystemCard {
 export const PORTAL_META = {
   gameTitle: '포켓몬 트레이너 시뮬레이터',
   shortTitle: '포켓몬 트레이너 시뮬레이터',
-  heroHeadline: '관동에서 은빛산까지, 감독처럼 지휘하고 직접 걷다.',
+  heroHeadline: '관동에서 은빛산까지, 원하는 트레이너로 시작해 감독처럼 지휘하다.',
   heroDescription:
-    '관동 40거점 · 성도 38거점 · 공식 특수 실내 8곳(실프컴퍼니·라디오타워·용의 굴·용의 사당 등) 총 86개 HD-2.5D 3D 월드를 직접 걷고 파도타기하며, Football Manager 스타일 전술 플래너·개별 육성실(IV/EV·특훈·TM)·251종 전국 도감 & 서식지 레이더·정품 HGSS OST 59곡까지 한 편에 담았습니다.',
-  latestVersion: 'v0.99.0',
+    '레드·그린·리프·심향·금선·크리스·실버·공명·명희·투지·투희 11명의 주인공과 벌레잡이 소년·엘리트 트레이너·로켓단원 등 15종 트레이너 클래스(총 26명)로 관동·성도 20개 도시 어디서나 251종 중 원하는 파트너 1마리와 자유 커리어를 출발하세요. 전 86개 HD-2.5D 3D 월드·FM 전술 플래너·개별 육성실·정품 HGSS OST 59곡 완비.',
+  latestVersion: 'v1.0.0',
   webPlayUrl: './play/',
   winExeUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v0.99.0/Pokemon-Trainer-Simulator-v0.99.0-Setup-x64.exe',
-  winExeFilename: 'Pokemon-Trainer-Simulator-v0.99.0-Setup-x64.exe',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.0.0/Pokemon-Trainer-Simulator-v1.0.0-Setup-x64.exe',
+  winExeFilename: 'Pokemon-Trainer-Simulator-v1.0.0-Setup-x64.exe',
   dmgDirectUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v0.99.0/Pokemon-Trainer-Simulator-v0.99.0-macOS-arm64.dmg',
-  dmgFilename: 'Pokemon-Trainer-Simulator-v0.99.0-macOS-arm64.dmg',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.0.0/Pokemon-Trainer-Simulator-v1.0.0-macOS-arm64.dmg',
+  dmgFilename: 'Pokemon-Trainer-Simulator-v1.0.0-macOS-arm64.dmg',
   gatekeeperCmd: 'xattr -cr "/Applications/PokemonTrainerSimulator.app"',
   legalNotice:
     '© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.',
@@ -81,9 +81,17 @@ export const PORTAL_META = {
 
 export const PORTAL_SYSTEMS: PortalSystemCard[] = [
   {
+    id: 'free-career-26-origins',
+    pillLabel: 'NEW · 자유 커리어 26종',
+    pillTone: 'crimson',
+    title: '주인공 11명 + 트레이너 클래스 15종 · 20개 도시 · 251종 자유 출발',
+    description:
+      '레드·그린·리프·심향·금선·크리스·실버·공명·명희·투지·투희는 물론 벌레잡이 소년·엘리트 트레이너·반바지 꼬마·미니치마·레인저·태권왕·낚시꾼·등산가·연구원·베테랑·브리더·로켓단원으로 실제 4방향 BW2 외형을 쓰고 관동·성도 20도시 아무 곳에서나 251종 중 원하는 파트너 1마리와 클래스 전용 특전으로 여정을 시작합니다.',
+  },
+  {
     id: 'world-86-scenes',
     pillLabel: '86개 3D HD-2.5D 월드',
-    pillTone: 'crimson',
+    pillTone: 'gold',
     title: '관동 40 · 성도 38 · 공식 특수 실내 8종 완결',
     description:
       '태초마을·상록숲·달맞이산·석영고원부터 연두마을·인주시티·불탄 탑·소용돌이섬·은빛산 정상, 그리고 실프컴퍼니·금빛 라디오타워·용의 굴·용의 사당까지 전 86개 3D 필드를 45° HD-2.5D 시점과 파도타기 탑승체(라프라스 등 6종)로 자유롭게 탐험합니다.',
@@ -137,11 +145,11 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Web Play',
     badge: 'INSTANT BROWSER',
     title: '웹에서 바로 플레이 (설치 불필요)',
-    version: 'v0.99.0',
+    version: 'v1.0.0',
     sizeText: '브라우저 즉시 실행',
     summary:
-      '별도 설치 없이 브라우저에서 바로 즐기는 Unity WebGL 버전입니다. 관동·성도 86개 3D 씬, 정품 HGSS OST 59곡, 251종 울음소리, LocalStorage + IndexedDB + .json 백업 3중 영구 저장을 모두 지원합니다.',
-    image: './media/shot_00_title.jpg',
+      '별도 설치 없이 브라우저에서 바로 즐기는 Unity WebGL 버전입니다. 자유 커리어 26트레이너·20도시·251파트너, 전 86개 3D 씬, 정품 HGSS OST 59곡, 3중 영구 저장을 모두 지원합니다.',
+    image: './media/shot_00b_free_career.jpg',
     actionLabel: '▶ 웹에서 바로 플레이',
     actionHref: './play/',
     external: false,
@@ -153,11 +161,11 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Windows EXE',
     badge: 'WINDOWS 64-BIT',
     title: 'Windows 원클릭 설치파일 (.exe)',
-    version: 'v0.99.0',
+    version: 'v1.0.0',
     sizeText: '111 MB',
     summary:
       '압축을 풀 필요 없이 실행해 바로 설치·플레이하는 Windows x64 공식 설치파일(Setup.exe)입니다. 한글 폰트(Pretendard)와 정품 HGSS OST 59곡이 완전 내장되어 있으며 바탕화면 바로가기를 자동 생성합니다.',
-    image: './media/shot_04_tactics_squad.jpg',
+    image: './media/shot_10_bugcatcher_viridian.jpg',
     actionLabel: '설치파일 (.exe) 받기',
     actionHref: PORTAL_META.winExeUrl,
     downloadFilename: PORTAL_META.winExeFilename,
@@ -170,8 +178,8 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'macOS DMG',
     badge: 'MACOS APPLE SILICON',
     title: 'macOS 설치용 패키지 (.dmg)',
-    version: 'v0.99.0',
-    sizeText: '167 MB',
+    version: 'v1.0.0',
+    sizeText: '166 MB',
     summary:
       'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS용 디스크 이미지입니다. 정품 HGSS OST와 86개 전 3D 씬을 가장 쾌적한 프레임으로 즐깁니다.',
     image: './media/shot_08_profile_training.jpg',
@@ -186,10 +194,24 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
 export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
   {
     id: 'title-launcher',
-    title: '풀블리드 16:9 황혼 스타디움 타이틀 & 커리어 레일',
+    title: '스토리 출발 · 관동/성도/하나 공식 주인공 11명 선택',
     caption:
-      '관동·성도 지역과 스타팅 포켓몬(피카츄·파이리·꼬부기·이상해씨 / 브케인·리아코·치코리타)을 고르고 즉시 탐험하거나 3슬롯 세이브로 이어하기를 시작합니다.',
+      '레드·그린·리프·심향·금선·크리스·실버·공명·명희·투지·투희 중 원하는 주인공과 스타팅 포켓몬을 고르고 즉시 여정을 시작하거나 3슬롯 세이브를 불러옵니다.',
     image: './media/shot_00_title.jpg',
+  },
+  {
+    id: 'free-career-title',
+    title: '자유 커리어 · 트레이너 클래스 15종 × 20도시 × 전국 251종 파트너',
+    caption:
+      '벌레잡이 소년·엘리트 트레이너·반바지 꼬마·태권왕·낚시꾼·등산가·연구원·로켓단원 등으로 관동·성도 20도시 어디서나 251종 중 원하는 파트너 1마리와 시작합니다.',
+    image: './media/shot_00b_free_career.jpg',
+  },
+  {
+    id: 'bugcatcher-viridian',
+    title: '실제 4방향 BW2 외형 교체 · 벌레잡이 소년 × 스라크 상록시티 출발',
+    caption:
+      '선택한 트레이너 클래스의 실제 4방향 픽셀 스프라이트와 클래스 전용 특전(네트볼·다크볼·하이퍼볼 등)이 3D 월드·상단 HUD·세이브에 그대로 반영됩니다.',
+    image: './media/shot_10_bugcatcher_viridian.jpg',
   },
   {
     id: 'overworld-hud',
@@ -258,11 +280,11 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
 
 export const PORTAL_RELEASES: PortalRelease[] = [
   {
-    version: 'v0.99.0',
-    date: '2026. 12. 03.',
+    version: 'v1.0.0',
+    date: '2026. 12. 04.',
     isLatest: true,
     platform: '웹(WebGL) · Windows .exe · macOS .dmg',
-    sizeText: 'EXE 111 MB / DMG 167 MB',
+    sizeText: 'EXE 111 MB / DMG 166 MB',
     downloads: [
       {
         label: 'Windows EXE',
@@ -274,6 +296,32 @@ export const PORTAL_RELEASES: PortalRelease[] = [
         label: 'macOS DMG',
         href: PORTAL_META.dmgDirectUrl,
         filename: PORTAL_META.dmgFilename,
+      },
+    ],
+    highlights: [
+      '자유 커리어(트레이너 오리진) 모드 신설: 벌레잡이 소년·엘리트 트레이너(남/여)·반바지 꼬마·미니치마·포켓몬 레인저(남/여)·태권왕·낚시꾼·등산가·연구원·베테랑 트레이너·포켓몬 브리더·로켓단원(남/여) 15종 클래스로 관동·성도 20개 도시 아무 곳에서나 출발',
+      '관동·성도·하나 공식 주인공 & 라이벌 11명 완비: 레드·그린·리프(관동) · 심향·금선·크리스·실버(성도) · 공명·명희·투지·투희(하나) — BW2 주인공 정식 한국어 명칭 공명 반영',
+      '전국도감 251종 자유 파트너 선택 모달: 클래스별 추천 6종 외 관동 #001~#151 · 성도 #152~#251 전 251종(지역·18타입 필터) 중 원하는 포켓몬 1마리와 클래식 Lv.8 / 도시 적정 레벨로 즉시 출발',
+      '실제 4방향 BW2 오버월드 외형 교체 + 클래스별 초기 특전(네트볼/하이퍼볼/다크볼/다이브볼/헤비볼 등) + 파트너 독 트레이너 아이덴티티 표시 및 F5/F9·웹 3중 세이브 완벽 영구 보존',
+      '크로스 타깃 빌드 안정화(macOS/Windows/WebGL 명시적 타깃 전환) 및 다중 파트너 씬(상록시티 등) 인접 파트너 매칭 보정',
+    ],
+  },
+  {
+    version: 'v0.99.0',
+    date: '2026. 12. 03.',
+    isLatest: false,
+    platform: '웹(WebGL) · Windows .exe · macOS .dmg',
+    sizeText: 'EXE 111 MB / DMG 167 MB',
+    downloads: [
+      {
+        label: 'Windows EXE',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v0.99.0/Pokemon-Trainer-Simulator-v0.99.0-Setup-x64.exe',
+        filename: 'Pokemon-Trainer-Simulator-v0.99.0-Setup-x64.exe',
+      },
+      {
+        label: 'macOS DMG',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v0.99.0/Pokemon-Trainer-Simulator-v0.99.0-macOS-arm64.dmg',
+        filename: 'Pokemon-Trainer-Simulator-v0.99.0-macOS-arm64.dmg',
       },
     ],
     highlights: [
