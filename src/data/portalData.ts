@@ -66,14 +66,14 @@ export const PORTAL_META = {
   heroHeadline: '관동에서 은빛산까지, 원하는 트레이너로 시작해 리그를 제패하다.',
   heroDescription:
     '레드·그린·리프·심향·금선·크리스·실버·공명·명희·투지·투희 11명의 주인공과 벌레잡이 소년·엘리트 트레이너·로켓단원 등 15종 트레이너 클래스(총 26명)로 관동·성도 20개 도시 어디서나 251종 파트너와 출발하세요. 전 22개 도시 NPC 완전 구현(110명+동행 포켓몬·무료 회복·야외 상점·선물·친밀도 미용), 전설·환상 11종 이벤트, 사운드트랙 65곡을 모두 담았습니다.',
-  latestVersion: 'v1.2.1',
+  latestVersion: 'v1.2.2',
   webPlayUrl: './play/',
   winExeUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.1/Pokemon-Trainer-Simulator-v1.2.1-Setup-x64.exe',
-  winExeFilename: 'Pokemon-Trainer-Simulator-v1.2.1-Setup-x64.exe',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.2/Pokemon-Trainer-Simulator-v1.2.2-Setup-x64.exe',
+  winExeFilename: 'Pokemon-Trainer-Simulator-v1.2.2-Setup-x64.exe',
   dmgDirectUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.1/Pokemon-Trainer-Simulator-v1.2.1-macOS-arm64.dmg',
-  dmgFilename: 'Pokemon-Trainer-Simulator-v1.2.1-macOS-arm64.dmg',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.2/Pokemon-Trainer-Simulator-v1.2.2-macOS-arm64.dmg',
+  dmgFilename: 'Pokemon-Trainer-Simulator-v1.2.2-macOS-arm64.dmg',
   gatekeeperCmd: 'xattr -cr "/Applications/PokemonTrainerSimulator.app"',
   legalNotice:
     '© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.',
@@ -152,16 +152,16 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformKey: 'web',
     platformLabel: 'Web Play',
     badge: 'INSTANT BROWSER',
-    title: '웹에서 바로 플레이 (설치 불필요)',
-    version: 'v1.2.1',
+    title: '웹에서 바로 플레이 (PC · 모바일 터치 지원)',
+    version: 'v1.2.2',
     sizeText: '브라우저 즉시 실행',
     summary:
-      '별도 설치 없이 브라우저에서 바로 즐기는 Unity WebGL 버전입니다. 전 22도시 NPC 풀구현(110명+·회복/상점/선물/미용), 전설·환상 11종 이벤트, 통합 26트레이너 캐릭터 선택·설명칸, 하드코어·너즐록 룰, 사운드트랙 65곡, 3중 영구 저장을 모두 지원합니다.',
+      '별도 설치 없이 PC와 스마트폰 브라우저에서 바로 즐기는 웹 버전입니다. 고해상도(Retina) 자동 메뉴 확대·모바일 세로/가로 반응형 UI·온스크린 터치 패드(D-Pad·A/B·달리기), 전 22도시 NPC 풀구현, 전설 11종 이벤트, 사운드트랙 65곡, 3중 영구 저장을 모두 지원합니다.',
     image: './media/shot_11_legendary_events.jpg',
     actionLabel: '▶ 웹에서 바로 플레이',
     actionHref: './play/',
     external: false,
-    requirement: 'Chrome · Edge · Safari · Firefox',
+    requirement: 'PC · iOS · Android 브라우저',
   },
   {
     id: 'windows-exe',
@@ -169,7 +169,7 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Windows EXE',
     badge: 'WINDOWS 64-BIT',
     title: 'Windows 원클릭 설치파일 (.exe)',
-    version: 'v1.2.1',
+    version: 'v1.2.2',
     sizeText: '118 MB',
     summary:
       '압축을 풀 필요 없이 실행해 바로 설치·플레이하는 Windows x64 설치파일(Setup.exe)입니다. 한글 폰트(Pretendard)와 사운드트랙 65곡(전설 배틀 6곡 포함)이 완전 내장되어 있으며 바탕화면 바로가기를 자동 생성합니다.',
@@ -186,7 +186,7 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'macOS DMG',
     badge: 'MACOS APPLE SILICON',
     title: 'macOS 설치용 패키지 (.dmg)',
-    version: 'v1.2.1',
+    version: 'v1.2.2',
     sizeText: '179 MB',
     summary:
       'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS용 디스크 이미지입니다. 사운드트랙 65곡과 86개 전 3D 씬, 전 22도시 NPC 월드를 가장 쾌적한 프레임으로 즐깁니다.',
@@ -302,10 +302,10 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
 
 export const PORTAL_RELEASES: PortalRelease[] = [
   {
-    version: 'v1.2.1',
+    version: 'v1.2.2',
     date: '2026. 12. 04.',
     isLatest: true,
-    platform: '웹(WebGL) · Windows .exe · macOS .dmg',
+    platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
     sizeText: 'EXE 118 MB / DMG 179 MB',
     downloads: [
       {
@@ -318,6 +318,31 @@ export const PORTAL_RELEASES: PortalRelease[] = [
         label: 'macOS DMG',
         href: PORTAL_META.dmgDirectUrl,
         filename: PORTAL_META.dmgFilename,
+      },
+    ],
+    highlights: [
+      '웹(WebGL) 고해상도(Retina 2x/3x) 메뉴 축소 문제 완전 해결: 실제 캔버스 DPI 비율에 맞춰 전 화면 UI(타이틀·상단 바·배틀·도감·타운맵·전술·육성실·파티/가방·상점·대화창·설정)를 자동 확대 스케일링해 크고 선명한 메뉴 크기 구현',
+      '모바일 세로·가로 반응형 UI 전면 대응: 스마트폰·태블릿·좁은 창에서 타이틀 카드 중앙 풀폭 배치, 2줄 상단 내비게이션(타운맵·전술·도감·전당·파티·설정 상시 노출), 1열 스택/탭 전환(도감·타운맵·전술·결산·프로필·파티/가방·배틀 커맨드 풀폭) 적용',
+      '모바일 온스크린 터치 게임패드 신설: 좌하단 4방향 터치 D-Pad(꾹 누르기·슬라이드 연속 이동), 우하단 A(대화·조사)/B(메뉴)/파티·가방/달리기 토글 및 NPC 말풍선 터치 넘김 지원 + 모바일 브라우저 100dvh·안전 영역·터치 제스처 보호',
+      '[O] 환경 설정에 [메뉴 크기(자동/크게/더 크게)] 및 [터치 패드(자동/항상 표시/숨김)] 옵션 추가(세이브 영구 저장)',
+    ],
+  },
+  {
+    version: 'v1.2.1',
+    date: '2026. 12. 04.',
+    isLatest: false,
+    platform: '웹(WebGL) · Windows .exe · macOS .dmg',
+    sizeText: 'EXE 118 MB / DMG 179 MB',
+    downloads: [
+      {
+        label: 'Windows EXE',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.1/Pokemon-Trainer-Simulator-v1.2.1-Setup-x64.exe',
+        filename: 'Pokemon-Trainer-Simulator-v1.2.1-Setup-x64.exe',
+      },
+      {
+        label: 'macOS DMG',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v1.2.1/Pokemon-Trainer-Simulator-v1.2.1-macOS-arm64.dmg',
+        filename: 'Pokemon-Trainer-Simulator-v1.2.1-macOS-arm64.dmg',
       },
     ],
     highlights: [
