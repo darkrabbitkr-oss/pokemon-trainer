@@ -1,12 +1,12 @@
 {
-  "version": "2.6.0",
-  "tag": "v2.6.0",
+  "version": "2.7.0",
+  "tag": "v2.7.0",
   "releasedAt": "2026-12-05",
-  "releaseNotesKo": "360° 부드러운 연속 웨이포인트 이동(대각선 스트링풀링·발걸음 끊김 제거·파트너 연속 추종·배틀 가감속/방향 히스테리시스) · 16인 포켓몬 리그 시즌 경영실([L] 순위표·AI 주간 시뮬레이션·한글 리그 속보·주간 특훈 5종·성격 12종·컨디션/피로도·전투 스타일 5종·스카우트 유망주/라이벌 트레이드·8강 챔피언십 3D 토너먼트·세이브/로드 영구 보존)",
-  "macUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.6.0/Pokemon-Trainer-Simulator-v2.6.0-macOS-arm64.dmg",
-  "winUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.6.0/Pokemon-Trainer-Simulator-v2.6.0-Setup-x64.exe",
+  "releaseNotesKo": "배지 연동 프렌들리숍·백화점 특선 특수볼·몬스터볼 10개 구매 시 프리미어볼 +1 보너스 · AI 실제 마트 방문 보급 및 파산 자력 회생 · 야외 규토리 채집 & 고동마을 강집 규토리 볼 공방(스피드·루어·레벨·프렌드·러브러브·문·헤비볼 7종 제작) · 이로치 야생 포켓몬(1/128) & 분노의호수 붉은 갸라도스 황금 연출 + 스마트 볼 AI · 리그 연승/8강/우승 마일스톤 보상 · 너즐록 전멸 은퇴/물가 낚시/하드코어 버그 전면 수정",
+  "macUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.7.0/Pokemon-Trainer-Simulator-v2.7.0-macOS-arm64.dmg",
+  "winUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.7.0/Pokemon-Trainer-Simulator-v2.7.0-Setup-x64.exe",
   "webUrl": "https://darkrabbitkr-oss.github.io/pokemon-trainer/play/",
-  "releaseUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/tag/v2.6.0",
+  "releaseUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/tag/v2.7.0",
   "portalUrl": "https://darkrabbitkr-oss.github.io/pokemon-trainer/",
   "webPlayUrl": "https://darkrabbitkr-oss.github.io/pokemon-trainer/play/"
 }
