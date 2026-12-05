@@ -66,14 +66,14 @@ export const PORTAL_META = {
   heroHeadline: '목표·전술·4기술만 지휘하라 — 16개 전용 경기장에서 펼쳐지는 순수 포켓몬 감독 시뮬레이션.',
   heroDescription:
     '직접 걷거나 기술을 클릭할 필요 없이, 감독으로서 목표·선발·4기술 배치·터치라인 전술만 지시하면 AI가 4프레임 보행으로 관동·성도 102개 3D 월드(16개 체육관 전용 광폭 경기장 포함)를 누비며 낚시·풀숲 포획·배지 동적 스케일링 체육관전·전설 11종 이벤트까지 스스로 수행합니다.',
-  latestVersion: 'v2.3.0',
+  latestVersion: 'v2.4.0',
   webPlayUrl: './play/',
   winExeUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.3.0/Pokemon-Trainer-Simulator-v2.3.0-Setup-x64.exe',
-  winExeFilename: 'Pokemon-Trainer-Simulator-v2.3.0-Setup-x64.exe',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.4.0/Pokemon-Trainer-Simulator-v2.4.0-Setup-x64.exe',
+  winExeFilename: 'Pokemon-Trainer-Simulator-v2.4.0-Setup-x64.exe',
   dmgDirectUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.3.0/Pokemon-Trainer-Simulator-v2.3.0-macOS-arm64.dmg',
-  dmgFilename: 'Pokemon-Trainer-Simulator-v2.3.0-macOS-arm64.dmg',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.4.0/Pokemon-Trainer-Simulator-v2.4.0-macOS-arm64.dmg',
+  dmgFilename: 'Pokemon-Trainer-Simulator-v2.4.0-macOS-arm64.dmg',
   gatekeeperCmd: 'xattr -cr "/Applications/PokemonTrainerSimulator.app"',
   legalNotice:
     '© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.',
@@ -81,9 +81,17 @@ export const PORTAL_META = {
 
 export const PORTAL_SYSTEMS: PortalSystemCard[] = [
   {
-    id: 'probability-wild-symbol-spawns',
-    pillLabel: 'NEW · 확률 기반 야생 심볼 젠',
+    id: 'realtime-action-battle',
+    pillLabel: 'NEW · 실시간 액션 배틀 엔진',
     pillTone: 'crimson',
+    title: '360° 연속 무빙 · 발사체/직선 빔/바닥 장판 · 퍼펙트 회피 & 공중 스킬 맞대결',
+    description:
+      '정적인 턴제 주고받기에서 탈피해, 양측 포켓몬이 360°로 자유롭게 거리를 재고 카이팅·돌진하며 4기술 실시간 쿨타임으로 싸웁니다. 바닥 AoE 위험 장판 링과 빔 예고선을 보고 회피(2스택) 및 퍼펙트 회피(무적+쿨타임 단축)를 구사하고, 마주 날아온 투사체·빔은 공중에서 스킬 상쇄·압도로 격돌합니다.',
+  },
+  {
+    id: 'probability-wild-symbol-spawns',
+    pillLabel: '확률 기반 야생 심볼 젠',
+    pillTone: 'gold',
     title: '돌발 인카운터 ZERO · 맵별 출현 확률에 맞춰 야생 포켓몬이 직접 서식·배회',
     description:
       '빈 풀숲에서 갑자기 포켓몬이 튀어나오는 기존 랜덤 인카운터를 완전 비활성화했습니다. 관동·성도 각 도로·숲·동굴·연안 수역의 실제 출현 확률표에 맞춰 야생 포켓몬이 풀숲 위로 또렷하게 출현해 서식지를 배회하며, AI 감독이 눈에 보이는 야생 포켓몬을 직접 추적·접근해 몬스터볼 배틀을 펼치고 포획·승리 시 10초 뒤 확률에 맞춰 새 야생 포켓몬이 리젠됩니다.',
@@ -169,11 +177,11 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Web Play',
     badge: 'INSTANT BROWSER',
     title: '웹에서 바로 플레이 (PC · 모바일 반응형)',
-    version: 'v2.3.0',
+    version: 'v2.4.0',
     sizeText: '브라우저 즉시 실행',
     summary:
-      '별도 설치 없이 PC와 스마트폰 브라우저에서 바로 감독 커리어를 즐길 수 있는 웹 버전입니다. 확률 기반 야생 포켓몬 심볼 스폰·배회, 필드 몬스터볼 배틀·18타입 픽셀아트 VFX·16개 전용 체육관 경기장·4프레임 보행·4기술 배치·경기 MVP 리포트·자동 업데이트 확인·3중 영구 저장을 모두 지원합니다.',
-    image: './media/shot_16_gym_stadium_battle.jpg',
+      '별도 설치 없이 PC와 스마트폰 브라우저에서 바로 감독 커리어를 즐길 수 있는 웹 버전입니다. 실시간 액션 배틀(360° 무빙·발사체/빔/장판·퍼펙트 회피·스킬 상쇄·4기술 쿨타임 HUD), 확률 기반 야생 심볼 젠·배회, 16개 전용 체육관 경기장·4프레임 보행·경기 MVP 리포트·3중 영구 저장을 모두 지원합니다.',
+    image: './media/shot_20_resonance_realtime.jpg',
     actionLabel: '▶ 웹에서 바로 플레이',
     actionHref: './play/',
     external: false,
@@ -185,7 +193,7 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Windows EXE',
     badge: 'WINDOWS 64-BIT',
     title: 'Windows 원클릭 설치파일 (.exe)',
-    version: 'v2.3.0',
+    version: 'v2.4.0',
     sizeText: '119 MB',
     summary:
       '압축 해제 없이 실행해 바로 설치·플레이하는 Windows x64 설치파일(Setup.exe)입니다. 몬스터볼 리그 전용 아이콘, Pretendard 한글 폰트, 사운드트랙 65곡, 102개 3D 씬, 18타입 실전 배틀 VFX 및 자동 업데이트 확인 기능이 완전 내장되어 있습니다.',
@@ -202,7 +210,7 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'macOS DMG',
     badge: 'MACOS APPLE SILICON',
     title: 'macOS 설치용 패키지 (.dmg)',
-    version: 'v2.3.0',
+    version: 'v2.4.0',
     sizeText: '180 MB',
     summary:
       'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS 디스크 이미지입니다. 몬스터볼 리그 아이콘과 자동 업데이트 확인기, 하이브리드 배틀 연출 및 16개 전용 체육관 경기장 포함 102개 전 3D 씬을 가장 쾌적하게 즐깁니다.',
@@ -216,6 +224,13 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
 ];
 
 export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
+  {
+    id: 'v24-realtime-action-battle',
+    title: 'NEW · 실시간 액션 배틀 — 직선 빔 · 바닥 AoE 장판 · 회피 & 4기술 쿨타임 HUD',
+    caption:
+      '블루시티 실내 수영장 경기장에서 아쿠스타의 파도타기 직선 빔과 바닥 번개 AoE 위험 장판이 동시에 전개되고, 피카츄가 실시간 회피(◆◇)로 맞서며 하단 4기술 쿨타임 게이지·머리 위 HP/시전바가 생동감 있게 작동합니다.',
+    image: './media/shot_20_resonance_realtime.jpg',
+  },
   {
     id: 'v23-wild-symbol-spawns',
     title: 'NEW · 맵별 출현 확률 기반 야생 포켓몬 심볼 스폰 & AI 자율 추적',
@@ -309,7 +324,7 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
   },
   {
     id: 'options-ui',
-    title: '[O] 환경 설정 · 버전 v2.3.0 자동 업데이트 확인 · 파도타기 6종',
+    title: '[O] 환경 설정 · 버전 v2.4.0 자동 업데이트 확인 · 파도타기 6종',
     caption:
       '사운드·화면 크기·파도타기 탑승 6종·카메라·배틀 속도와 함께 macOS·Windows·WebGL 자동 업데이트 확인 기능을 제공합니다.',
     image: './media/shot_07_options.jpg',
@@ -318,7 +333,7 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
 
 export const PORTAL_RELEASES: PortalRelease[] = [
   {
-    version: 'v2.3.0',
+    version: 'v2.4.0',
     date: '2026. 12. 04.',
     isLatest: true,
     platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
@@ -334,6 +349,31 @@ export const PORTAL_RELEASES: PortalRelease[] = [
         label: 'macOS DMG',
         href: PORTAL_META.dmgDirectUrl,
         filename: PORTAL_META.dmgFilename,
+      },
+    ],
+    highlights: [
+      '실시간 액션 배틀 엔진(Real-Time Action Battle) 전면 개편: 정적인 턴제 주고받기 대신 양측 포켓몬이 360° 연속 무빙·거리 조절·카이팅·돌진하며 싸우는 순수 C# 결정론적 실시간 시뮬레이션 엔진 구축(필드 전장 + 16개 체육관 전용 광폭 경기장 전면 적용)',
+      '6종 실시간 기술 아키타입 & 3D 텔레그래프 VFX: 근접 돌진·비행 발사체·직선 빔(예고선+에너지 빔)·바닥 AoE 장판(충전 위험 링+폭발 기둥)·자가 버프/회복·상태이상 파동을 18타입 픽셀아트 이펙트로 구현',
+      '회피 2스택·퍼펙트 회피 & 공중 스킬 맞대결(상쇄/압도): 위험 발사체·장판을 감지해 잔상을 남기며 회피하며, 직전 회피 시 ★ 퍼펙트 회피!(무적+전 스킬 쿨타임 -1.2초 단축), 마주친 투사체·빔은 공중에서 ◆ 스킬 상쇄 / ★ 스킬 압도로 충돌',
+      '실시간 배틀 HUD 신설: 움직이는 양측 포켓몬 머리 위 3D 실시간 HP·시전바·회피 스택(◆◆), 하단 4기술 실시간 쿨타임 게이지(READY/카운트다운/★ 시전 중), 교체 쿨타임 및 터치라인 전술(균형·화력집중·안전교체·포획우선·후퇴지시) 완벽 연동',
+    ],
+  },
+  {
+    version: 'v2.3.0',
+    date: '2026. 12. 04.',
+    isLatest: false,
+    platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
+    sizeText: 'EXE 119 MB / DMG 180 MB',
+    downloads: [
+      {
+        label: 'Windows EXE',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.3.0/Pokemon-Trainer-Simulator-v2.3.0-Setup-x64.exe',
+        filename: 'Pokemon-Trainer-Simulator-v2.3.0-Setup-x64.exe',
+      },
+      {
+        label: 'macOS DMG',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.3.0/Pokemon-Trainer-Simulator-v2.3.0-macOS-arm64.dmg',
+        filename: 'Pokemon-Trainer-Simulator-v2.3.0-macOS-arm64.dmg',
       },
     ],
     highlights: [
