@@ -66,14 +66,14 @@ export const PORTAL_META = {
   heroHeadline: '목표·전술·4기술만 지휘하라 — 16개 전용 경기장에서 펼쳐지는 순수 포켓몬 감독 시뮬레이션.',
   heroDescription:
     '직접 걷거나 기술을 클릭할 필요 없이, 감독으로서 목표·선발·4기술 배치·터치라인 전술만 지시하면 AI가 4프레임 보행으로 관동·성도 102개 3D 월드(16개 체육관 전용 광폭 경기장 포함)를 누비며 낚시·풀숲 포획·배지 동적 스케일링 체육관전·전설 11종 이벤트까지 스스로 수행합니다.',
-  latestVersion: 'v2.5.0',
+  latestVersion: 'v2.6.0',
   webPlayUrl: './play/',
   winExeUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.5.0/Pokemon-Trainer-Simulator-v2.5.0-Setup-x64.exe',
-  winExeFilename: 'Pokemon-Trainer-Simulator-v2.5.0-Setup-x64.exe',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.6.0/Pokemon-Trainer-Simulator-v2.6.0-Setup-x64.exe',
+  winExeFilename: 'Pokemon-Trainer-Simulator-v2.6.0-Setup-x64.exe',
   dmgDirectUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.5.0/Pokemon-Trainer-Simulator-v2.5.0-macOS-arm64.dmg',
-  dmgFilename: 'Pokemon-Trainer-Simulator-v2.5.0-macOS-arm64.dmg',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.6.0/Pokemon-Trainer-Simulator-v2.6.0-macOS-arm64.dmg',
+  dmgFilename: 'Pokemon-Trainer-Simulator-v2.6.0-macOS-arm64.dmg',
   gatekeeperCmd: 'xattr -cr "/Applications/PokemonTrainerSimulator.app"',
   legalNotice:
     '실시간 액션 배틀 시스템 영감 출처: 『포켓몬 레조넌스 (Pokémon Resonance)』 — 개발자 Boying (reso.jhcloud.kr) · © Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.',
@@ -81,8 +81,24 @@ export const PORTAL_META = {
 
 export const PORTAL_SYSTEMS: PortalSystemCard[] = [
   {
+    id: 'league-season-manager',
+    pillLabel: 'NEW · 16인 포켓몬 리그 시즌 경영',
+    pillTone: 'crimson',
+    title: '16명 라이벌 순위 경쟁 · 주간 특훈/컨디션/성격 · 스카우트/트레이드 · 8강 챔피언십 3D 토너먼트',
+    description:
+      '상단 [L] 리그 경영실에서 관동·성도 15명 라이벌과 매주 AI-vs-AI 경기 및 승점·득실 순위를 겨루고, 5종 주간 특훈으로 회피·광선·돌진 숙련도와 컨디션·피로도를 관리하며, 개체별 성격 12종·전투 스타일 5종(균형/인파이터/카이터/회피반격/광선특화)을 실전 실시간 배틀 능력치에 직결시킵니다. 유망주 스카우트·라이벌 트레이드와 8강→4강→결승 3D 경기장 토너먼트 우승(트로피 + ₽30,000)까지 완비했습니다.',
+  },
+  {
+    id: 'smooth-360-locomotion',
+    pillLabel: 'NEW · 360° 부드러운 연속 이동',
+    pillTone: 'gold',
+    title: '격자 멈칫거림 완전 제거 · 대각선 스트링풀링 보행 · 배틀 가감속/방향 떨림 방지 물리',
+    description:
+      '오버월드의 1칸 단위 끊김 보행을 폐기하고, 0.32m 장애물 마진을 지키며 대각선으로 부드럽게 이어 걷는 360° 연속 웨이포인트 이동과 파트너 브레드크럼 연속 추종, 통합 unscaledDeltaTime 카메라 스무딩, 타깃 락 히스테리시스를 도입했습니다. 실시간 배틀 역시 속도 감쇠 스티어링과 ±0.45m 거리 데드밴드, 4방향 히스테리시스로 떨림 없는 안정된 움직임을 구현했습니다.',
+  },
+  {
     id: 'faker-ai-beam-clash',
-    pillLabel: 'NEW · 페이커급 AI & 광선 맞대결',
+    pillLabel: '페이커급 AI & 광선 맞대결',
     pillTone: 'crimson',
     title: '약공격 걸어서 회피 · 2.2초 광선 힘겨루기 · 격투게임형 상단 VS 헤더 (레조넌스 영감)',
     description:
@@ -185,11 +201,11 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Web Play',
     badge: 'INSTANT BROWSER',
     title: '웹에서 바로 플레이 (PC · 모바일 반응형)',
-    version: 'v2.5.0',
+    version: 'v2.6.0',
     sizeText: '브라우저 즉시 실행',
     summary:
-      '별도 설치 없이 PC와 스마트폰 브라우저에서 바로 감독 커리어를 즐길 수 있는 웹 버전입니다. 페이커급 실시간 자율 AI(걸어서 회피·완벽 회피 반격·2.2초 광선 맞대결 힘겨루기·격투게임형 상단 VS 헤더), 확률 기반 야생 심볼 젠·배회, 16개 전용 체육관 경기장·3중 영구 저장을 모두 지원합니다.',
-    image: './media/shot_21_beam_clash.jpg',
+      '별도 설치 없이 PC와 스마트폰 브라우저에서 바로 감독 커리어를 즐길 수 있는 웹 버전입니다. 360° 부드러운 연속 이동, 16인 포켓몬 리그 시즌 경영(주간 특훈·컨디션/성격·스카우트/트레이드·8강 챔피언십 3D 토너먼트), 페이커급 실시간 자율 AI & 2.2초 광선 맞대결, 3중 영구 저장을 모두 지원합니다.',
+    image: './media/shot_23_league_standings.jpg',
     actionLabel: '▶ 웹에서 바로 플레이',
     actionHref: './play/',
     external: false,
@@ -201,11 +217,11 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Windows EXE',
     badge: 'WINDOWS 64-BIT',
     title: 'Windows 원클릭 설치파일 (.exe)',
-    version: 'v2.5.0',
+    version: 'v2.6.0',
     sizeText: '119 MB',
     summary:
-      '압축 해제 없이 실행해 바로 설치·플레이하는 Windows x64 설치파일(Setup.exe)입니다. 몬스터볼 리그 전용 아이콘, Pretendard 한글 폰트, 사운드트랙 65곡, 102개 3D 씬, 18타입 실전 배틀 VFX 및 자동 업데이트 확인 기능이 완전 내장되어 있습니다.',
-    image: './media/shot_14_field_battle.jpg',
+      '압축 해제 없이 실행해 바로 설치·플레이하는 Windows x64 설치파일(Setup.exe)입니다. 360° 연속 이동, 16인 리그 시즌 경영실, 사운드트랙 65곡, 102개 3D 씬, 18타입 실전 배틀 VFX 및 자동 업데이트 확인 기능이 완전 내장되어 있습니다.',
+    image: './media/shot_26_championship_bracket.jpg',
     actionLabel: '설치파일 (.exe) 받기',
     actionHref: PORTAL_META.winExeUrl,
     downloadFilename: PORTAL_META.winExeFilename,
@@ -218,11 +234,11 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'macOS DMG',
     badge: 'MACOS APPLE SILICON',
     title: 'macOS 설치용 패키지 (.dmg)',
-    version: 'v2.5.0',
-    sizeText: '179 MB',
+    version: 'v2.6.0',
+    sizeText: '182 MB',
     summary:
-      'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS 디스크 이미지입니다. 몬스터볼 리그 아이콘과 자동 업데이트 확인기, 하이브리드 배틀 연출 및 16개 전용 체육관 경기장 포함 102개 전 3D 씬을 가장 쾌적하게 즐깁니다.',
-    image: './media/shot_18_next_gym_lineup.jpg',
+      'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS 디스크 이미지입니다. 360° 연속 이동, 16인 포켓몬 리그 시즌 경영실, 실시간 광선 맞대결 및 16개 전용 체육관 경기장 포함 102개 전 3D 씬을 가장 쾌적하게 즐깁니다.',
+    image: './media/shot_24_training_condition.jpg',
     actionLabel: 'DMG 받기',
     actionHref: PORTAL_META.dmgDirectUrl,
     downloadFilename: PORTAL_META.dmgFilename,
@@ -233,8 +249,36 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
 
 export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
   {
+    id: 'v26-league-standings',
+    title: 'NEW · [L] 16인 포켓몬 리그 시즌 순위표 & 실시간 한글 리그 속보',
+    caption:
+      '관동·성도 15명 라이벌 AI 트레이너와 시즌 승점·득실·최근 5전 전적을 겨루며 상위 8강 진출권을 놓고 경쟁합니다. 매주 AI-vs-AI 경기 결과가 한글 속보 피드로 살아 숨 쉽니다.',
+    image: './media/shot_23_league_standings.jpg',
+  },
+  {
+    id: 'v26-training-condition',
+    title: 'NEW · 주간 특훈 5종 · 성격/컨디션/피로도 & 개체별 전투 스타일 5종',
+    caption:
+      '스피드·회피 / 화력·광선 / 근접·돌파 / 전술·친밀도 / 휴식 특훈으로 파티 숙련도와 피로도를 관리하고, 각 포켓몬에 균형·인파이터·카이터·회피반격·광선특화 전투 스타일을 부여해 실시간 배틀 능력치에 직결합니다.',
+    image: './media/shot_24_training_condition.jpg',
+  },
+  {
+    id: 'v26-scout-trade',
+    title: 'NEW · 유망주 스카우트 시장 (3~5★ 잠재력·숨은 재능) & 라이벌 트레이드',
+    caption:
+      '매주 갱신되는 5명의 유망주 스카우트(숨은 재능 6종 포함)를 영입하거나, 라이벌 감독이 제안하는 전력 보강 트레이드를 PC 박스·파티 후보와 즉시 체결할 수 있습니다.',
+    image: './media/shot_25_scout_trade.jpg',
+  },
+  {
+    id: 'v26-championship-bracket',
+    title: 'NEW · 상위 8강 챔피언십 토너먼트 브래킷 & 3D 경기장 직접 출전',
+    caption:
+      '정규 시즌을 통과하거나 4배지 와일드카드로 개막하는 8강→4강→결승 토너먼트 대진표! [▶ 3D 경기장 토너먼트 출전!]을 누르면 라이벌 감독과 실제 3D 스타디움에서 우승 트로피와 상금 ₽30,000을 걸고 격돌합니다.',
+    image: './media/shot_26_championship_bracket.jpg',
+  },
+  {
     id: 'v25-beam-clash-showdown',
-    title: 'NEW · 실시간 2.2초 광선 맞대결(힘겨루기) & 격투게임형 상단 VS 헤더',
+    title: '실시간 2.2초 광선 맞대결(힘겨루기) & 격투게임형 상단 VS 헤더',
     caption:
       '화산 경기장에서 리자몽(파괴광선)과 거북왕(하이드로펌프)의 광선이 정면 충돌해 중앙 백금 구체와 황금 맞대결! 힘겨루기가 벌어지고, 상단 VS 헤더·모멘텀 게이지·발밑 아군/적군 링이 생생하게 연동됩니다.',
     image: './media/shot_21_beam_clash.jpg',
@@ -346,7 +390,7 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
   },
   {
     id: 'options-ui',
-    title: '[O] 환경 설정 · 버전 v2.5.0 자동 업데이트 확인 · 파도타기 6종',
+    title: '[O] 환경 설정 · 버전 v2.6.0 자동 업데이트 확인 · 파도타기 6종',
     caption:
       '사운드·화면 크기·파도타기 탑승 6종·카메라·배틀 속도와 함께 macOS·Windows·WebGL 자동 업데이트 확인 기능을 제공합니다.',
     image: './media/shot_07_options.jpg',
@@ -355,11 +399,11 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
 
 export const PORTAL_RELEASES: PortalRelease[] = [
   {
-    version: 'v2.5.0',
+    version: 'v2.6.0',
     date: '2026. 12. 05.',
     isLatest: true,
     platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
-    sizeText: 'EXE 119 MB / DMG 179 MB',
+    sizeText: 'EXE 119 MB / DMG 182 MB',
     downloads: [
       {
         label: 'Windows EXE',
@@ -371,6 +415,31 @@ export const PORTAL_RELEASES: PortalRelease[] = [
         label: 'macOS DMG',
         href: PORTAL_META.dmgDirectUrl,
         filename: PORTAL_META.dmgFilename,
+      },
+    ],
+    highlights: [
+      '360° 부드러운 연속 이동 전면 개편: 오버월드 1칸 끊김 보행을 폐기하고 대각선 스트링풀링(0.32m 마진)·부드러운 가감속·보행 프레임 연속 유지·파트너 브레드크럼 연속 추종·통합 unscaledDeltaTime 카메라 스무딩·타깃 락 히스테리시스 적용',
+      '실시간 배틀 물리 안정화: 속도 감쇠 스티어링·±0.45m 거리 데드밴드·4방향 히스테리시스로 대각선 방향 떨림과 진동 완전 제거',
+      '16인 포켓몬 리그 시즌 경영실([L]) 신설: 15명 라이벌 AI 트레이너와 매주 순위·승점·득실 경쟁 및 한글 속보, 주간 특훈 5종, 12종 성격·5단계 컨디션/피로도·개체별 5종 전투 스타일(균형/인파이터/카이터/회피반격/광선특화)이 실제 실시간 배틀 능력치에 직결',
+      '스카우트 유망주 시장(3~5★ 잠재력·숨은 재능 6종) · 라이벌 트레이드 제안 · 상위 8강→4강→결승 챔피언십 3D 스타디움 토너먼트(우승 트로피 + ₽30,000) · 원자적 JSON 세이브/로드 완전 보존',
+    ],
+  },
+  {
+    version: 'v2.5.0',
+    date: '2026. 12. 05.',
+    isLatest: false,
+    platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
+    sizeText: 'EXE 119 MB / DMG 179 MB',
+    downloads: [
+      {
+        label: 'Windows EXE',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.5.0/Pokemon-Trainer-Simulator-v2.5.0-Setup-x64.exe',
+        filename: 'Pokemon-Trainer-Simulator-v2.5.0-Setup-x64.exe',
+      },
+      {
+        label: 'macOS DMG',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.5.0/Pokemon-Trainer-Simulator-v2.5.0-macOS-arm64.dmg',
+        filename: 'Pokemon-Trainer-Simulator-v2.5.0-macOS-arm64.dmg',
       },
     ],
     highlights: [
