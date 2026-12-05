@@ -66,24 +66,32 @@ export const PORTAL_META = {
   heroHeadline: '목표·전술·4기술만 지휘하라 — 16개 전용 경기장에서 펼쳐지는 순수 포켓몬 감독 시뮬레이션.',
   heroDescription:
     '직접 걷거나 기술을 클릭할 필요 없이, 감독으로서 목표·선발·4기술 배치·터치라인 전술만 지시하면 AI가 4프레임 보행으로 관동·성도 102개 3D 월드(16개 체육관 전용 광폭 경기장 포함)를 누비며 낚시·풀숲 포획·배지 동적 스케일링 체육관전·전설 11종 이벤트까지 스스로 수행합니다.',
-  latestVersion: 'v2.4.0',
+  latestVersion: 'v2.5.0',
   webPlayUrl: './play/',
   winExeUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.4.0/Pokemon-Trainer-Simulator-v2.4.0-Setup-x64.exe',
-  winExeFilename: 'Pokemon-Trainer-Simulator-v2.4.0-Setup-x64.exe',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.5.0/Pokemon-Trainer-Simulator-v2.5.0-Setup-x64.exe',
+  winExeFilename: 'Pokemon-Trainer-Simulator-v2.5.0-Setup-x64.exe',
   dmgDirectUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.4.0/Pokemon-Trainer-Simulator-v2.4.0-macOS-arm64.dmg',
-  dmgFilename: 'Pokemon-Trainer-Simulator-v2.4.0-macOS-arm64.dmg',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.5.0/Pokemon-Trainer-Simulator-v2.5.0-macOS-arm64.dmg',
+  dmgFilename: 'Pokemon-Trainer-Simulator-v2.5.0-macOS-arm64.dmg',
   gatekeeperCmd: 'xattr -cr "/Applications/PokemonTrainerSimulator.app"',
   legalNotice:
-    '© Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.',
+    '실시간 액션 배틀 시스템 영감 출처: 『포켓몬 레조넌스 (Pokémon Resonance)』 — 개발자 Boying (reso.jhcloud.kr) · © Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.',
 };
 
 export const PORTAL_SYSTEMS: PortalSystemCard[] = [
   {
-    id: 'realtime-action-battle',
-    pillLabel: 'NEW · 실시간 액션 배틀 엔진',
+    id: 'faker-ai-beam-clash',
+    pillLabel: 'NEW · 페이커급 AI & 광선 맞대결',
     pillTone: 'crimson',
+    title: '약공격 걸어서 회피 · 2.2초 광선 힘겨루기 · 격투게임형 상단 VS 헤더 (레조넌스 영감)',
+    description:
+      '포켓몬 레조넌스(Boying)에서 깊은 영감을 받아 순수 감독 AI 방식으로 재해석했습니다. 수동 조작 없이 AI가 약공격은 회피를 아끼고 걸어서 피하며, 강공격·장판·빔에는 완벽 회피 후 즉시 반격 콤보를 구사하고, 마주 쏜 광선은 2.2초 실시간 맞대결(힘겨루기)로 격돌합니다. 타이틀·설정에 공식 영감 크레딧을 수록했습니다.',
+  },
+  {
+    id: 'realtime-action-battle',
+    pillLabel: '9종 실시간 기술 아키타입',
+    pillTone: 'gold',
     title: '360° 연속 무빙 · 발사체/직선 빔/바닥 장판 · 퍼펙트 회피 & 공중 스킬 맞대결',
     description:
       '정적인 턴제 주고받기에서 탈피해, 양측 포켓몬이 360°로 자유롭게 거리를 재고 카이팅·돌진하며 4기술 실시간 쿨타임으로 싸웁니다. 바닥 AoE 위험 장판 링과 빔 예고선을 보고 회피(2스택) 및 퍼펙트 회피(무적+쿨타임 단축)를 구사하고, 마주 날아온 투사체·빔은 공중에서 스킬 상쇄·압도로 격돌합니다.',
@@ -177,11 +185,11 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Web Play',
     badge: 'INSTANT BROWSER',
     title: '웹에서 바로 플레이 (PC · 모바일 반응형)',
-    version: 'v2.4.0',
+    version: 'v2.5.0',
     sizeText: '브라우저 즉시 실행',
     summary:
-      '별도 설치 없이 PC와 스마트폰 브라우저에서 바로 감독 커리어를 즐길 수 있는 웹 버전입니다. 실시간 액션 배틀(360° 무빙·발사체/빔/장판·퍼펙트 회피·스킬 상쇄·4기술 쿨타임 HUD), 확률 기반 야생 심볼 젠·배회, 16개 전용 체육관 경기장·4프레임 보행·경기 MVP 리포트·3중 영구 저장을 모두 지원합니다.',
-    image: './media/shot_20_resonance_realtime.jpg',
+      '별도 설치 없이 PC와 스마트폰 브라우저에서 바로 감독 커리어를 즐길 수 있는 웹 버전입니다. 페이커급 실시간 자율 AI(걸어서 회피·완벽 회피 반격·2.2초 광선 맞대결 힘겨루기·격투게임형 상단 VS 헤더), 확률 기반 야생 심볼 젠·배회, 16개 전용 체육관 경기장·3중 영구 저장을 모두 지원합니다.',
+    image: './media/shot_21_beam_clash.jpg',
     actionLabel: '▶ 웹에서 바로 플레이',
     actionHref: './play/',
     external: false,
@@ -193,7 +201,7 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Windows EXE',
     badge: 'WINDOWS 64-BIT',
     title: 'Windows 원클릭 설치파일 (.exe)',
-    version: 'v2.4.0',
+    version: 'v2.5.0',
     sizeText: '119 MB',
     summary:
       '압축 해제 없이 실행해 바로 설치·플레이하는 Windows x64 설치파일(Setup.exe)입니다. 몬스터볼 리그 전용 아이콘, Pretendard 한글 폰트, 사운드트랙 65곡, 102개 3D 씬, 18타입 실전 배틀 VFX 및 자동 업데이트 확인 기능이 완전 내장되어 있습니다.',
@@ -210,8 +218,8 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'macOS DMG',
     badge: 'MACOS APPLE SILICON',
     title: 'macOS 설치용 패키지 (.dmg)',
-    version: 'v2.4.0',
-    sizeText: '180 MB',
+    version: 'v2.5.0',
+    sizeText: '179 MB',
     summary:
       'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS 디스크 이미지입니다. 몬스터볼 리그 아이콘과 자동 업데이트 확인기, 하이브리드 배틀 연출 및 16개 전용 체육관 경기장 포함 102개 전 3D 씬을 가장 쾌적하게 즐깁니다.',
     image: './media/shot_18_next_gym_lineup.jpg',
@@ -224,6 +232,20 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
 ];
 
 export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
+  {
+    id: 'v25-beam-clash-showdown',
+    title: 'NEW · 실시간 2.2초 광선 맞대결(힘겨루기) & 격투게임형 상단 VS 헤더',
+    caption:
+      '화산 경기장에서 리자몽(파괴광선)과 거북왕(하이드로펌프)의 광선이 정면 충돌해 중앙 백금 구체와 황금 맞대결! 힘겨루기가 벌어지고, 상단 VS 헤더·모멘텀 게이지·발밑 아군/적군 링이 생생하게 연동됩니다.',
+    image: './media/shot_21_beam_clash.jpg',
+  },
+  {
+    id: 'v25-credits-resonance',
+    title: 'NEW · 타이틀 화면 크레딧 — 『포켓몬 레조넌스 (Boying)』 영감 출처 수록',
+    caption:
+      '실시간 액션 배틀 시스템의 깊은 영감이 된 『포켓몬 레조넌스 (개발자 Boying · reso.jhcloud.kr)』 및 원작 저작권 고지를 타이틀 크레딧 모달과 환경설정에 정중히 수록했습니다.',
+    image: './media/shot_22_credits_resonance.jpg',
+  },
   {
     id: 'v24-realtime-action-battle',
     title: 'NEW · 실시간 액션 배틀 — 직선 빔 · 바닥 AoE 장판 · 회피 & 4기술 쿨타임 HUD',
@@ -324,7 +346,7 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
   },
   {
     id: 'options-ui',
-    title: '[O] 환경 설정 · 버전 v2.4.0 자동 업데이트 확인 · 파도타기 6종',
+    title: '[O] 환경 설정 · 버전 v2.5.0 자동 업데이트 확인 · 파도타기 6종',
     caption:
       '사운드·화면 크기·파도타기 탑승 6종·카메라·배틀 속도와 함께 macOS·Windows·WebGL 자동 업데이트 확인 기능을 제공합니다.',
     image: './media/shot_07_options.jpg',
@@ -333,11 +355,11 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
 
 export const PORTAL_RELEASES: PortalRelease[] = [
   {
-    version: 'v2.4.0',
-    date: '2026. 12. 04.',
+    version: 'v2.5.0',
+    date: '2026. 12. 05.',
     isLatest: true,
     platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
-    sizeText: 'EXE 119 MB / DMG 180 MB',
+    sizeText: 'EXE 119 MB / DMG 179 MB',
     downloads: [
       {
         label: 'Windows EXE',
@@ -349,6 +371,31 @@ export const PORTAL_RELEASES: PortalRelease[] = [
         label: 'macOS DMG',
         href: PORTAL_META.dmgDirectUrl,
         filename: PORTAL_META.dmgFilename,
+      },
+    ],
+    highlights: [
+      '페이커급 실시간 자율 AI 고도화: 약한 공격은 회피 스택을 아끼고 걸어서 옆으로 회피하며, 강공격·장판·빔에는 ★ 퍼펙트 회피 후 1초 이내 즉시 반격 콤보 연계, 공중날기/구멍파기/다이빙 착지 순간 카운터 대기, 광선 맞대결 정면 응전까지 AI가 스스로 수행',
+      '실시간 2.2초 광선·근접 맞대결(힘겨루기) 구현: 마주 쏜 광선이 정면 충돌하면 쌍방 빔과 백금 충돌 구체가 밀고 밀리는 실시간 힘겨루기(상단 모멘텀 게이지 + 중앙 맞대결! 연출) 후 승자가 1.3× 돌파 피해로 폭발',
+      '신규 3종 실시간 아키타입(부채꼴 파동·공중/지중 기습·연속 홀드 연사) + 격투게임형 상단 풀폭 VS 헤더(양측 초상화·파티 볼·분절 HP바·발동 기술 배너) 및 포켓몬 발밑 시안/크림슨 팀 링 도입',
+      '『포켓몬 레조넌스 (Pokémon Resonance) — 개발자 Boying (reso.jhcloud.kr)』 영감 출처 크레딧을 타이틀 크레딧 모달·환경설정·웹 포털에 공식 수록',
+    ],
+  },
+  {
+    version: 'v2.4.0',
+    date: '2026. 12. 04.',
+    isLatest: false,
+    platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
+    sizeText: 'EXE 119 MB / DMG 180 MB',
+    downloads: [
+      {
+        label: 'Windows EXE',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.4.0/Pokemon-Trainer-Simulator-v2.4.0-Setup-x64.exe',
+        filename: 'Pokemon-Trainer-Simulator-v2.4.0-Setup-x64.exe',
+      },
+      {
+        label: 'macOS DMG',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.4.0/Pokemon-Trainer-Simulator-v2.4.0-macOS-arm64.dmg',
+        filename: 'Pokemon-Trainer-Simulator-v2.4.0-macOS-arm64.dmg',
       },
     ],
     highlights: [

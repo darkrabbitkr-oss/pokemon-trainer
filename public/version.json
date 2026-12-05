@@ -1,12 +1,12 @@
 {
-  "version": "2.4.0",
-  "tag": "v2.4.0",
-  "releasedAt": "2026-12-04",
-  "releaseNotesKo": "실시간 액션 배틀 엔진(Real-Time Action Battle) 전면 개편 · 양측 포켓몬 360° 연속 무빙/거리조절·6종 기술 아키타입(돌진·발사체·직선 빔·바닥 장판·버프·상태파동)·4기술 실시간 쿨타임 게이지·회피 2스택 & 퍼펙트 회피(무적+쿨타임 단축)·공중 스킬 맞대결(상쇄/압도)·실시간 3D 머리 위 HP/시전바·교체 쿨타임 및 터치라인 전술 연동 완비",
-  "macUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.4.0/Pokemon-Trainer-Simulator-v2.4.0-macOS-arm64.dmg",
-  "winUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.4.0/Pokemon-Trainer-Simulator-v2.4.0-Setup-x64.exe",
+  "version": "2.5.0",
+  "tag": "v2.5.0",
+  "releasedAt": "2026-12-05",
+  "releaseNotesKo": "페이커급 실시간 자율 AI(약공격 걸어서 회피·완벽 회피 반격 콤보·광선 맞대결 응전·공중/지중 착지 카운터) · 실시간 2.2초 광선/근접 맞대결(힘겨루기) · 부채꼴/기습/연속 아키타입 · 격투게임형 상단 VS 헤더 & 포켓몬 발밑 팀 링 · 타이틀/설정 『포켓몬 레조넌스 (Boying)』 정식 영감 크레딧 수록",
+  "macUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.5.0/Pokemon-Trainer-Simulator-v2.5.0-macOS-arm64.dmg",
+  "winUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.5.0/Pokemon-Trainer-Simulator-v2.5.0-Setup-x64.exe",
   "webUrl": "https://darkrabbitkr-oss.github.io/pokemon-trainer/play/",
-  "releaseUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/tag/v2.4.0",
+  "releaseUrl": "https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/tag/v2.5.0",
   "portalUrl": "https://darkrabbitkr-oss.github.io/pokemon-trainer/",
   "webPlayUrl": "https://darkrabbitkr-oss.github.io/pokemon-trainer/play/"
 }
