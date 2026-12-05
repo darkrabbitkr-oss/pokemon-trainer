@@ -66,14 +66,14 @@ export const PORTAL_META = {
   heroHeadline: '목표·전술·4기술만 지휘하라 — 16개 전용 경기장에서 펼쳐지는 순수 포켓몬 감독 시뮬레이션.',
   heroDescription:
     '직접 걷거나 기술을 클릭할 필요 없이, 감독으로서 목표·선발·4기술 배치·터치라인 전술만 지시하면 AI가 4프레임 보행으로 관동·성도 102개 3D 월드(16개 체육관 전용 광폭 경기장 포함)를 누비며 낚시·풀숲 포획·배지 동적 스케일링 체육관전·전설 11종 이벤트까지 스스로 수행합니다.',
-  latestVersion: 'v2.6.0',
+  latestVersion: 'v2.7.0',
   webPlayUrl: './play/',
   winExeUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.6.0/Pokemon-Trainer-Simulator-v2.6.0-Setup-x64.exe',
-  winExeFilename: 'Pokemon-Trainer-Simulator-v2.6.0-Setup-x64.exe',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.7.0/Pokemon-Trainer-Simulator-v2.7.0-Setup-x64.exe',
+  winExeFilename: 'Pokemon-Trainer-Simulator-v2.7.0-Setup-x64.exe',
   dmgDirectUrl:
-    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.6.0/Pokemon-Trainer-Simulator-v2.6.0-macOS-arm64.dmg',
-  dmgFilename: 'Pokemon-Trainer-Simulator-v2.6.0-macOS-arm64.dmg',
+    'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.7.0/Pokemon-Trainer-Simulator-v2.7.0-macOS-arm64.dmg',
+  dmgFilename: 'Pokemon-Trainer-Simulator-v2.7.0-macOS-arm64.dmg',
   gatekeeperCmd: 'xattr -cr "/Applications/PokemonTrainerSimulator.app"',
   legalNotice:
     '실시간 액션 배틀 시스템 영감 출처: 『포켓몬 레조넌스 (Pokémon Resonance)』 — 개발자 Boying (reso.jhcloud.kr) · © Pokémon / Nintendo / Creatures Inc. / GAME FREAK inc.',
@@ -81,8 +81,32 @@ export const PORTAL_META = {
 
 export const PORTAL_SYSTEMS: PortalSystemCard[] = [
   {
+    id: 'ball-economy-pokemart',
+    pillLabel: 'NEW · 배지 연동 마트 & 프리미어볼',
+    pillTone: 'gold',
+    title: '배지 0/2/5개 해금 프렌들리숍 · 백화점 특선 특수볼 · 몬스터볼 10개당 프리미어볼 +1',
+    description:
+      '포켓몬센터 무료 볼 리필을 전면 폐지하고, AI 감독이 실제 마을 프렌들리숍·백화점에 걸어 들어가 소지금과 가방 공간으로 직접 보급품을 구매합니다. 배지 수(0/2/5+)에 따라 슈퍼볼·하이퍼볼·회복약이 순차 해금되며 무지개·금빛 백화점에서는 퀵볼·네트볼·다이브볼·다크볼을 취급하고, 몬스터볼 10개 구매마다 프리미어볼 +1 보너스를 제공합니다.',
+  },
+  {
+    id: 'kurt-apricorn-workshop',
+    pillLabel: 'NEW · 강집 규토리 볼 공방 7종',
+    pillTone: 'crimson',
+    title: '야외 7색 규토리 채집 · 고동마을 강집 공방 특제 볼 7종 제작 · 스마트 볼 AI',
+    description:
+      '관동·성도 야외 도로와 숲을 걸으며 7색 규토리를 채집하고, 고동마을 강집 공방에서 스피드볼·루어볼·레벨볼·프렌드볼(포획 시 리그 유대감 80+)·러브러브볼·문볼·헤비볼을 무료 제작합니다. 실시간 배틀 스마트 볼 AI가 낚시·스피드·레벨·속성·이로치 상황에 맞춰 최적의 볼을 자동 선택해 전용 컬러 VFX로 투척합니다.',
+  },
+  {
+    id: 'shiny-wild-league-rewards',
+    pillLabel: 'NEW · 이로치 야생 & 리그 마일스톤',
+    pillTone: 'gold',
+    title: '1/128 이로치 야생 · 분노의호수 붉은 갸라도스 황금 연출 · 리그 연승/토너먼트 보상',
+    description:
+      '오버월드 야생 심볼에 1/128 확률로 빛나는 이로치 개체가 황금 반짝임과 함께 출현하며 AI 감독이 최우선 추적·포획(치명타 자제 보호)에 돌입합니다. 분노의호수 붉은 갸라도스 전투에서는 상단 ★ 이로치 VS 배지와 황금 발밑 링이 빛나며, 리그 3연승·8강·챔피언 달성 시 프리미어볼·하이퍼볼·규토리·마스터볼 보상을 즉시 수령할 수 있습니다.',
+  },
+  {
     id: 'league-season-manager',
-    pillLabel: 'NEW · 16인 포켓몬 리그 시즌 경영',
+    pillLabel: '16인 포켓몬 리그 시즌 경영',
     pillTone: 'crimson',
     title: '16명 라이벌 순위 경쟁 · 주간 특훈/컨디션/성격 · 스카우트/트레이드 · 8강 챔피언십 3D 토너먼트',
     description:
@@ -201,11 +225,11 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Web Play',
     badge: 'INSTANT BROWSER',
     title: '웹에서 바로 플레이 (PC · 모바일 반응형)',
-    version: 'v2.6.0',
+    version: 'v2.7.0',
     sizeText: '브라우저 즉시 실행',
     summary:
-      '별도 설치 없이 PC와 스마트폰 브라우저에서 바로 감독 커리어를 즐길 수 있는 웹 버전입니다. 360° 부드러운 연속 이동, 16인 포켓몬 리그 시즌 경영(주간 특훈·컨디션/성격·스카우트/트레이드·8강 챔피언십 3D 토너먼트), 페이커급 실시간 자율 AI & 2.2초 광선 맞대결, 3중 영구 저장을 모두 지원합니다.',
-    image: './media/shot_23_league_standings.jpg',
+      '별도 설치 없이 PC와 스마트폰 브라우저에서 바로 감독 커리어를 즐길 수 있는 웹 버전입니다. 배지 연동 마트·프리미어볼 보너스, 강집 규토리 볼 공방 7종, 이로치 야생/붉은 갸라도스 황금 연출, 16인 포켓몬 리그 시즌 경영, 페이커급 실시간 자율 AI & 광선 맞대결, 3중 영구 저장을 모두 지원합니다.',
+    image: './media/shot_29_shiny_wild_apricorn_battle.jpg',
     actionLabel: '▶ 웹에서 바로 플레이',
     actionHref: './play/',
     external: false,
@@ -217,11 +241,11 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'Windows EXE',
     badge: 'WINDOWS 64-BIT',
     title: 'Windows 원클릭 설치파일 (.exe)',
-    version: 'v2.6.0',
+    version: 'v2.7.0',
     sizeText: '119 MB',
     summary:
-      '압축 해제 없이 실행해 바로 설치·플레이하는 Windows x64 설치파일(Setup.exe)입니다. 360° 연속 이동, 16인 리그 시즌 경영실, 사운드트랙 65곡, 102개 3D 씬, 18타입 실전 배틀 VFX 및 자동 업데이트 확인 기능이 완전 내장되어 있습니다.',
-    image: './media/shot_26_championship_bracket.jpg',
+      '압축 해제 없이 실행해 바로 설치·플레이하는 Windows x64 설치파일(Setup.exe)입니다. 배지 연동 마트·강집 규토리 볼 공방·이로치 야생·16인 리그 경영실·사운드트랙 65곡·107개 3D 씬·18타입 실전 배틀 VFX 및 자동 업데이트 확인 기능이 완전 내장되어 있습니다.',
+    image: './media/shot_27_pokemart_tiered_premier.jpg',
     actionLabel: '설치파일 (.exe) 받기',
     actionHref: PORTAL_META.winExeUrl,
     downloadFilename: PORTAL_META.winExeFilename,
@@ -234,11 +258,11 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
     platformLabel: 'macOS DMG',
     badge: 'MACOS APPLE SILICON',
     title: 'macOS 설치용 패키지 (.dmg)',
-    version: 'v2.6.0',
-    sizeText: '182 MB',
+    version: 'v2.7.0',
+    sizeText: '179 MB',
     summary:
-      'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS 디스크 이미지입니다. 360° 연속 이동, 16인 포켓몬 리그 시즌 경영실, 실시간 광선 맞대결 및 16개 전용 체육관 경기장 포함 102개 전 3D 씬을 가장 쾌적하게 즐깁니다.',
-    image: './media/shot_24_training_condition.jpg',
+      'Unity 6 Metal 네이티브 앱번들(PokemonTrainerSimulator.app)과 응용 프로그램 링크가 담긴 macOS 디스크 이미지입니다. 강집 규토리 볼 공방 7종, 배지 연동 백화점·프리미어볼, 이로치 붉은 갸라도스 실시간 배틀, 16인 리그 경영실 및 107개 전 3D 씬을 가장 쾌적하게 즐깁니다.',
+    image: './media/shot_28_kurt_apricorn_workshop.jpg',
     actionLabel: 'DMG 받기',
     actionHref: PORTAL_META.dmgDirectUrl,
     downloadFilename: PORTAL_META.dmgFilename,
@@ -249,8 +273,29 @@ export const PORTAL_EDITIONS: PortalEdition[] = [
 
 export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
   {
+    id: 'v27-pokemart-tiered-premier',
+    title: 'NEW · 배지 연동 프렌들리숍 · 백화점 특선 특수볼 & 프리미어볼 10+1 보너스',
+    caption:
+      '무지개백화점(배지 5개)에서 해금된 슈퍼볼·하이퍼볼·특수볼(퀵/네트/다이브/다크볼) 진열과 실시간 프리미어볼 진행 바, 몬스터볼 [×10 (+프리미어)] 원클릭 묶음 구매를 지원합니다.',
+    image: './media/shot_27_pokemart_tiered_premier.jpg',
+  },
+  {
+    id: 'v27-kurt-apricorn-workshop',
+    title: 'NEW · 고동마을 강집의 규토리 볼 공방 — 7색 규토리 특제 볼 제작',
+    caption:
+      '야외 도로와 숲에서 채집한 7색 규토리를 강집 공방에서 스피드·루어·레벨·프렌드·러브러브·문·헤비볼 7종으로 무료 제작하고 일괄 제작까지 깔끔하게 관리합니다.',
+    image: './media/shot_28_kurt_apricorn_workshop.jpg',
+  },
+  {
+    id: 'v27-shiny-wild-apricorn-battle',
+    title: 'NEW · 분노의호수 이로치 붉은 갸라도스 실시간 배틀 & ★ 이로치 황금 연출',
+    caption:
+      '상단 VS 헤더와 필드 머리 위 황금 ★ 이로치 배지, 붉은 갸라도스 스프라이트와 스마트 볼 AI(낚시 루어볼 4.0× 보정)가 어우러진 실시간 액션 배틀입니다.',
+    image: './media/shot_29_shiny_wild_apricorn_battle.jpg',
+  },
+  {
     id: 'v26-league-standings',
-    title: 'NEW · [L] 16인 포켓몬 리그 시즌 순위표 & 실시간 한글 리그 속보',
+    title: '[L] 16인 포켓몬 리그 시즌 순위표 · 연승/토너먼트 보상 & 한글 리그 속보',
     caption:
       '관동·성도 15명 라이벌 AI 트레이너와 시즌 승점·득실·최근 5전 전적을 겨루며 상위 8강 진출권을 놓고 경쟁합니다. 매주 AI-vs-AI 경기 결과가 한글 속보 피드로 살아 숨 쉽니다.',
     image: './media/shot_23_league_standings.jpg',
@@ -390,7 +435,7 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
   },
   {
     id: 'options-ui',
-    title: '[O] 환경 설정 · 버전 v2.6.0 자동 업데이트 확인 · 파도타기 6종',
+    title: '[O] 환경 설정 · 버전 v2.7.0 자동 업데이트 확인 · 파도타기 6종',
     caption:
       '사운드·화면 크기·파도타기 탑승 6종·카메라·배틀 속도와 함께 macOS·Windows·WebGL 자동 업데이트 확인 기능을 제공합니다.',
     image: './media/shot_07_options.jpg',
@@ -399,11 +444,11 @@ export const PORTAL_PREVIEWS: PortalPreviewShot[] = [
 
 export const PORTAL_RELEASES: PortalRelease[] = [
   {
-    version: 'v2.6.0',
+    version: 'v2.7.0',
     date: '2026. 12. 05.',
     isLatest: true,
     platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
-    sizeText: 'EXE 119 MB / DMG 182 MB',
+    sizeText: 'EXE 119 MB / DMG 179 MB',
     downloads: [
       {
         label: 'Windows EXE',
@@ -415,6 +460,31 @@ export const PORTAL_RELEASES: PortalRelease[] = [
         label: 'macOS DMG',
         href: PORTAL_META.dmgDirectUrl,
         filename: PORTAL_META.dmgFilename,
+      },
+    ],
+    highlights: [
+      '엄격한 배지 연동 프렌들리숍 & 마트 경제 개편: 초반 몬스터볼 5개 시작 + 포켓몬센터 무료 볼 리필 전면 폐지, AI 감독이 실제 마을 마트(20개 지점)에 직접 걸어 들어가 구매하며, 배지 0/2/5개별 품목 해금·무지개/금빛 백화점 특선 특수볼(퀵/네트/다이브/다크볼)·몬스터볼 10개 구매마다 프리미어볼 +1 보너스 및 파산 시 자력 회생 루프 완비',
+      '야외 7색 규토리 채집 & 고동마을 강집 규토리 볼 공방 신설: 관동·성도 야외 도로/숲에서 7색 규토리를 채집해 강집 공방 모달에서 스피드·루어·레벨·프렌드(포획 즉시 유대감 80+)·러브러브·문·헤비볼 7종 제작 및 세이브/로드 완벽 보존',
+      '이로치 야생 포켓몬(1/128) & 분노의호수 붉은 갸라도스 + 스마트 볼 AI: 오버월드 황금 반짝임과 AI 최우선 추적·과다딜 자제 보호, 상단 ★ 이로치 VS 배지/황금 발밑 링, 상황별 최적 볼(루어볼 낚시 4×·퀵볼 개막·마스터볼 전설/이로치 전용) 자동 선택 & 7색 규토리 볼 전용 VFX 실장',
+      '리그 연승/8강/우승 마일스톤 보상 수령([L] 배너 + 자동 지급) 및 핵심 버그 일괄 수정: 너즐록 전멸 시 은퇴 포켓몬 부활 방지 순서 교정, 마른 땅 낚시 차단, 실내 8강전 복귀·체육관 선택기·하드코어 파티 상한/트레이드 소프트락·파트너 제자리 보행/360° 문 진입 정밀 교정',
+    ],
+  },
+  {
+    version: 'v2.6.0',
+    date: '2026. 12. 05.',
+    isLatest: false,
+    platform: '웹(PC·모바일) · Windows .exe · macOS .dmg',
+    sizeText: 'EXE 119 MB / DMG 182 MB',
+    downloads: [
+      {
+        label: 'Windows EXE',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.6.0/Pokemon-Trainer-Simulator-v2.6.0-Setup-x64.exe',
+        filename: 'Pokemon-Trainer-Simulator-v2.6.0-Setup-x64.exe',
+      },
+      {
+        label: 'macOS DMG',
+        href: 'https://github.com/darkrabbitkr-oss/pokemon-trainer/releases/download/v2.6.0/Pokemon-Trainer-Simulator-v2.6.0-macOS-arm64.dmg',
+        filename: 'Pokemon-Trainer-Simulator-v2.6.0-macOS-arm64.dmg',
       },
     ],
     highlights: [
